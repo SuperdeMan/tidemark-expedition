@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>潮痕远征 · Tidemark Expedition | 横版动作 RPG</title>
+  <meta name="theme-color" content="#071721">
+  <meta name="description" content="在线试玩《潮痕远征》，查询 71 个职业、43 类武器和 1,087 项技能。可下载 Windows 版离线游戏，支持本机双人对战。">
+  <meta property="og:title" content="潮痕远征 · Tidemark Expedition">
+  <meta property="og:description" content="一场从松灯林出发的横版冒险。浏览器试玩、职业图鉴和 Windows 下载。">
+  <meta property="og:image" content="https://superdeman.github.io/tidemark-expedition/social.jpg">
+  <meta property="og:image:alt" content="潮痕远征，镇港与破浪而来的帆船">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://superdeman.github.io/tidemark-expedition/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://superdeman.github.io/tidemark-expedition/">
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preload" href="./play/art/world/awakening/coral_anchor_t3.webp" as="image">
+  <script type="module" src="./app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main" data-en="Skip to content">跳到正文</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="./mark.svg" width="37" height="37" alt=""><span>TIDEMARK<small>EXPEDITION</small></span></a>
+    <nav aria-label="Site">
+      <a href="#classes" data-en="Classes">职业图鉴</a>
+      <a href="#footage" data-en="Gameplay">实战演示</a>
+      <a href="#downloads" data-en="Downloads">下载游戏</a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="locale" aria-label="Switch to English">EN</button>
+      <a href="https://github.com/SuperdeMan/tidemark-expedition">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap hero-stage">
+      <div class="hero-body">
+        <div class="kicker"><i></i><span data-en="SIDE-SCROLLING ACTION RPG">横版动作角色扮演</span></div>
+        <h1 id="title" lang="zh-CN">潮痕远征</h1>
+        <div class="subtitle" lang="en">TIDEMARK EXPEDITION</div>
+        <p data-en="Draw your blade, switch to a hand cannon, or wield an anchor. Set out alone or challenge a friend on the same screen.">从松灯林启程。拔刀迎击，架起手炮，或挥动船锚破阵。独自闯关，也能和身边的朋友同屏对战。</p>
+        <div class="main-actions">
+          <a class="button play" href="./play/"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2v16l14-8Z" fill="currentColor"/></svg><span data-en="Play in browser">浏览器试玩</span></a>
+          <a class="button secondary" href="#downloads"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8l5 5 5-5M3 14v3h14v-3" stroke="currentColor" stroke-width="2" fill="none"/></svg><span data-en="Download">离线下载</span></a>
+        </div>
+        <a class="mobile-roster" href="#classes" data-en="Browse all 71 classes ↓">先看 71 个职业 ↓</a>
+        <small class="platform" data-en="Chinese game UI · Desktop keyboard or gamepad · No sign-in">简体中文 · 电脑键盘或手柄 · 无需登录</small>
+      </div>
+      <div class="art">
+        <img class="sailor" src="./play/art/world/awakening/coral_anchor_t3.webp" alt="" width="640" height="360" fetchpriority="high">
+        <a class="hero-credit" href="#class-coral_anchor" data-en="Explore Harbor Warden  ↘">认识镇港 · 拔锚手　↘</a>
+      </div>
+    </div>
+  </section>
+  <dl class="wrap counts">
+    <div><dt data-en="Classes">可选职业</dt><dd>71</dd></div>
+    <div><dt data-en="Skills">职业技能</dt><dd>1,087</dd></div>
+    <div><dt data-en="Weapon types">武器类型</dt><dd>43</dd></div>
+    <div><dt data-en="Story stages">主线关卡</dt><dd>66</dd></div>
+  </dl>
+  <section class="wrap part" id="classes" aria-labelledby="class-title">
+    <div class="section-heading">
+      <div><div class="kicker">01 &nbsp; / &nbsp; ROSTER</div><h2 id="class-title" data-en="Choose a class">选一个职业</h2></div>
+      <p data-en="Search by class, weapon or Chinese skill name. Paste the class name into the game’s search box to find it.">按职业、武器或招式搜索。把职业名复制到游戏选人页即可查找。</p>
+    </div>
+    <div class="codex" hidden>
+      <div class="picker">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input id="query" type="search" aria-label="搜索职业、武器或招式" placeholder="试试「光剑」「拔刀式」或「手炮」" autocomplete="off">
+        </div>
+        <div class="picker-tabs" role="group" aria-label="Class group">
+          <button type="button" data-filter="all" aria-pressed="true" data-en="All">全部</button>
+          <button type="button" data-filter="base" aria-pressed="false" data-en="Core">基础职业</button>
+          <button type="button" data-filter="voyage" aria-pressed="false" data-en="Voyage">远航流派</button>
+          <span id="count" aria-live="polite"></span>
+        </div>
+        <div id="grid" aria-label="Class list"></div>
+        <div class="pagination">
+          <button id="prev" type="button" aria-label="上一页">←</button>
+          <output id="page"></output>
+          <button id="next" type="button" aria-label="下一页">→</button>
+        </div>
+      </div>
+      <article id="profile" aria-live="polite" aria-atomic="true">
+        <div class="plate"><img id="portrait" alt="" width="640" height="360" decoding="async"></div>
+        <div class="profile-info">
+          <span id="family"></span>
+          <div class="role-line"><h3 id="role-name"></h3><button id="copy" type="button" data-en="Copy Chinese name">复制职业名</button></div>
+          <div id="weapons"></div>
+          <div class="route-label" data-en="Practice sequence · default bindings">试炼招式 · 默认键位</div>
+          <ol id="chain"></ol>
+          <p id="advice"></p>
+          <div class="role-actions">
+            <button class="skill-link" id="all-skills" type="button" aria-haspopup="dialog" data-en="View all skills  ↗">查看全部招式　↗</button>
+            <button id="share" type="button" data-en="Copy link">复制职业链接</button>
+          </div>
+        </div>
+      </article>
+      <p id="no-results" hidden></p>
+    </div>
+    <noscript>请启用 JavaScript 浏览职业图鉴。<a href="./play/">进入游戏</a></noscript>
+    <div id="loading" role="status" data-en="Loading class data…">正在读取职业图鉴…</div>
+  </section>
+  <dialog id="skill-list" aria-labelledby="list-title">
+    <header><h3 id="list-title"></h3><button type="button" id="close-list" aria-label="关闭">×</button></header>
+    <div class="scroll"><p data-en="Skill names match the Chinese game UI. A key may have different assignments on the two hotbar pages.">按解锁等级排列。技能栏有两页，同一位置可对应不同招式。</p><ul id="skills"></ul></div>
+  </dialog>
+  <section class="wrap part" id="footage" aria-labelledby="video-title">
+    <div class="section-heading">
+      <div><div class="kicker">02 &nbsp; / &nbsp; GAMEPLAY</div><h2 id="video-title" data-en="See the fight">实战演示</h2></div>
+      <p data-en="Gunner, Striker, Elementalist, Halberd Vanguard and Weapon Master. Watch the hit counter in the top right.">重炮手、破阵拳师、四象术师、陷阵戟士和百兵剑士依次出场。右上角是连击数。</p>
+    </div>
+    <div class="reel">
+      <video loop muted playsinline controls preload="none" poster="./harbor.jpg" width="922" height="418" aria-label="横版实战 · Gameplay" src="./battle.mp4"></video>
+      <div class="instructions">
+        <h3 data-en="First fight">第一场战斗</h3>
+        <p data-en="Open 出征地图 and pick 松灯林. Line up your shadow with the enemy, then launch them and attack.">在出征地图选择松灯林。用上下方向键对齐敌人的脚下影子，挑空后接普攻。</p>
+        <dl>
+          <div><dt data-en="Move">移动</dt><dd><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></dd></div>
+          <div><dt data-en="Attack · Opener · Jump">普攻 · 起手 · 跳跃</dt><dd><kbd>X</kbd><kbd>Z</kbd><kbd>C</kbd></dd></div>
+          <div><dt data-en="Pause & bindings">暂停与改键</dt><dd><kbd>Esc</kbd></dd></div>
+        </dl>
+        <a class="text-link" id="guide" href="https://github.com/SuperdeMan/tidemark-expedition/blob/main/docs/PLAY.md" data-en="English quick start  ↗">新手指南　↗</a>
+      </div>
+    </div>
+  </section>
+  <section class="port" id="downloads" aria-labelledby="download-title">
+    <div class="wrap part">
+      <div class="section-heading">
+        <div><div class="kicker">03 &nbsp; / &nbsp; v1.0.28</div><h2 id="download-title" data-en="Take it offline">下载离线版</h2></div>
+        <p data-en="Both Windows packages share local saves. Web saves stay in the browser you play in. The game UI is in Simplified Chinese.">Windows 两种版本共用进度。浏览器按网址保存进度，不会和 Windows 版互相同步。</p>
+      </div>
+      <div class="downloads">
+        <a href="https://github.com/SuperdeMan/tidemark-expedition/releases/download/v1.0.28/tidemark-expedition-1.0.28-windows-x64.zip">
+          <span>WINDOWS &nbsp; / &nbsp; x64</span><b data-en="Portable ZIP">便携版</b>
+          <small data-en="Extract and run · WebView2 required">完整解压后运行，需要 WebView2</small>
+          <strong>ZIP &nbsp; · &nbsp; 270 MiB <span>↓</span></strong>
+        </a>
+        <a href="https://github.com/SuperdeMan/tidemark-expedition/releases/download/v1.0.28/tidemark-expedition-1.0.28-x64-setup.exe">
+          <span>WINDOWS &nbsp; / &nbsp; x64</span><b data-en="Offline installer">离线安装包</b>
+          <small data-en="Includes the WebView2 installer">附带 WebView2 离线安装程序</small>
+          <strong>EXE &nbsp; · &nbsp; 552 MiB <span>↓</span></strong>
+        </a>
+        <a href="https://github.com/SuperdeMan/tidemark-expedition/releases/download/v1.0.28/tidemark-expedition-1.0.28-web.zip">
+          <span>WEB &nbsp; / &nbsp; NODE.JS 22</span><b data-en="Local browser build">本机网页版</b>
+          <small data-en="Extract, then run node serve.mjs">解压后运行 node serve.mjs</small>
+          <strong>ZIP &nbsp; · &nbsp; 270 MiB <span>↓</span></strong>
+        </a>
+      </div>
+      <div class="download-note">
+        <span data-en="Windows builds are unsigned.">Windows 游戏程序与安装包未做代码签名。</span>
+        <a href="https://github.com/SuperdeMan/tidemark-expedition/releases/tag/v1.0.28" data-en="Release notes & checksums  ↗">版本说明与校验值　↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <a href="#top" class="brand"><img src="./mark.svg" width="32" height="32" alt=""> 潮痕远征</a>
+  <a href="https://github.com/SuperdeMan/tidemark-expedition" data-en="Source on GitHub">GitHub 源码</a>
+  <a href="https://github.com/SuperdeMan/tidemark-expedition/issues/new/choose" data-en="Feedback">反馈问题</a>
+  <a href="https://github.com/SuperdeMan/tidemark-expedition/blob/main/CONTENT.md" data-en="Content & credits">内容与许可</a>
+</div></footer>
+</body></html>
