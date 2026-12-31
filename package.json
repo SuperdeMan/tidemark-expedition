@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "typecheck:core": "tsc -p tsconfig.core.json --noEmit",
     "check:public": "node scripts/release/check-public.mjs",
-    "build:windows": "npm run check:public && npm run build && cargo build --manifest-path src-tauri/Cargo.toml --locked --release --features tauri/custom-protocol"
+    "build:windows": "npm run check:public && npm run build && cargo build --manifest-path src-tauri/Cargo.toml --locked --release --features tauri/custom-protocol",
+    "build:site": "npm run check:public && node scripts/release/build-site.mjs"
   },
   "dependencies": {
     "pixi.js": "^8.9.2",

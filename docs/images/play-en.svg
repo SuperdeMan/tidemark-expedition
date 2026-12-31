@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="44" viewBox="0 0 176 44" role="img" aria-label="Play in browser">
+  <title>Play in browser</title>
+  <defs><linearGradient id="base" x2="0" y2="1">
+    <stop stop-color="#ffdf9c"/>
+    <stop offset="1" stop-color="#efb65c"/>
+  </linearGradient></defs>
+  <rect x=".5" y=".5" width="175" height="43" rx="7" fill="url(#base)" stroke="#b78337"/>
+  <g transform="translate(20 12) scale(.9)" color="#172932" fill="#172932"><path d="M3 1.5 18 11 3 20.5Z"/></g>
+  <text x="102" y="27.7" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="15" font-weight="700" fill="#172932">Play in browser</text>
+</svg>

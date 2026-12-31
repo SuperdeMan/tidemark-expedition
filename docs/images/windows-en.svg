@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="44" viewBox="0 0 164 44" role="img" aria-label="Windows ZIP">
+  <title>Windows ZIP</title>
+  <defs><linearGradient id="base" x2="0" y2="1">
+    <stop stop-color="#196367"/>
+    <stop offset="1" stop-color="#0c484d"/>
+  </linearGradient></defs>
+  <rect x=".5" y=".5" width="163" height="43" rx="7" fill="url(#base)" stroke="#318587"/>
+  <g transform="translate(16 12) scale(.9)" color="#ecfbf7" fill="#ecfbf7"><path d="M10 1v13M4 9l6 6 6-6M2 15v5h16v-5" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/></g>
+  <text x="96" y="27.7" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="15" font-weight="700" fill="#ecfbf7">Windows ZIP</text>
+</svg>
