@@ -1,0 +1,4209 @@
+{
+  "short_sword": {
+    "45": [
+      {
+        "title": "雪鲛齿剑",
+        "via": "act4"
+      },
+      {
+        "title": "断汐刃",
+        "via": "act4"
+      },
+      null
+    ],
+    "50": [
+      {
+        "title": "赤铜短锋",
+        "via": "act4"
+      },
+      {
+        "title": "夜宴百刃",
+        "via": "act4"
+      },
+      null,
+      {
+        "keep": "m2_epic_elenoire_50",
+        "title": "空痕剑 · 黯星",
+        "via": "act4"
+      }
+    ],
+    "55": [
+      {
+        "title": "引雷针",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_kiln",
+        "title": "典藏 · 西陲五焰",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "星盘裂隙",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "幽舟短剑",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "旋岚刃",
+        "via": "guide"
+      },
+      {
+        "title": "破戒之牙",
+        "via": "guide"
+      }
+    ],
+    "75": [
+      {
+        "title": "七点幸运",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "龙眠诀",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "冷月双仪",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      {
+        "title": "霜云照影",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "m3_epic_great_elenoire_85",
+        "title": "空痕剑 · 晨星",
+        "via": "guide",
+        "originalLevel": 75
+      },
+      {
+        "keep": "relic_sunken_shard"
+      }
+    ]
+  },
+  "hand_cannon": {
+    "45": [
+      {
+        "title": "熔空炮",
+        "via": "act4"
+      },
+      null,
+      {
+        "keep": "relic_basalt",
+        "title": "典藏 · 地火回响",
+        "via": "act4"
+      }
+    ],
+    "50": [
+      {
+        "title": "铁甲公爵",
+        "via": "act4"
+      },
+      {
+        "title": "落日鲸",
+        "via": "act4"
+      },
+      {
+        "title": "嘶风男爵",
+        "via": "act4"
+      },
+      null
+    ],
+    "55": [
+      {
+        "title": "双星坠炮",
+        "via": "guide"
+      },
+      {
+        "title": "剥甲雷",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "悬泉炮",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "赤鳞长吼",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "翼弹礼炮",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "铸炮师手记",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      {
+        "title": "零时回环",
+        "via": "guide",
+        "otherLevels": [
+          65
+        ]
+      },
+      {
+        "title": "迷宫重炮",
+        "via": "guide"
+      }
+    ],
+    "80": [
+      {
+        "title": "雷堡轰鸣",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "极昼光束",
+        "via": "guide"
+      },
+      {
+        "title": "金锚重炮",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "m3_epic_hand_cannon_85"
+      },
+      {
+        "keep": "current85_hand_cannon"
+      }
+    ]
+  },
+  "boxing_glove": {
+    "45": [
+      {
+        "title": "寒晶拳套",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "50": [
+      {
+        "title": "燧石护腕",
+        "via": "act4"
+      },
+      null,
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "瞬雷拳",
+        "via": "guide"
+      },
+      {
+        "title": "赤拳沸血",
+        "via": "wiki"
+      },
+      null,
+      null,
+      {
+        "keep": "m2_epic_bates_glove_55"
+      },
+      {
+        "keep": "relic_roar",
+        "title": "典藏 · 赤狮拳衣",
+        "via": "guide",
+        "otherLevels": [
+          50
+        ]
+      }
+    ],
+    "60": [
+      {
+        "title": "雾散拳",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "怒鳞拳套",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "狮心铁拳",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "电弧连击",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "泉眼之核",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "街头擂主",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      {
+        "title": "雾隐拳",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      {
+        "title": "沉肘破绽",
+        "via": "guide"
+      },
+      null,
+      {
+        "keep": "dawn85_boxing_glove"
+      },
+      {
+        "keep": "current85_boxing_glove"
+      }
+    ]
+  },
+  "katana": {
+    "45": [
+      {
+        "title": "鸦纹",
+        "via": "act4"
+      },
+      null,
+      {
+        "keep": "relic_vermilion",
+        "title": "典藏 · 朱砂十字",
+        "via": "classic"
+      }
+    ],
+    "50": [
+      {
+        "title": "太刀·斗星",
+        "via": "act4"
+      },
+      {
+        "title": "鹤翁佩刀",
+        "via": "wiki"
+      },
+      {
+        "title": "月下赤舞",
+        "via": "wiki"
+      },
+      {
+        "keep": "relic_lunette",
+        "title": "典藏 · 月盈 · 星屑",
+        "via": "act4"
+      }
+    ],
+    "55": [
+      {
+        "title": "太刀·掠光",
+        "via": "guide"
+      },
+      {
+        "title": "雪野游猎",
+        "via": "wiki"
+      },
+      {
+        "title": "冻原蛇毒",
+        "via": "wiki"
+      },
+      {
+        "title": "寒玉惊梦",
+        "via": "wiki"
+      },
+      null,
+      {
+        "keep": "relic_red_reef",
+        "title": "典藏 · 赤脊断礁",
+        "via": "guide",
+        "otherLevels": [
+          15
+        ]
+      }
+    ],
+    "60": [
+      {
+        "title": "海崖绝锋",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "潮雾相拥",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "九鳞护心",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "骑将残刃",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "keep": "relic_cinder",
+        "title": "典藏 · 夜燃 · 残魂",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      {
+        "keep": "relic_dusk",
+        "title": "典藏 · 明灭逐影",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      }
+    ],
+    "85": [
+      {
+        "title": "分潮七叶",
+        "via": "guide"
+      },
+      {
+        "title": "三灯同辉",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "epic_wpn_tidescript_85"
+      },
+      {
+        "keep": "relic_plum",
+        "title": "典藏 · 白梅观心",
+        "via": "guide"
+      }
+    ]
+  },
+  "musket": {
+    "45": [
+      null,
+      null,
+      {
+        "keep": "relic_jade_scope",
+        "title": "典藏 · 潜鳞远镜",
+        "via": "act4"
+      }
+    ],
+    "50": [
+      {
+        "title": "云端猎铳",
+        "via": "act4"
+      },
+      {
+        "title": "旱海风沙",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "黑铁哨兵",
+        "via": "guide"
+      },
+      {
+        "title": "啸风长铳",
+        "via": "guide"
+      },
+      {
+        "title": "古王的枪刺",
+        "via": "classic"
+      },
+      null,
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "夜巡猎手",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "铁匠卫队枪",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "镇邪九纹",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "旧式单发铳",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "龙焰裁决",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "一寸定规",
+        "via": "guide"
+      },
+      {
+        "title": "灰塔密令",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_musket"
+      },
+      {
+        "keep": "epic_wpn_gunner_musket_85"
+      }
+    ]
+  },
+  "knuckle": {
+    "45": [
+      {
+        "title": "沉岩指虎",
+        "via": "act4"
+      },
+      {
+        "title": "回忆之砂",
+        "via": "act4"
+      },
+      {
+        "title": "霜狼手甲",
+        "via": "classic"
+      }
+    ],
+    "50": [
+      {
+        "title": "碎山掌套",
+        "via": "act4",
+        "otherLevels": [
+          10
+        ]
+      },
+      {
+        "title": "罗网缚心",
+        "via": "act4"
+      },
+      {
+        "title": "冷锋散灵",
+        "via": "act4"
+      },
+      null
+    ],
+    "55": [
+      {
+        "title": "冥焰虎啸",
+        "via": "guide"
+      },
+      {
+        "title": "翔龙逐日",
+        "via": "classic"
+      },
+      {
+        "title": "赤誓手套",
+        "via": "classic"
+      },
+      null,
+      null,
+      {
+        "keep": "relic_greenhand",
+        "title": "典藏 · 莲芯护手",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "穹顶啸鸣",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "断恶掌",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "裂骨拳衣",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "山君守势",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "异域之主",
+        "via": "guide"
+      },
+      {
+        "title": "云翼手套",
+        "via": "guide"
+      }
+    ],
+    "85": [
+      {
+        "title": "穿云寸劲",
+        "via": "guide"
+      },
+      {
+        "title": "鸣羽引雷",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_knuckle"
+      },
+      {
+        "keep": "epic_wpn_nen_knuckle_85"
+      }
+    ]
+  },
+  "lightsabre": {
+    "45": [
+      {
+        "title": "步云光刃",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "50": [
+      null,
+      {
+        "keep": "relic_heliograph",
+        "title": "典藏 · 日珥 · 焚昼",
+        "via": "act4"
+      },
+      {
+        "keep": "relic_forked_sky",
+        "title": "典藏 · 分天脊",
+        "via": "act4"
+      },
+      {
+        "keep": "relic_refraction",
+        "title": "典藏 · 折镜 · 破障",
+        "via": "act4"
+      }
+    ],
+    "55": [
+      {
+        "title": "苍白骨脊",
+        "via": "guide"
+      },
+      {
+        "title": "寒雾剑心",
+        "via": "wiki"
+      },
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_carillon",
+        "title": "典藏 · 千钟白昼",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "暮血歌",
+        "via": "guide"
+      },
+      {
+        "title": "刹那流辉",
+        "via": "guide"
+      },
+      null
+    ],
+    "65": [
+      {
+        "title": "晚霞烈刃",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "霜鳞长怒",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "断誓血光",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      null,
+      {
+        "keep": "relic_blue_wake",
+        "title": "典藏 · 泪冠 · 霞潮",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      }
+    ],
+    "85": [
+      null,
+      null,
+      null,
+      {
+        "keep": "m3_epic_balmung_85",
+        "title": "弧月留白",
+        "via": "guide"
+      },
+      {
+        "keep": "epic_wpn_daychord_85"
+      },
+      {
+        "keep": "relic_thunder_rim",
+        "title": "典藏 · 雷轮 · 断弦",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      }
+    ]
+  },
+  "bowgun": {
+    "45": [
+      {
+        "title": "黑羽骑弩",
+        "via": "act4"
+      },
+      null,
+      {
+        "keep": "relic_arc",
+        "title": "典藏 · 鸣弦闪弧",
+        "via": "classic"
+      }
+    ],
+    "50": [
+      {
+        "title": "鬼龙弦",
+        "via": "act4"
+      },
+      {
+        "title": "风眼星弩",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "红铜连弩",
+        "via": "guide"
+      },
+      {
+        "title": "宵影疾矢",
+        "via": "wiki"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "裂隙诱饵",
+        "via": "guide"
+      },
+      {
+        "title": "明渊手弩",
+        "via": "guide"
+      },
+      null
+    ],
+    "65": [
+      {
+        "title": "终钟弩",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "天罚弩",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "北境军图",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "七曜齐射",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "双焰寒莲",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      {
+        "title": "统帅战弩",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_bowgun"
+      },
+      {
+        "keep": "epic_wpn_spitfire_bowgun_85"
+      }
+    ]
+  },
+  "claw": {
+    "45": [
+      {
+        "title": "鹰眼利爪",
+        "via": "act4"
+      },
+      {
+        "title": "女巫残像",
+        "via": "act4"
+      },
+      null
+    ],
+    "50": [
+      {
+        "title": "绯鳞爪",
+        "via": "act4"
+      },
+      {
+        "title": "沥血爪",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "翠毒蜃龙",
+        "via": "guide"
+      },
+      {
+        "title": "紫电钩",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "猩红蝎尾",
+        "via": "guide"
+      },
+      null,
+      {
+        "keep": "relic_talon",
+        "title": "典藏 · 忘川三爪",
+        "via": "guide"
+      }
+    ],
+    "65": [
+      {
+        "title": "黑帆夜袭",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "拳场之主",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "雾中追迹",
+        "via": "guide"
+      },
+      {
+        "title": "蛇毒钩",
+        "via": "guide"
+      },
+      null
+    ],
+    "80": [
+      {
+        "title": "冥巷回声",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "怒风魔爪",
+        "via": "guide"
+      },
+      {
+        "title": "双生爪",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_claw"
+      },
+      {
+        "keep": "epic_wpn_brawler_claw_85"
+      }
+    ]
+  },
+  "bludgeon": {
+    "45": [
+      {
+        "title": "盘木蟒槌",
+        "via": "act4"
+      },
+      {
+        "title": "回声石槌",
+        "via": "act4"
+      },
+      null
+    ],
+    "50": [
+      {
+        "title": "吞魂巨棒",
+        "via": "act4"
+      },
+      {
+        "title": "噬灵铜柱",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "深井之眼",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_dynamo",
+        "title": "典藏 · 双轮鸣电",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "雷麟",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "锻炉金锤",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "震心槌",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "叛誓之石",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "风灾碑",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "冬枝星槌",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null,
+      null,
+      null,
+      {
+        "keep": "epic_wpn_yang_bludgeon_85",
+        "title": "凌岳钝刃",
+        "via": "guide"
+      },
+      {
+        "keep": "current85_bludgeon"
+      }
+    ]
+  },
+  "auto_gun": {
+    "45": [
+      {
+        "title": "沙响短铳",
+        "via": "act4",
+        "otherLevels": [
+          30
+        ]
+      },
+      {
+        "title": "守鳞手枪",
+        "via": "classic"
+      },
+      null
+    ],
+    "50": [
+      {
+        "title": "云隼",
+        "via": "act4"
+      },
+      {
+        "title": "夜航猎枪",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "毒牙连发",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_glint",
+        "title": "典藏 · 镜闪",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "烈日短焰",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "微型电池枪",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "黄沙渡客",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "试制短铳",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "绯焰蛇",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "火力全开",
+        "via": "guide"
+      },
+      {
+        "title": "铸兵之怒",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "epic_wpn_mechanic_autogun_85"
+      },
+      {
+        "keep": "current85_auto_gun"
+      }
+    ]
+  },
+  "tonfa": {
+    "45": [
+      null,
+      null,
+      {
+        "keep": "relic_jade_hook",
+        "title": "典藏 · 青龙幻拐",
+        "via": "act4",
+        "otherLevels": [
+          20
+        ]
+      }
+    ],
+    "50": [
+      {
+        "title": "映月双拐",
+        "via": "act4"
+      },
+      {
+        "title": "惊雷拐",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "逐影短棍",
+        "via": "guide"
+      },
+      {
+        "title": "破魔双棍",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "巨象白牙",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "蝶翼残红",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "飓风拐",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "暗契之握",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "星火双杵",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "金雕尾羽",
+        "via": "guide"
+      },
+      {
+        "title": "晨金双拐",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_tonfa"
+      },
+      {
+        "keep": "epic_wpn_fighter_tonfa_85"
+      }
+    ]
+  },
+  "zanbato": {
+    "45": [
+      {
+        "title": "地脉断剑",
+        "via": "act4"
+      },
+      {
+        "title": "焚空巨剑",
+        "via": "act4",
+        "otherLevels": [
+          20
+        ]
+      },
+      null
+    ],
+    "50": [
+      {
+        "title": "龙怒重锋",
+        "via": "act4"
+      },
+      {
+        "title": "翼旗巨剑",
+        "via": "act4"
+      },
+      null,
+      {
+        "keep": "relic_verdigris",
+        "title": "典藏 · 龙纹岔路",
+        "via": "act4"
+      }
+    ],
+    "55": [
+      {
+        "title": "黑龙残牙",
+        "via": "guide"
+      },
+      {
+        "title": "咒枝长剑",
+        "via": "wiki"
+      },
+      {
+        "title": "铁律重刃",
+        "via": "wiki"
+      },
+      {
+        "title": "暮血砍刀",
+        "via": "wiki"
+      },
+      {
+        "keep": "m2_epic_apophis_55"
+      },
+      {
+        "keep": "relic_meridian",
+        "title": "典藏 · 七宿定盘",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "归途密钥",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "深牢枷锁",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "盾墙卫士",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "玄铁钝锋",
+        "via": "guide"
+      },
+      {
+        "title": "魔语碑剑",
+        "via": "guide"
+      },
+      null
+    ],
+    "80": [
+      {
+        "title": "断狱",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "晨阳双仪",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      {
+        "title": "断云无锋",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "relic_sunken_slab"
+      },
+      {
+        "keep": "current85_zanbato"
+      }
+    ]
+  },
+  "revolver": {
+    "45": [
+      {
+        "title": "鹤湾左轮",
+        "via": "act4"
+      },
+      {
+        "title": "收魂轮",
+        "via": "act4"
+      },
+      {
+        "title": "逐魇猎手",
+        "via": "act4",
+        "originalLevel": 15
+      }
+    ],
+    "50": [
+      {
+        "title": "末路准星",
+        "via": "act4"
+      },
+      null,
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "雷纹双刃",
+        "via": "guide"
+      },
+      {
+        "title": "疾破六响",
+        "via": "wiki"
+      },
+      {
+        "title": "流金之瞳",
+        "via": "wiki"
+      },
+      null,
+      {
+        "keep": "m2_epic_ranger_fate_55"
+      },
+      {
+        "keep": "relic_sundown",
+        "title": "典藏 · 余晖骑行",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "枪匠烙印",
+        "via": "guide"
+      },
+      {
+        "title": "霜刺",
+        "via": "guide"
+      },
+      {
+        "title": "终章烙印",
+        "via": "wiki"
+      }
+    ],
+    "65": [
+      {
+        "title": "赤蛇燎原",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "金蟒重轮",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "旧仇",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "夜半梦呓",
+        "via": "guide"
+      },
+      {
+        "title": "独酌",
+        "via": "guide"
+      }
+    ],
+    "85": [
+      {
+        "title": "逐风者",
+        "via": "guide"
+      },
+      {
+        "title": "落雨连珠",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_revolver"
+      },
+      {
+        "keep": "current85_revolver"
+      }
+    ]
+  },
+  "gauntlet": {
+    "45": [
+      {
+        "title": "雷轮护臂",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "50": [
+      {
+        "title": "星涡铁臂",
+        "via": "act4"
+      },
+      {
+        "title": "龙潮铠",
+        "via": "act4"
+      },
+      {
+        "title": "岩工假肢",
+        "via": "act4"
+      },
+      null
+    ],
+    "55": [
+      {
+        "title": "怒涛龙臂",
+        "via": "guide"
+      },
+      {
+        "title": "沸铁拳",
+        "via": "guide"
+      },
+      {
+        "title": "星陨重臂",
+        "via": "classic"
+      },
+      null,
+      null,
+      null
+    ],
+    "60": [
+      null,
+      null,
+      {
+        "keep": "relic_iron_fist",
+        "title": "典藏 · 铜狮荣章",
+        "via": "guide"
+      }
+    ],
+    "65": [
+      {
+        "title": "寒魄铁拳",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "长星哀鸣",
+        "via": "guide"
+      },
+      {
+        "title": "千斤铠",
+        "via": "guide"
+      }
+    ],
+    "75": [
+      {
+        "title": "执法铁臂",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "断翼魔掌",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "赌命轮盘",
+        "via": "guide"
+      },
+      {
+        "title": "未封铆钉",
+        "via": "guide"
+      },
+      {
+        "title": "迅虎臂甲",
+        "via": "guide"
+      },
+      null,
+      {
+        "keep": "epic_wpn_grappler_gauntlet_85"
+      },
+      {
+        "keep": "current85_gauntlet"
+      }
+    ]
+  },
+  "rod": {
+    "45": [
+      {
+        "title": "灰鼠吹笛人",
+        "via": "act4"
+      },
+      {
+        "title": "卧虎杖",
+        "via": "act4"
+      },
+      null
+    ],
+    "50": [
+      {
+        "title": "森语铃",
+        "via": "act4"
+      },
+      {
+        "title": "流火枝",
+        "via": "act4",
+        "otherLevels": [
+          30
+        ]
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "雷页法典",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_grin",
+        "title": "典藏 · 弯月猫铃",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "铜铃猫杖",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "雪龙须",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "眠兔枝",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "守门杖",
+        "via": "guide",
+        "elements": [
+          "ice",
+          "light"
+        ]
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "高空之境",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "牧童警哨",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      {
+        "title": "林冠王印",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_rod"
+      },
+      {
+        "keep": "epic_wpn_summoner_rod_85"
+      }
+    ]
+  },
+  "scythe": {
+    "45": [
+      {
+        "title": "霜螳螂",
+        "via": "act4"
+      },
+      {
+        "title": "逆风界",
+        "via": "act4"
+      },
+      null
+    ],
+    "50": [
+      {
+        "title": "深夜巡狩镰",
+        "via": "act4"
+      },
+      {
+        "title": "毒脊齿",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "血潮引渡",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_soul_hook",
+        "title": "典藏 · 苍骨月镰",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "断罪战镰",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "兽群初祖",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "寂灭刃心",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "锁龙环骨",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "雪中长吟",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      {
+        "title": "极刑镰",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      }
+    ],
+    "85": [
+      {
+        "title": "幽渊律令",
+        "via": "guide"
+      },
+      {
+        "title": "渡魂契",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_scythe"
+      },
+      {
+        "keep": "epic_wpn_avenger_scythe_85"
+      }
+    ]
+  },
+  "dagger": {
+    "45": [
+      {
+        "title": "屏息刃",
+        "via": "classic"
+      },
+      null,
+      null
+    ],
+    "50": [
+      {
+        "title": "赤潮曲刃",
+        "via": "classic"
+      },
+      {
+        "title": "旅火短匕",
+        "via": "thief"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "冷月凝露",
+        "via": "guide"
+      },
+      {
+        "title": "乱流匕",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_sunsting",
+        "title": "典藏 · 疾晖",
+        "via": "classic"
+      }
+    ],
+    "60": [
+      {
+        "title": "寂静终章",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "灰界统领",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "黄泉使者",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "夜月牙",
+        "via": "guide",
+        "otherLevels": [
+          65
+        ]
+      },
+      {
+        "title": "浸血之誓",
+        "via": "guide"
+      },
+      {
+        "title": "蓝旋风",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      }
+    ],
+    "80": [
+      {
+        "title": "深潭伏龙",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "银妆短刀",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      {
+        "title": "霜银魄",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_dagger"
+      },
+      {
+        "keep": "epic_wpn_rogue_dagger_85"
+      }
+    ]
+  },
+  "staff": {
+    "45": [
+      {
+        "title": "预言者的指针",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "50": [
+      {
+        "title": "花妖枝杖",
+        "via": "act4"
+      },
+      {
+        "title": "海葵触枝",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "缄默之杖",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      {
+        "keep": "m2_epic_forbidden_staff_55"
+      },
+      {
+        "keep": "relic_quill",
+        "title": "典藏 · 缄言金羽",
+        "via": "guide",
+        "otherLevels": [
+          50
+        ]
+      }
+    ],
+    "60": [
+      {
+        "title": "古贤枝",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "女巫金柄",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "逆月长杖",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "北境星图",
+        "via": "guide"
+      },
+      {
+        "title": "唤灾法杖",
+        "via": "guide"
+      },
+      null
+    ],
+    "80": [
+      {
+        "title": "林中童话",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "贤人长杖",
+        "via": "guide"
+      },
+      {
+        "title": "缄思长枝",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_staff"
+      },
+      {
+        "keep": "current85_staff"
+      }
+    ]
+  },
+  "totem": {
+    "45": [
+      {
+        "title": "镇地柱",
+        "via": "act4"
+      },
+      null,
+      {
+        "keep": "relic_reef",
+        "title": "典藏 · 石晶潮柱",
+        "via": "act4"
+      }
+    ],
+    "50": [
+      {
+        "title": "雪族五色柱",
+        "via": "act4"
+      },
+      {
+        "title": "回潮之触",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "邪瞳",
+        "via": "guide"
+      },
+      {
+        "title": "战狼之柱",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      {
+        "keep": "m2_epic_heavenly_totem_55"
+      }
+    ],
+    "60": [
+      {
+        "title": "原野神谕",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "暮影石柱",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "寒月破碎",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "连风骤电",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "九龙门阙",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "风雷柱",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      {
+        "title": "星云倒影",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_totem"
+      },
+      {
+        "keep": "current85_totem"
+      }
+    ]
+  },
+  "twin_blade": {
+    "45": [
+      {
+        "title": "螺线双锋",
+        "via": "classic"
+      },
+      null,
+      null
+    ],
+    "50": [
+      {
+        "title": "烈芯双锋",
+        "via": "classic"
+      },
+      null,
+      null,
+      {
+        "keep": "relic_swift",
+        "title": "典藏 · 银翼双流",
+        "via": "classic"
+      }
+    ],
+    "55": [
+      {
+        "title": "执雷双剑",
+        "via": "guide"
+      },
+      {
+        "title": "折甲双牙",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "琉璃并蒂",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "血月双辉",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "银夜吞空",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "超速双刃",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "千月幻影",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "逆命双轨",
+        "via": "guide"
+      },
+      {
+        "title": "暮色双剑",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      {
+        "title": "回旋双环",
+        "via": "guide"
+      },
+      null,
+      {
+        "keep": "m5_epic_twin_blade_85"
+      },
+      {
+        "keep": "current85_twin_blade"
+      }
+    ]
+  },
+  "pole": {
+    "45": [
+      {
+        "title": "青鳞圆舞棍",
+        "via": "act4"
+      },
+      {
+        "title": "旧港守棍",
+        "via": "act4"
+      },
+      {
+        "title": "月牙脊杖",
+        "via": "act4",
+        "otherLevels": [
+          10
+        ]
+      }
+    ],
+    "50": [
+      {
+        "title": "锁魂长棍",
+        "via": "act4"
+      },
+      {
+        "title": "贤者伏魔杖",
+        "via": "act4"
+      },
+      null,
+      {
+        "keep": "relic_red_staff",
+        "title": "典藏 · 随心朱棍",
+        "via": "act4"
+      }
+    ],
+    "55": [
+      {
+        "title": "失控木鸭",
+        "via": "guide"
+      },
+      {
+        "title": "断刃棍",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "远岸战棍",
+        "via": "guide"
+      },
+      {
+        "title": "幻光长棍",
+        "via": "guide"
+      },
+      null
+    ],
+    "65": [
+      {
+        "title": "暗河引诱",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "冻晶长棍",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "闪星手杖",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "斜行白马",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "甜心指挥棒",
+        "via": "guide"
+      },
+      {
+        "title": "纹印宗匠",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_pole"
+      },
+      {
+        "keep": "epic_wpn_mage_pole_85"
+      }
+    ]
+  },
+  "battle_axe": {
+    "45": [
+      {
+        "title": "碎星斧",
+        "via": "act4"
+      },
+      {
+        "title": "牛首战斧",
+        "via": "act4",
+        "otherLevels": [
+          25
+        ]
+      },
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_brass_ox",
+        "title": "典藏 · 金牛齿轮",
+        "via": "act4"
+      }
+    ],
+    "55": [
+      {
+        "title": "风眼裂斧",
+        "via": "guide"
+      },
+      {
+        "title": "裂铠锋",
+        "via": "guide"
+      },
+      {
+        "title": "巨人疾风斧",
+        "via": "classic"
+      },
+      {
+        "title": "铁卫旧斧",
+        "via": "classic"
+      },
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "神谕者",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "伐木人",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "亡灵战斧",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "混沌初开",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "蚀骨断锋",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "山岳之父",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      },
+      {
+        "title": "断誓大锤",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "m3_epic_battle_axe_85"
+      },
+      {
+        "keep": "current85_battle_axe"
+      }
+    ]
+  },
+  "cane": {
+    "45": [
+      {
+        "title": "暮使手杖",
+        "via": "classic"
+      },
+      null,
+      null
+    ],
+    "50": [
+      {
+        "title": "缚魂指",
+        "via": "classic"
+      },
+      null,
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "蓝影杖",
+        "via": "guide"
+      },
+      {
+        "title": "嗜血残灵",
+        "via": "classic"
+      },
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_regent",
+        "title": "典藏 · 王冠野望",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "幽铃",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "幽舟杖",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "回魂印杖",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "咒师拐杖",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "悬星悲歌",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "蛛后节杖",
+        "via": "guide"
+      },
+      {
+        "title": "绝夜之枝",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_cane"
+      },
+      {
+        "keep": "current85_cane"
+      }
+    ]
+  },
+  "spear": {
+    "45": [
+      {
+        "title": "石脉长矛",
+        "via": "act4"
+      },
+      {
+        "title": "焰纹戟",
+        "via": "act4"
+      },
+      {
+        "title": "洗尘矛",
+        "via": "classic"
+      }
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_drake",
+        "title": "典藏 · 赤龙守契",
+        "via": "act4"
+      }
+    ],
+    "55": [
+      {
+        "title": "驱邪长枪",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      {
+        "title": "火山之心",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "白翼长矛",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "近卫之矛",
+        "via": "guide"
+      },
+      {
+        "title": "傲云枪",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      }
+    ],
+    "75": [
+      {
+        "title": "独秀枪花",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "天命长矛",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "胜利羽矛",
+        "via": "guide"
+      },
+      {
+        "title": "未铭枪尖",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_spear"
+      },
+      {
+        "keep": "epic_wpn_bm_spear_85"
+      }
+    ]
+  },
+  "cross": {
+    "45": [
+      {
+        "title": "流浪圣徽",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "50": [
+      {
+        "title": "云阶圣辉",
+        "via": "act4"
+      },
+      {
+        "title": "堕骑士遗徽",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "赴险者",
+        "via": "guide"
+      },
+      {
+        "title": "医者之光",
+        "via": "classic"
+      },
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_quartz_cross",
+        "title": "典藏 · 晶誓十字",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "长夜誓词",
+        "via": "guide"
+      },
+      {
+        "title": "净尘十字",
+        "via": "guide"
+      },
+      null
+    ],
+    "65": [
+      {
+        "title": "无名墓碑",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "末路烛火",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "不饱之渊",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "古木暮影",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "诅咒遗物",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      {
+        "title": "守夜天佑",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_cross"
+      },
+      {
+        "keep": "epic_wpn_crusader_cross_85"
+      }
+    ]
+  },
+  "chakra_weapon": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      null,
+      null,
+      {
+        "keep": "relic_inktip",
+        "title": "典藏 · 墨羽飞尖",
+        "via": "guide"
+      }
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "蟾火",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "暮刺",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "影契",
+        "via": "guide"
+      },
+      {
+        "title": "冲霄焰",
+        "via": "guide"
+      }
+    ],
+    "85": [
+      {
+        "title": "无尽环刃",
+        "via": "guide"
+      },
+      {
+        "title": "六转轮",
+        "via": "guide"
+      },
+      {
+        "title": "烈心飞刃",
+        "via": "guide"
+      },
+      null,
+      {
+        "keep": "m5_epic_chakra_85"
+      },
+      {
+        "keep": "current85_chakra_weapon"
+      }
+    ]
+  },
+  "broomstick": {
+    "45": [
+      {
+        "title": "深夜裙摆",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "50": [
+      {
+        "title": "鬼面长帚",
+        "via": "act4"
+      },
+      null,
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "岔路签",
+        "via": "wiki"
+      },
+      {
+        "title": "万里长影",
+        "via": "wiki"
+      },
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_chalk",
+        "title": "典藏 · 虹色涂鸦",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "幸运绒球",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "危机巡航员",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "灰蛇魔帚",
+        "via": "guide",
+        "otherLevels": [
+          60
+        ]
+      },
+      {
+        "title": "战神长眉",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      }
+    ],
+    "75": [
+      {
+        "title": "南瓜小车",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "流云赶月",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "封印魔帚",
+        "via": "guide"
+      },
+      {
+        "title": "北风落雪",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      {
+        "title": "竹狸清扫机",
+        "via": "guide"
+      },
+      {
+        "title": "珊瑚海拍",
+        "via": "guide"
+      },
+      {
+        "keep": "dawn85_broomstick"
+      },
+      {
+        "keep": "epic_wpn_witch_broom_85"
+      }
+    ]
+  },
+  "rosary": {
+    "45": [
+      {
+        "title": "墨泉珠",
+        "via": "act4"
+      },
+      {
+        "title": "古国驱邪珠",
+        "via": "act4"
+      },
+      null
+    ],
+    "50": [
+      {
+        "title": "逐龙珠",
+        "via": "act4"
+      },
+      {
+        "title": "串影佛珠",
+        "via": "act4"
+      },
+      null,
+      null
+    ],
+    "55": [
+      {
+        "title": "斩穹链",
+        "via": "guide"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_lapis",
+        "title": "典藏 · 逐月琉璃",
+        "via": "guide"
+      }
+    ],
+    "60": [
+      {
+        "title": "祈者哀歌",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "65": [
+      {
+        "title": "疫尘法珠",
+        "via": "guide"
+      }
+    ],
+    "70": [
+      {
+        "title": "御鳞珠",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "灵兽守环",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "梦泽珠",
+        "via": "guide"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "明慧经",
+        "via": "guide"
+      },
+      {
+        "title": "金线菩提",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_rosary"
+      },
+      {
+        "keep": "epic_wpn_priest_rosary_85"
+      }
+    ]
+  },
+  "long_lance": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      null,
+      null,
+      {
+        "keep": "relic_iceflag",
+        "title": "典藏 · 霜旗一闪",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      }
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "四海平",
+        "via": "guide"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "军令长虹",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "竹下摇青",
+        "via": "guide"
+      },
+      {
+        "title": "照影穿云",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      }
+    ],
+    "85": [
+      {
+        "title": "苍月征令",
+        "via": "guide",
+        "elements": [
+          "ice"
+        ]
+      },
+      {
+        "title": "蛇脊长枪",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_long_lance"
+      },
+      {
+        "keep": "epic_wpn_lancer_lance_85"
+      }
+    ]
+  },
+  "halberd": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "60": [
+      null,
+      null,
+      {
+        "keep": "relic_red_crest",
+        "title": "典藏 · 赤骨长锋",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      }
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "白浪奔雷",
+        "via": "guide",
+        "elements": [
+          "light"
+        ]
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "赤焰凌霄",
+        "via": "guide"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "黑潮绝音",
+        "via": "guide",
+        "elements": [
+          "dark"
+        ]
+      },
+      {
+        "title": "铁锁孤城",
+        "via": "guide",
+        "elements": [
+          "fire"
+        ]
+      }
+    ],
+    "85": [
+      {
+        "title": "青锋偃月",
+        "via": "guide"
+      },
+      {
+        "title": "戍关画戟",
+        "via": "guide"
+      },
+      null,
+      null,
+      {
+        "keep": "m5_epic_halberd_85"
+      },
+      {
+        "keep": "current85_halberd"
+      }
+    ]
+  },
+  "sun_lance": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_sun_rush"
+      }
+    ],
+    "60": [
+      {
+        "title": "猎兽人",
+        "via": "world",
+        "foreign": "Wild Tracker"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "晴空遗珍",
+        "via": "world",
+        "foreign": "Heirloom of Noon"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "熔岩长锋",
+        "via": "world",
+        "foreign": "Lava Pike"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "孤星闪",
+        "via": "world",
+        "foreign": "Lone Flash"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "锯浪鲨齿",
+        "via": "world",
+        "foreign": "Sawtooth Tide"
+      },
+      {
+        "title": "星阵长雨",
+        "via": "voyage",
+        "code": 114020380
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_sun_lance"
+      },
+      {
+        "keep": "current85_sun_lance"
+      }
+    ]
+  },
+  "shade_lance": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_night_rush"
+      }
+    ],
+    "60": [
+      {
+        "title": "坠星暗矛",
+        "via": "world",
+        "foreign": "Fallen Star"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "金甲哨兵",
+        "via": "world",
+        "foreign": "Gilded Sentry"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "蜂后之刺",
+        "via": "world",
+        "foreign": "Queen Sting"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "脊骨锥",
+        "via": "world",
+        "foreign": "Spine Drill"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "暗渊尖鸣",
+        "via": "world",
+        "foreign": "Shriek Below"
+      },
+      {
+        "title": "无声夜袭",
+        "via": "voyage",
+        "code": 114030381
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_shade_lance"
+      },
+      {
+        "keep": "current85_shade_lance"
+      }
+    ]
+  },
+  "long_sabre": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_swell"
+      }
+    ],
+    "60": [
+      {
+        "title": "记忆花",
+        "via": "world",
+        "foreign": "Memory Flower"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "白璧",
+        "via": "world",
+        "foreign": "White Jade"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "热翼",
+        "via": "world",
+        "foreign": "Thermal Wings"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "暮色法度",
+        "via": "world",
+        "foreign": "Dusk Code"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "登王之阶",
+        "via": "world",
+        "foreign": "Steps to the Crown"
+      },
+      {
+        "title": "新月长刃",
+        "via": "voyage",
+        "code": 116000399
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_long_sabre"
+      },
+      {
+        "keep": "current85_long_sabre"
+      }
+    ]
+  },
+  "court_blade": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_rose"
+      }
+    ],
+    "60": [
+      {
+        "title": "绯红密令",
+        "via": "world",
+        "foreign": "Scarlet Dispatch"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "牙人的筹码",
+        "via": "world",
+        "foreign": "The Broker"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "暗潮猎兵",
+        "via": "world",
+        "foreign": "Tide Hunter"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "逐迹短刀",
+        "via": "world",
+        "foreign": "Trail Cutter"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "总督佩刀",
+        "via": "world",
+        "foreign": "Governor's Steel"
+      },
+      {
+        "title": "灵砂悲鸣",
+        "via": "voyage",
+        "code": 116010376
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_court_blade"
+      },
+      {
+        "keep": "current85_court_blade"
+      }
+    ]
+  },
+  "maul_blade": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_breaker"
+      }
+    ],
+    "60": [
+      {
+        "title": "弹壳残片",
+        "via": "world",
+        "foreign": "Shell Shard"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "重誓",
+        "via": "world",
+        "foreign": "Heavy Oath"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "割火锯刃",
+        "via": "world",
+        "foreign": "Burning Teeth"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "典礼巨剑",
+        "via": "world",
+        "foreign": "Ceremonial Edge"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "天穹重压",
+        "via": "world",
+        "foreign": "Skyfall Weight"
+      },
+      {
+        "title": "荒野齿锯",
+        "via": "voyage",
+        "code": 116020376
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_maul_blade"
+      },
+      {
+        "keep": "current85_maul_blade"
+      }
+    ]
+  },
+  "flux_blade": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_generator"
+      }
+    ],
+    "60": [
+      {
+        "title": "初代原芯",
+        "via": "world",
+        "foreign": "First Core"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "感应锋",
+        "via": "world",
+        "foreign": "Sensor Blade"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "脉动线圈",
+        "via": "world",
+        "foreign": "Pulse Coil"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "流辉之刃",
+        "via": "world",
+        "foreign": "Riverlight"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "过载星芒",
+        "via": "world",
+        "foreign": "Overdrive Star"
+      },
+      {
+        "title": "超导晶核",
+        "via": "voyage",
+        "code": 116030411
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_flux_blade"
+      },
+      {
+        "keep": "current85_flux_blade"
+      }
+    ]
+  },
+  "harp_bow": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_lyre"
+      }
+    ],
+    "60": [
+      {
+        "title": "风中歌翼",
+        "via": "korea",
+        "foreign": "Song of Wind"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "西岸小调",
+        "via": "korea",
+        "foreign": "Western Air"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "月外弦",
+        "via": "korea",
+        "foreign": "Outer String"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "冷调",
+        "via": "korea",
+        "foreign": "Cold Chord"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "耳语双声",
+        "via": "voyage",
+        "code": 117000254
+      },
+      {
+        "title": "弦上雷鸣",
+        "via": "korea",
+        "foreign": "String Thunder"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_harp_bow"
+      },
+      {
+        "keep": "current85_harp_bow"
+      }
+    ]
+  },
+  "pulley_bow": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_pulley"
+      }
+    ],
+    "60": [
+      {
+        "title": "三箭同发",
+        "via": "korea",
+        "foreign": "Three Flights"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "雪山药篓",
+        "via": "korea",
+        "foreign": "Snow Forager"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "海马长弓",
+        "via": "korea",
+        "foreign": "Seahorse"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "锯锋弓",
+        "via": "korea",
+        "foreign": "Saw Bow"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "雾径春花",
+        "via": "travel",
+        "foreign": "Fog Blossom"
+      },
+      {
+        "title": "迷途引路人",
+        "via": "voyage",
+        "code": 117010255
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_pulley_bow"
+      },
+      {
+        "keep": "current85_pulley_bow"
+      }
+    ]
+  },
+  "heavy_bow": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_windlass"
+      }
+    ],
+    "60": [
+      {
+        "title": "城防新兵弩",
+        "via": "korea",
+        "foreign": "City Cadet"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "三道戒令",
+        "via": "korea",
+        "foreign": "Three Edicts"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "寒原猎手",
+        "via": "korea",
+        "foreign": "Icefield Scout",
+        "elements": [
+          "ice"
+        ]
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "归初心",
+        "via": "korea",
+        "foreign": "First Promise"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "木偶友人",
+        "via": "voyage",
+        "code": 117020247
+      },
+      {
+        "title": "骨林行者",
+        "via": "korea",
+        "foreign": "Bonewood"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_heavy_bow"
+      },
+      {
+        "keep": "current85_heavy_bow"
+      }
+    ]
+  },
+  "spirit_bow": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_orchid"
+      }
+    ],
+    "60": [
+      {
+        "title": "星芒残片",
+        "via": "korea",
+        "foreign": "Last Fragment",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "雪原之牙",
+        "via": "korea",
+        "foreign": "Snow Fang",
+        "elements": [
+          "ice"
+        ]
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "荒野大宴",
+        "via": "korea",
+        "foreign": "Wild Feast"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "朱羽掠影",
+        "via": "korea",
+        "foreign": "Red Flight",
+        "elements": [
+          "fire"
+        ]
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "晨雾兽语",
+        "via": "voyage",
+        "code": 117030247
+      },
+      {
+        "title": "灵泉恩典",
+        "via": "korea",
+        "foreign": "Spring Blessing",
+        "elements": [
+          "light"
+        ]
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_spirit_bow"
+      },
+      {
+        "keep": "current85_spirit_bow"
+      }
+    ]
+  },
+  "lattice_bow": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_magnet"
+      }
+    ],
+    "60": [
+      {
+        "title": "白羽归巢",
+        "via": "korea",
+        "foreign": "Homeward Feather",
+        "elements": [
+          "light",
+          "dark"
+        ]
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "问心",
+        "via": "korea",
+        "foreign": "Heart Test"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "穿阵长鸣",
+        "via": "korea",
+        "foreign": "Long Cry"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "喧雷",
+        "via": "korea",
+        "foreign": "Rumbling Sky"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "流光蜡翼",
+        "via": "voyage",
+        "code": 117040138
+      },
+      {
+        "title": "碧空彩线",
+        "via": "korea",
+        "foreign": "Azure Thread"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_lattice_bow"
+      },
+      {
+        "keep": "current85_lattice_bow"
+      }
+    ]
+  },
+  "anchor": {
+    "45": [
+      null,
+      null,
+      null
+    ],
+    "50": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "55": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "keep": "relic_moor"
+      }
+    ],
+    "60": [
+      {
+        "title": "深蓝风暴",
+        "via": "korea",
+        "foreign": "Deep Blue Storm"
+      },
+      null,
+      null
+    ],
+    "65": [
+      null
+    ],
+    "70": [
+      {
+        "title": "黑岩钺",
+        "via": "korea",
+        "foreign": "Black Basalt"
+      },
+      null
+    ],
+    "75": [
+      {
+        "title": "夜潮收割",
+        "via": "korea",
+        "foreign": "Night Harvest"
+      },
+      null,
+      null
+    ],
+    "80": [
+      {
+        "title": "荣光船锚",
+        "via": "korea",
+        "foreign": "Anchor of Honor"
+      },
+      null
+    ],
+    "85": [
+      {
+        "title": "深渊归航",
+        "via": "voyage",
+        "code": 118000017
+      },
+      {
+        "title": "舰王之心",
+        "via": "korea",
+        "foreign": "Command Heart"
+      },
+      null,
+      null,
+      {
+        "keep": "dawn85_anchor"
+      },
+      {
+        "keep": "current85_anchor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1905 @@
+{
+  "packs": [
+    {
+      "classId": "striker",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "st_tornado_kick",
+          "canonicalRefId": "v36:striker:st_tornado_kick",
+          "referenceUse": "original",
+          "name": "旋踢",
+          "slotKey": "D",
+          "unlockLevel": 25,
+          "spCost": 30,
+          "cubeCost": 0,
+          "mpCostBase": 54,
+          "cooldownSec": 6.5,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "地面和空中均可施放。向前旋踢四次，按上下调整方向，按跳跃中止。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 34,
+            "superArmorTicks": [
+              2,
+              26
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 180,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  24
+                ],
+                "hitbox": {
+                  "x": [
+                    -68,
+                    175
+                  ],
+                  "y": [
+                    -76,
+                    76
+                  ],
+                  "z": [
+                    0,
+                    140
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1750,
+                "fixedValue": 0,
+                "basePoiseDamage": 20,
+                "hitstopMult": 0.9,
+                "hitstunTicks": 22,
+                "launch": {
+                  "x": 90,
+                  "y": 0,
+                  "z": 80
+                },
+                "statusInflict": null,
+                "vfxType": "suction_vortex_loop"
+              }
+            ]
+          }
+        },
+        {
+          "id": "st_shatter_fist",
+          "canonicalRefId": "v36:striker:st_shatter_fist",
+          "referenceUse": "original",
+          "name": "碎岩拳",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 235,
+          "cooldownSec": 18,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "蓄力 + 前方 260px 气浪穿透重拳（直拳 40% + 穿透气浪 60% = 6600%），配合柔化瞬时核爆",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 32,
+            "superArmorTicks": [
+              1,
+              24
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 90,
+            "hits": [
+              {
+                "activeTicks": [
+                  11,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    180
+                  ],
+                  "y": [
+                    -78,
+                    78
+                  ],
+                  "z": [
+                    0,
+                    138
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2640,
+                "fixedValue": 0,
+                "basePoiseDamage": 22,
+                "hitstopMult": 1.35,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 210,
+                  "y": 0,
+                  "z": 120
+                },
+                "statusInflict": {
+                  "type": "stun",
+                  "chance": 0.45,
+                  "basePower": 0
+                },
+                "vfxType": "thrust_dash"
+              }
+            ]
+          }
+        },
+        {
+          "id": "st_rising_dragon_ex",
+          "canonicalRefId": "v36:striker:st_rising_dragon_ex",
+          "referenceUse": "original",
+          "name": "升龙冲顶",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 295,
+          "cooldownSec": 24,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "强霸体真 Z 轴起跳（vz=480）→ 俯冲爆裂震波，落地无缝柔化",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 38,
+            "superArmorTicks": [
+              1,
+              34
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 160,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  13
+                ],
+                "hitbox": {
+                  "x": [
+                    -24,
+                    175
+                  ],
+                  "y": [
+                    -76,
+                    76
+                  ],
+                  "z": [
+                    0,
+                    185
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2400,
+                "fixedValue": 0,
+                "basePoiseDamage": 20,
+                "hitstopMult": 1.1,
+                "hitstunTicks": 24,
+                "launch": {
+                  "x": 90,
+                  "y": 0,
+                  "z": 480
+                },
+                "statusInflict": null,
+                "vfxType": "upper_arc"
+              },
+              {
+                "activeTicks": [
+                  22,
+                  30
+                ],
+                "hitbox": {
+                  "x": [
+                    -115,
+                    260
+                  ],
+                  "y": [
+                    -128,
+                    128
+                  ],
+                  "z": [
+                    0,
+                    180
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 5400,
+                "fixedValue": 0,
+                "basePoiseDamage": 36,
+                "hitstopMult": 1.45,
+                "hitstunTicks": 32,
+                "launch": {
+                  "x": 220,
+                  "y": 0,
+                  "z": 240
+                },
+                "statusInflict": {
+                  "type": "burn",
+                  "chance": 0.65,
+                  "basePower": 1450
+                },
+                "vfxType": "ground_slam"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "nen_master",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "nen_master_ultimate_guard",
+          "canonicalRefId": "v36:nen_master:nen_master_ultimate_guard",
+          "referenceUse": "original",
+          "name": "极意气罩",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 245,
+          "cooldownSec": 24,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "240px 无敌护罩（6s，共享副官减伤光环），破碎/到期/再按触发 280px 光爆",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 26,
+            "superArmorTicks": [
+              1,
+              20
+            ],
+            "invulnTicks": [
+              1,
+              20
+            ],
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  15
+                ],
+                "hitbox": {
+                  "x": [
+                    -240,
+                    240
+                  ],
+                  "y": [
+                    -140,
+                    140
+                  ],
+                  "z": [
+                    0,
+                    180
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 5800,
+                "fixedValue": 0,
+                "basePoiseDamage": 28,
+                "hitstopMult": 1.2,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 160,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": {
+                  "type": "electrocution",
+                  "chance": 0.6,
+                  "basePower": 1450
+                },
+                "vfxType": "magic_circle_base"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nen_master_thunder_dragon",
+          "canonicalRefId": "v36:nen_master:nen_master_thunder_dragon",
+          "referenceUse": "original",
+          "name": "雷龙出浪",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 320,
+          "cooldownSec": 28,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "8 向移动控巨光龙扫图（最多 150t），再按 SecTrig 光龙前冲贯穿爆炸",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 44,
+            "superArmorTicks": [
+              1,
+              38
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  28
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    340
+                  ],
+                  "y": [
+                    -120,
+                    120
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 7200,
+                "fixedValue": 0,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.2,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 130,
+                  "y": 0,
+                  "z": 140
+                },
+                "statusInflict": {
+                  "type": "electrocution",
+                  "chance": 0.7,
+                  "basePower": 1650
+                },
+                "vfxType": "asura_vajra_ring"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nen_master_energy_cannon",
+          "canonicalRefId": "v36:nen_master:nen_master_energy_cannon",
+          "referenceUse": "original",
+          "name": "聚息炮",
+          "slotKey": "H",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 385,
+          "cooldownSec": 32,
+          "command": [
+            "Back",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "520px 贯通光炮，满蓄耗 1 念珠扩宽 1.4× 并 +25% 伤",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 36,
+            "superArmorTicks": [
+              1,
+              28
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  22
+                ],
+                "hitbox": {
+                  "x": [
+                    18,
+                    520
+                  ],
+                  "y": [
+                    -105,
+                    105
+                  ],
+                  "z": [
+                    0,
+                    165
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 8400,
+                "fixedValue": 0,
+                "basePoiseDamage": 38,
+                "hitstopMult": 1.3,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 195,
+                  "y": 0,
+                  "z": 110
+                },
+                "statusInflict": {
+                  "type": "electrocution",
+                  "chance": 0.8,
+                  "basePower": 1850
+                },
+                "vfxType": "laser_beam_sheet"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "brawler",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "brawler_double_throw",
+          "canonicalRefId": "v36:brawler:brawler_double_throw",
+          "referenceUse": "original",
+          "name": "双掷",
+          "slotKey": "F",
+          "unlockLevel": 25,
+          "spCost": 30,
+          "cubeCost": 0,
+          "mpCostBase": 62,
+          "cooldownSec": 16,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "25s 强化 Buff：抛沙/飞砖/影毒针/追缚索双发投掷（总伤 ×1.25、异常叠加 ×1.6）",
+          "buffEffect": {
+            "id": "buff_brawler_double_throw",
+            "name": "双掷",
+            "durationSec": 25,
+            "attackSpeedPct": 8,
+            "skillAttackPct": 20,
+            "statusTargetBonusPct": {
+              "poison": 16,
+              "bleeding": 16,
+              "burn": 16,
+              "stun": 16
+            }
+          },
+          "timeline": {
+            "totalTicks": 18,
+            "superArmorTicks": [
+              1,
+              12
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": []
+          }
+        },
+        {
+          "id": "brawler_poison_mine",
+          "canonicalRefId": "v36:brawler:brawler_poison_mine",
+          "referenceUse": "original",
+          "name": "毒雷爆发",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 245,
+          "cooldownSec": 20,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "连炸 5 道剧毒火柱（同步挂中毒 + 灼烧双异常）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 32,
+            "superArmorTicks": [
+              1,
+              22
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  20
+                ],
+                "hitbox": {
+                  "x": [
+                    16,
+                    390
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 56000,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 140,
+                  "y": 0,
+                  "z": 210
+                },
+                "statusInflict": {
+                  "type": "poison",
+                  "chance": 0.85,
+                  "basePower": 1650
+                },
+                "vfxType": "flame_pillar"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brawler_venom_step",
+          "canonicalRefId": "v36:brawler:brawler_venom_step",
+          "referenceUse": "original",
+          "name": "破桶爆燃",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 305,
+          "cooldownSec": 26,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "ChargeAim 定点投掷巨型毒油桶生成 180t 剧毒燃烧沼泽（减速/中毒/灼烧/异抗 -25）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 32,
+            "superArmorTicks": [
+              1,
+              22
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  20
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    340
+                  ],
+                  "y": [
+                    -135,
+                    135
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 68000,
+                "basePoiseDamage": 36,
+                "hitstopMult": 1.2,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 95,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": {
+                  "type": "poison",
+                  "chance": 0.9,
+                  "basePower": 1850
+                },
+                "vfxType": "flame_pillar"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "grappler",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "grappler_air_steiner",
+          "canonicalRefId": "v36:grappler:grappler_air_steiner",
+          "referenceUse": "original",
+          "name": "空旋锤",
+          "slotKey": "D",
+          "unlockLevel": 30,
+          "spCost": 35,
+          "cubeCost": 0,
+          "mpCostBase": 72,
+          "cooldownSec": 7,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": true,
+          "isAerial": true,
+          "warpGrabRangePx": 128,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "空中专属抓摔（minZ=24），旋转砸地 + 震波（霸体转空中抓轰炮）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 30,
+            "superArmorTicks": [
+              1,
+              24
+            ],
+            "invulnTicks": [
+              4,
+              24
+            ],
+            "dashVelocityX": 90,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    185
+                  ],
+                  "y": [
+                    -88,
+                    88
+                  ],
+                  "z": [
+                    0,
+                    165
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 22000,
+                "basePoiseDamage": 28,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 145,
+                  "y": 0,
+                  "z": 240
+                },
+                "statusInflict": {
+                  "type": "stun",
+                  "chance": 0.55,
+                  "basePower": 0
+                },
+                "vfxType": "ground_slam"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grappler_wild_cannon",
+          "canonicalRefId": "v36:grappler:grappler_wild_cannon",
+          "referenceUse": "original",
+          "name": "野性突进",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 235,
+          "cooldownSec": 18,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "蓄力 + 霸体强顶推怪压墙高爆（×1.6 削韧），对不可抓取 Boss 爆发王牌",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 34,
+            "superArmorTicks": [
+              1,
+              30
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 460,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  22
+                ],
+                "hitbox": {
+                  "x": [
+                    -24,
+                    240
+                  ],
+                  "y": [
+                    -96,
+                    96
+                  ],
+                  "z": [
+                    0,
+                    155
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 58000,
+                "basePoiseDamage": 56,
+                "hitstopMult": 1.45,
+                "hitstunTicks": 32,
+                "launch": {
+                  "x": 310,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": {
+                  "type": "stun",
+                  "chance": 0.75,
+                  "basePower": 0
+                },
+                "vfxType": "thrust_dash"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grappler_doomsday_cradle",
+          "canonicalRefId": "v36:grappler:grappler_doomsday_cradle",
+          "referenceUse": "original",
+          "name": "终焉回环",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 315,
+          "cooldownSec": 26,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": true,
+          "warpGrabRangePx": 165,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "抓住敌人后旋转六轮，最后砸地引发冲击波。可在空中施放。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 42,
+            "superArmorTicks": [
+              1,
+              36
+            ],
+            "invulnTicks": [
+              5,
+              34
+            ],
+            "dashVelocityX": 110,
+            "hits": [
+              {
+                "activeTicks": [
+                  26,
+                  36
+                ],
+                "hitbox": {
+                  "x": [
+                    -180,
+                    260
+                  ],
+                  "y": [
+                    -140,
+                    140
+                  ],
+                  "z": [
+                    0,
+                    190
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 70000,
+                "basePoiseDamage": 46,
+                "hitstopMult": 1.5,
+                "hitstunTicks": 34,
+                "launch": {
+                  "x": 210,
+                  "y": 0,
+                  "z": 320
+                },
+                "statusInflict": {
+                  "type": "stun",
+                  "chance": 0.75,
+                  "basePower": 0
+                },
+                "vfxType": "ground_slam"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "ranger",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "rg_western_fire",
+          "canonicalRefId": "v36:ranger:rg_western_fire",
+          "referenceUse": "original",
+          "name": "回身点射",
+          "slotKey": "D",
+          "unlockLevel": 20,
+          "spCost": 25,
+          "cubeCost": 0,
+          "mpCostBase": 40,
+          "cooldownSec": 5,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "16t 极速转身穿透爆头弹，自由进出花式枪术柔化",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 16,
+            "superArmorTicks": null,
+            "invulnTicks": null,
+            "dashVelocityX": -55,
+            "hits": [
+              {
+                "activeTicks": [
+                  5,
+                  10
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    360
+                  ],
+                  "y": [
+                    -58,
+                    58
+                  ],
+                  "z": [
+                    0,
+                    128
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1650,
+                "fixedValue": 0,
+                "basePoiseDamage": 18,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 22,
+                "launch": {
+                  "x": 150,
+                  "y": 0,
+                  "z": 45
+                },
+                "statusInflict": null,
+                "vfxType": "laser_beam_sheet"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rg_silver_bullet",
+          "canonicalRefId": "v36:ranger:rg_silver_bullet",
+          "referenceUse": "original",
+          "name": "银芯弹",
+          "slotKey": "F",
+          "unlockLevel": 25,
+          "spCost": 30,
+          "cubeCost": 0,
+          "mpCostBase": 56,
+          "cooldownSec": 14,
+          "command": [
+            "Down",
+            "Down",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "30s 装弹 Buff：24 发枪弹附魔光属性 + 15% 附加光伤（对暗/恶魔 +25%）",
+          "buffEffect": {
+            "id": "buff_rg_silver_bullet",
+            "name": "银芯弹",
+            "durationSec": 30,
+            "skillAttackPct": 15,
+            "physCritPct": 8
+          },
+          "timeline": {
+            "totalTicks": 16,
+            "superArmorTicks": null,
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": []
+          }
+        },
+        {
+          "id": "rg_fast_draw_storm",
+          "canonicalRefId": "v36:ranger:rg_fast_draw_storm",
+          "referenceUse": "original",
+          "name": "风雨连射",
+          "slotKey": "H",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 385,
+          "cooldownSec": 30,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "向前方连射十八发，最后交错射击。连续按普攻或本招可加速。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 46,
+            "superArmorTicks": [
+              1,
+              40
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  28
+                ],
+                "hitbox": {
+                  "x": [
+                    -190,
+                    290
+                  ],
+                  "y": [
+                    -120,
+                    120
+                  ],
+                  "z": [
+                    0,
+                    155
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 6300,
+                "fixedValue": 0,
+                "basePoiseDamage": 24,
+                "hitstopMult": 0.9,
+                "hitstunTicks": 24,
+                "launch": {
+                  "x": 60,
+                  "y": 0,
+                  "z": 45
+                },
+                "statusInflict": null,
+                "vfxType": "sword_dance_slash"
+              },
+              {
+                "activeTicks": [
+                  32,
+                  40
+                ],
+                "hitbox": {
+                  "x": [
+                    -210,
+                    340
+                  ],
+                  "y": [
+                    -135,
+                    135
+                  ],
+                  "z": [
+                    0,
+                    170
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2500,
+                "fixedValue": 0,
+                "basePoiseDamage": 24,
+                "hitstopMult": 1.35,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 190,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": null,
+                "vfxType": "laser_beam_sheet"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "launcher",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "launcher_bbq",
+          "canonicalRefId": "v36:launcher:launcher_bbq",
+          "referenceUse": "original",
+          "name": "膝顶追射",
+          "slotKey": "D",
+          "unlockLevel": 15,
+          "spCost": 20,
+          "cubeCost": 0,
+          "mpCostBase": 46,
+          "cooldownSec": 6.5,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": true,
+          "warpGrabRangePx": 118,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "踢起目标后追射十二发。对不能抓取的敌人改用抓轰攻击。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 32,
+            "superArmorTicks": [
+              1,
+              26
+            ],
+            "invulnTicks": [
+              5,
+              29
+            ],
+            "dashVelocityX": 70,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  18
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    165
+                  ],
+                  "y": [
+                    -64,
+                    64
+                  ],
+                  "z": [
+                    0,
+                    155
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1350,
+                "fixedValue": 0,
+                "basePoiseDamage": 24,
+                "hitstopMult": 1.1,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 110,
+                  "y": 0,
+                  "z": 290
+                },
+                "statusInflict": null,
+                "vfxType": "hand_fire_cannon"
+              }
+            ]
+          }
+        },
+        {
+          "id": "launcher_concentrated_fire",
+          "canonicalRefId": "v36:launcher:launcher_concentrated_fire",
+          "referenceUse": "original",
+          "name": "战术集火",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 290,
+          "cooldownSec": 28,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "fixed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "十二秒内切换重火器可中断上一招并消除后坐力，最多连续切换五次。",
+          "buffEffect": {
+            "id": "buff_launcher_concentrated_fire",
+            "name": "战术集火",
+            "durationSec": 12,
+            "attackSpeedPct": 40,
+            "skillAttackPct": 18,
+            "physCritPct": 10
+          },
+          "timeline": {
+            "totalTicks": 16,
+            "superArmorTicks": [
+              1,
+              16
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": []
+          }
+        },
+        {
+          "id": "launcher_plasma_booster",
+          "canonicalRefId": "v36:launcher:launcher_plasma_booster",
+          "referenceUse": "original",
+          "name": "电浆束",
+          "slotKey": "H",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 2,
+          "mpCostBase": 360,
+          "cooldownSec": 26,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "120t 高硬直强控电流光束，射程 480px，高频感电僵直",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 42,
+            "superArmorTicks": [
+              1,
+              36
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  34
+                ],
+                "hitbox": {
+                  "x": [
+                    18,
+                    480
+                  ],
+                  "y": [
+                    -92,
+                    92
+                  ],
+                  "z": [
+                    0,
+                    150
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 8200,
+                "fixedValue": 0,
+                "basePoiseDamage": 38,
+                "hitstopMult": 0.9,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 60,
+                  "y": 0,
+                  "z": 25
+                },
+                "statusInflict": {
+                  "type": "electrocution",
+                  "chance": 0.9,
+                  "basePower": 1750
+                },
+                "vfxType": "laser_beam_sheet"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "mechanic",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "mechanic_camouflage",
+          "canonicalRefId": "v36:mechanic:mechanic_camouflage",
+          "referenceUse": "original",
+          "name": "伪装",
+          "slotKey": "F",
+          "unlockLevel": 25,
+          "spCost": 30,
+          "cubeCost": 0,
+          "mpCostBase": 62,
+          "cooldownSec": 18,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "12s 光学迷彩隐身（降仇恨 + 减伤 25% + 移速/技攻增幅）",
+          "buffEffect": {
+            "id": "buff_mechanic_camouflage",
+            "name": "光学迷彩伪装",
+            "durationSec": 12,
+            "moveSpeedPct": 18,
+            "skillAttackPct": 10,
+            "magCritPct": 8
+          },
+          "timeline": {
+            "totalTicks": 16,
+            "superArmorTicks": null,
+            "invulnTicks": [
+              1,
+              10
+            ],
+            "dashVelocityX": 0,
+            "hits": []
+          }
+        },
+        {
+          "id": "mechanic_ez10",
+          "canonicalRefId": "v36:mechanic:mechanic_ez10",
+          "referenceUse": "original",
+          "name": "反制机",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 250,
+          "cooldownSec": 20,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "巨型定时自爆者，到期或引爆时巨爆并分裂 3 台 巡蜂 二次追爆",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 24,
+            "superArmorTicks": [
+              1,
+              14
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  14
+                ],
+                "hitbox": {
+                  "x": [
+                    -80,
+                    290
+                  ],
+                  "y": [
+                    -130,
+                    130
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 6200,
+                "fixedValue": 0,
+                "basePoiseDamage": 32,
+                "hitstopMult": 1.2,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 160,
+                  "y": 0,
+                  "z": 210
+                },
+                "statusInflict": {
+                  "type": "burn",
+                  "chance": 0.7,
+                  "basePower": 1450
+                },
+                "vfxType": "robot_deploy_blast"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mechanic_volt_mx",
+          "canonicalRefId": "v36:mechanic:mechanic_volt_mx",
+          "referenceUse": "original",
+          "name": "闪击电弧",
+          "slotKey": "H",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 395,
+          "cooldownSec": 32,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "15s 重装机甲交替发射追踪机枪/导弹/重光束炮，收尾自爆",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 28,
+            "superArmorTicks": [
+              1,
+              18
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  18
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    320
+                  ],
+                  "y": [
+                    -135,
+                    135
+                  ],
+                  "z": [
+                    0,
+                    185
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 8400,
+                "fixedValue": 0,
+                "basePoiseDamage": 36,
+                "hitstopMult": 1.2,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 140,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": {
+                  "type": "electrocution",
+                  "chance": 0.65,
+                  "basePower": 1700
+                },
+                "vfxType": "summons_mech_atlas"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "spitfire",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "spitfire_claymore",
+          "canonicalRefId": "v36:spitfire:spitfire_claymore",
+          "referenceUse": "original",
+          "name": "扇面地雷",
+          "slotKey": "D",
+          "unlockLevel": 30,
+          "spCost": 35,
+          "cubeCost": 0,
+          "mpCostBase": 82,
+          "cooldownSec": 8.5,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "扇形感应阔剑地雷，踏入炸高频破片（85% 眩晕 + 高削韧）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 22,
+            "superArmorTicks": null,
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  14
+                ],
+                "hitbox": {
+                  "x": [
+                    12,
+                    235
+                  ],
+                  "y": [
+                    -95,
+                    95
+                  ],
+                  "z": [
+                    0,
+                    140
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2400,
+                "fixedValue": 0,
+                "basePoiseDamage": 32,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 165,
+                  "y": 0,
+                  "z": 140
+                },
+                "statusInflict": {
+                  "type": "stun",
+                  "chance": 0.85,
+                  "basePower": 0
+                },
+                "vfxType": "robot_deploy_blast"
+              }
+            ]
+          }
+        },
+        {
+          "id": "spitfire_gravity_grenade",
+          "canonicalRefId": "v36:spitfire:spitfire_gravity_grenade",
+          "referenceUse": "original",
+          "name": "引力雷",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 235,
+          "cooldownSec": 18,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "地/空两用 180px 强引力井（120t，pull=5.8）聚怪爆裂",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 26,
+            "superArmorTicks": [
+              1,
+              14
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    -40,
+                    320
+                  ],
+                  "y": [
+                    -128,
+                    128
+                  ],
+                  "z": [
+                    0,
+                    170
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 6000,
+                "fixedValue": 0,
+                "basePoiseDamage": 30,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 110
+                },
+                "statusInflict": null,
+                "vfxType": "suction_vortex_loop"
+              }
+            ]
+          }
+        },
+        {
+          "id": "spitfire_photon_bomb",
+          "canonicalRefId": "v36:spitfire:spitfire_photon_bomb",
+          "referenceUse": "original",
+          "name": "闪光爆弹",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 310,
+          "cooldownSec": 24,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "地/空两用 + ChargeAim 5 道电磁光柱轰炸（90% 感电 + 增攻移速光场）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 30,
+            "superArmorTicks": [
+              1,
+              18
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  18
+                ],
+                "hitbox": {
+                  "x": [
+                    -20,
+                    380
+                  ],
+                  "y": [
+                    -130,
+                    130
+                  ],
+                  "z": [
+                    0,
+                    195
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 7200,
+                "fixedValue": 0,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 110,
+                  "y": 0,
+                  "z": 180
+                },
+                "statusInflict": {
+                  "type": "electrocution",
+                  "chance": 0.9,
+                  "basePower": 1750
+                },
+                "vfxType": "asura_vajra_ring"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

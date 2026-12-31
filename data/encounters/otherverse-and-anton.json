@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "encounters": [
+    {
+      "id": "ov_goblin_feed",
+      "dungeonId": "ov_goblin_kingdom",
+      "coord": "1_0",
+      "kind": "goblin_feed",
+      "title": "哥布林喂机 · 投料过线",
+      "windowTicks": 720,
+      "resetCooldownTicks": 45,
+      "rewardKind": "ov_bonus",
+      "points": [
+        {
+          "id": "start",
+          "x": 145,
+          "y": 390
+        },
+        {
+          "id": "goblin_1",
+          "x": 310,
+          "y": 390
+        },
+        {
+          "id": "goblin_2",
+          "x": 500,
+          "y": 390
+        },
+        {
+          "id": "feed_plane",
+          "x": 650,
+          "y": 390
+        }
+      ],
+      "requiredCount": 2,
+      "actionTicksPerStep": 24
+    },
+    {
+      "id": "ov_rangellus_mirrors",
+      "dungeonId": "ov_rangellus_dogs",
+      "coord": "1_0",
+      "kind": "charm_mirrors",
+      "title": "鹰犬镜像 · 破除魅惑",
+      "windowTicks": 720,
+      "resetCooldownTicks": 45,
+      "rewardKind": "ov_bonus",
+      "points": [
+        {
+          "id": "mirror_1",
+          "x": 400,
+          "y": 340
+        },
+        {
+          "id": "mirror_2",
+          "x": 750,
+          "y": 420
+        }
+      ],
+      "requiredCount": 2,
+      "actionTicksPerStep": 24
+    },
+    {
+      "id": "ov_nebula_spears",
+      "dungeonId": "ov_castle_nebula",
+      "coord": "1_0",
+      "kind": "decoy_spears",
+      "title": "蠕动插矛 · 免费木偶诱矛",
+      "windowTicks": 720,
+      "resetCooldownTicks": 45,
+      "rewardKind": "ov_bonus",
+      "points": [
+        {
+          "id": "decoy_1",
+          "x": 345,
+          "y": 390
+        },
+        {
+          "id": "decoy_2",
+          "x": 570,
+          "y": 390
+        }
+      ],
+      "requiredCount": 2,
+      "placeTicks": 18,
+      "spearDelayTicks": 36
+    },
+    {
+      "id": "ov_void_rail_and_colors",
+      "dungeonId": "ov_void_rift",
+      "coord": "1_0",
+      "kind": "void_rail_colors",
+      "title": "虚无滑轨与四色格",
+      "windowTicks": 600,
+      "secondaryWindowTicks": 480,
+      "resetCooldownTicks": 45,
+      "rewardKind": "ov_bonus",
+      "points": [
+        {
+          "id": "rail_push",
+          "x": 240,
+          "y": 390
+        },
+        {
+          "id": "rail_socket",
+          "x": 480,
+          "y": 390
+        },
+        {
+          "id": "tile_0",
+          "x": 570,
+          "y": 360
+        },
+        {
+          "id": "tile_1",
+          "x": 690,
+          "y": 410
+        },
+        {
+          "id": "tile_2",
+          "x": 810,
+          "y": 360
+        },
+        {
+          "id": "tile_3",
+          "x": 930,
+          "y": 410
+        }
+      ],
+      "chargeTicks": 36,
+      "slideTicks": 48,
+      "previewTicks": 24,
+      "tileDwellTicks": 4
+    },
+    {
+      "id": "ov_dark_side_pillars",
+      "dungeonId": "ov_dark_side",
+      "coord": "1_0",
+      "kind": "inner_world_pillars",
+      "title": "黑色心魔柱 · 5秒里世界破柱",
+      "windowTicks": 300,
+      "resetCooldownTicks": 45,
+      "rewardKind": "ov_bonus",
+      "points": [
+        {
+          "id": "pillar_1",
+          "x": 275,
+          "y": 390
+        },
+        {
+          "id": "pillar_2",
+          "x": 480,
+          "y": 390
+        }
+      ],
+      "requiredCount": 2,
+      "actionTicksPerStep": 18
+    },
+    {
+      "id": "ov_bakal_crystals_rhythm",
+      "dungeonId": "ov_bakal_castle",
+      "coord": "1_0",
+      "kind": "bakal_rhythm",
+      "title": "阿铎兰异色双晶与龙吼四拍",
+      "windowTicks": 720,
+      "resetCooldownTicks": 45,
+      "rewardKind": "ov_bonus",
+      "points": [
+        {
+          "id": "crystal_a",
+          "x": 345,
+          "y": 350
+        },
+        {
+          "id": "crystal_b",
+          "x": 625,
+          "y": 430
+        }
+      ],
+      "actionTicksPerStep": 20,
+      "rhythmBeats": 4,
+      "beatWindowTicks": 24
+    },
+    {
+      "id": "anton_tog_orbs",
+      "dungeonId": "anton_black_smoke",
+      "coord": "1_0",
+      "kind": "tog_orbs",
+      "title": "黑雾吞雾兽 · 四属性球引导",
+      "windowTicks": 540,
+      "resetCooldownTicks": 45,
+      "rewardKind": "boss_phase",
+      "points": [
+        {
+          "id": "tog_center",
+          "x": 700,
+          "y": 390
+        },
+        {
+          "id": "orb_fire",
+          "x": 500,
+          "y": 330
+        },
+        {
+          "id": "orb_ice",
+          "x": 900,
+          "y": 330
+        },
+        {
+          "id": "orb_light",
+          "x": 500,
+          "y": 450
+        },
+        {
+          "id": "orb_dark",
+          "x": 900,
+          "y": 450
+        }
+      ],
+      "selectTicks": 12,
+      "guideTicks": 60
+    },
+    {
+      "id": "anton_leg_corpses",
+      "dungeonId": "anton_leg_pillar",
+      "coord": "1_0",
+      "kind": "zombie_carry",
+      "title": "擎天双尸搬运 · 双阵占位",
+      "windowTicks": 720,
+      "resetCooldownTicks": 45,
+      "rewardKind": "anton_leg_bonus",
+      "points": [
+        {
+          "id": "corpse_1",
+          "x": 265,
+          "y": 390
+        },
+        {
+          "id": "altar_1",
+          "x": 380,
+          "y": 430
+        },
+        {
+          "id": "corpse_2",
+          "x": 510,
+          "y": 430
+        },
+        {
+          "id": "altar_2",
+          "x": 660,
+          "y": 475
+        }
+      ],
+      "requiredCount": 2,
+      "carryActionTicks": 12
+    },
+    {
+      "id": "anton_egene_charge",
+      "dungeonId": "anton_energy_block",
+      "coord": "1_0",
+      "kind": "egene_wall_charge",
+      "title": "能源你瞅啥 · 诱撞硬墙",
+      "windowTicks": 600,
+      "resetCooldownTicks": 45,
+      "rewardKind": "boss_phase",
+      "points": [
+        {
+          "id": "center",
+          "x": 1000,
+          "y": 390
+        },
+        {
+          "id": "bait",
+          "x": 1400,
+          "y": 390
+        },
+        {
+          "id": "sidestep",
+          "x": 1400,
+          "y": 495
+        }
+      ],
+      "lockTicks": 30,
+      "chargeTicks": 72,
+      "groggyTicks": 600
+    },
+    {
+      "id": "anton_mateka_seals",
+      "dungeonId": "anton_black_volcano",
+      "coord": "2_0",
+      "kind": "mateka_volcano",
+      "title": "诺焰 · 14刻白光、四字三阵与四绿名",
+      "windowTicks": 540,
+      "resetCooldownTicks": 45,
+      "rewardKind": "boss_phase",
+      "points": [
+        {
+          "id": "altar_left",
+          "x": 640,
+          "y": 390
+        },
+        {
+          "id": "altar_mid",
+          "x": 1000,
+          "y": 390
+        },
+        {
+          "id": "altar_right",
+          "x": 1360,
+          "y": 390
+        },
+        {
+          "id": "bait_pos",
+          "x": 1240,
+          "y": 460
+        }
+      ],
+      "whiteFlashTicks": 14,
+      "kneelTicks": 900,
+      "phase2HpRatio": 0.4
+    }
+  ]
+}

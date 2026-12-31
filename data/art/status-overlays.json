@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "badges": {
+    "sheet": "art/world/status/status_badges.webp",
+    "cols": 13,
+    "rows": 1,
+    "cellWidth": 32,
+    "cellHeight": 32,
+    "order": [
+      "freeze",
+      "petrify",
+      "stun",
+      "sleep",
+      "immobilize",
+      "bleeding",
+      "burn",
+      "poison",
+      "electrocution",
+      "blind",
+      "slow",
+      "curse",
+      "confusion"
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "layer": "overhead",
+    "blendMode": "normal",
+    "maxAlphaDuringCritical": 0.35
+  },
+  "overlays": {
+    "freeze_cage": {
+      "sheet": "art/world/status/freeze_cage.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "layer": "front",
+      "blendMode": "normal",
+      "framePeriodTicks": 0,
+      "maxAlphaDuringCritical": 0.35,
+      "centerMaxAlpha": 0.45
+    },
+    "freeze_shatter": {
+      "sheet": "art/world/status/freeze_shatter.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.55
+      ],
+      "layer": "front",
+      "blendMode": "add",
+      "framePeriodTicks": 3,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "electrocution_arc": {
+      "sheet": "art/world/status/electrocution_arc.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.55
+      ],
+      "layer": "front",
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "bleeding_drop": {
+      "sheet": "art/world/status/bleeding_drop.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "layer": "front",
+      "blendMode": "normal",
+      "framePeriodTicks": 4,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "burn_flame": {
+      "sheet": "art/world/status/burn_flame.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "layer": "front",
+      "blendMode": "add",
+      "framePeriodTicks": 4,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "stun_stars": {
+      "sheet": "art/world/status/stun_stars.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.85
+      ],
+      "layer": "overhead",
+      "blendMode": "normal",
+      "framePeriodTicks": 5,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "petrify_shell": {
+      "sheet": "art/world/status/petrify_shell.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "layer": "front",
+      "blendMode": "normal",
+      "framePeriodTicks": 0,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "immobilize_chains": {
+      "sheet": "art/world/status/immobilize_chains.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "layer": "front",
+      "blendMode": "normal",
+      "framePeriodTicks": 5,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "sleep_zzz": {
+      "sheet": "art/world/status/sleep_zzz.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.85
+      ],
+      "layer": "overhead",
+      "blendMode": "normal",
+      "framePeriodTicks": 8,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "poison_bubble": {
+      "sheet": "art/world/status/poison_bubble.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.65
+      ],
+      "layer": "front",
+      "blendMode": "normal",
+      "framePeriodTicks": 5,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "oil_leak": {
+      "sheet": "art/world/status/oil_leak.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.65
+      ],
+      "layer": "front",
+      "blendMode": "normal",
+      "framePeriodTicks": 4,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "spark_crack": {
+      "sheet": "art/world/status/spark_crack.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "layer": "front",
+      "blendMode": "add",
+      "framePeriodTicks": 3,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "confusion_swirl": {
+      "sheet": "art/world/status/confusion_swirl.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.85
+      ],
+      "layer": "overhead",
+      "blendMode": "normal",
+      "framePeriodTicks": 5,
+      "maxAlphaDuringCritical": 0.35
+    },
+    "parry_guard_burst": {
+      "sheet": "art/world/status/parry_guard_burst.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 8,
+      "anchor": [
+        0.35,
+        0.5
+      ],
+      "layer": "front",
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "maxAlphaDuringCritical": 0.35
+    }
+  }
+}

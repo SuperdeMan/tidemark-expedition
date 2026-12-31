@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "entries": {
+    "grappler_throws": {
+      "sheet": "art/world/action-ext/grappler_throws.webp",
+      "coatSheet": "art/world/action-ext/grappler_throws-coat.webp",
+      "cols": 3,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 136,
+      "frameCount": 6,
+      "foot": [
+        96,
+        126
+      ],
+      "weaponVisible": false,
+      "frames": [
+        {
+          "index": 0,
+          "action": "reach",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            45,
+            30,
+            154,
+            126
+          ],
+          "grip": [
+            27,
+            -49
+          ],
+          "weaponAngle": 0,
+          "offHand": [
+            46,
+            -63
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 1,
+          "action": "lift",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            41,
+            7,
+            145,
+            126
+          ],
+          "grip": [
+            10,
+            -112
+          ],
+          "weaponAngle": 0,
+          "offHand": [
+            -9,
+            -113
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 2,
+          "action": "slam",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            39,
+            34,
+            153,
+            126
+          ],
+          "grip": [
+            13,
+            -5
+          ],
+          "weaponAngle": 0,
+          "offHand": [
+            -27,
+            -49
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 3,
+          "action": "tuck",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            48,
+            40,
+            136,
+            126
+          ],
+          "grip": [
+            30,
+            -40
+          ],
+          "weaponAngle": 0,
+          "offHand": [
+            35,
+            -45
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 4,
+          "action": "dive",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            43,
+            40,
+            144,
+            126
+          ],
+          "grip": [
+            42,
+            -24
+          ],
+          "weaponAngle": 0,
+          "offHand": [
+            -3,
+            -42
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 5,
+          "action": "tackle",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            29,
+            45,
+            159,
+            126
+          ],
+          "grip": [
+            57,
+            -36
+          ],
+          "weaponAngle": 0,
+          "offHand": [
+            3,
+            -50
+          ],
+          "weaponVisible": false,
+          "coat": true
+        }
+      ]
+    }
+  }
+}

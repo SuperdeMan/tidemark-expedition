@@ -1,0 +1,103 @@
+.lorien-view {
+  --kiln-gold: #e5c485;
+  --kiln-edge: #807455;
+  --kiln-ink: #132022;
+  background: #101719;
+}
+.lorien-view .boss-plate {
+  width: clamp(220px, 27vw, 345px);
+  border: 1px solid #81785a;
+  border-left: 3px solid #c3a16c;
+  background: linear-gradient(110deg, #172526f5, #172326e8);
+  padding: 9px 13px;
+  box-shadow: 0 3px 15px #07141566;
+}
+.lorien-location {
+  font: 600 11px/1.35 "Microsoft YaHei", sans-serif;
+  color: #e4d3ae;
+  letter-spacing: .14em;
+  margin-bottom: 4px;
+}
+.lorien-location span { color: #a69060; }
+.lorien-location b { float: right; color: #ffdc88; letter-spacing: .03em; }
+.lorien-view .boss-name { color: #fff1d5; }
+.lorien-view .boss-meta { color: #c0c6b9; }
+.lorien-view .perf-pill, .lorien-view .minimap-box {
+  background: #162323ed;
+  border-color: #81765b;
+}
+.lorien-view .lorien-perf-hidden, .lorien-view [hidden] { display: none !important; }
+.lorien-view .hud-banner-stack { pointer-events: none; }
+.lorien-dock {
+  position: absolute;
+  z-index: 11;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(950px, calc(100% - 32px));
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(130px, 1fr) minmax(230px, 1.75fr) minmax(164px, 1.05fr) auto;
+  align-items: center;
+  gap: clamp(12px, 2vw, 28px);
+  padding: 10px 17px 12px;
+  color: #f5ebcf;
+  border: 1px solid #928367;
+  border-top: 2px solid #cdaf72;
+  background: linear-gradient(105deg,#122426fa,#19292aef 54%,#202727f5);
+  box-shadow: 0 4px 20px #0810128c, inset 0 0 0 3px #111c1d88;
+  font: 12px/1.22 "Microsoft YaHei", sans-serif;
+}
+.lorien-dock button { font: inherit; color: #dedac9; cursor: pointer; }
+.lorien-dock button:focus-visible { outline: 2px solid #fff5cd; outline-offset: 2px; }
+.lorien-dock kbd { font: 700 10px/1.1 Consolas, monospace; padding: 1px 3px; background: #233333; border: 1px solid #827c65; border-radius: 2px; color: #f9eac4; }
+.lorien-vital-title, .lorien-bar-title { display: flex; align-items: baseline; justify-content: space-between; gap: 5px; }
+.lorien-vital-title { margin-bottom: 8px; }
+.lorien-vital-title strong { font: 700 19px/1.1 "STSong", "SimSun", serif; color: #f8e8c2; }
+.lorien-vital-title small, .lorien-bar-title span { color: #c6c8b7; font-size: 10px; }
+.lorien-vital { display: grid; grid-template-columns: 17px 1fr 29px; gap: 5px; align-items: center; margin-top: 4px; }
+.lorien-vital b, .lorien-vital span { color: #e0d7be; font: 10px Consolas, monospace; }
+.lorien-vital span { text-align: right; }
+.lorien-vital > div { height: 6px; background: #0c1618; outline: 1px solid #5f6359; }
+.lorien-vital i { display: block; height: 100%; background: linear-gradient(#eea690,#ba5743); }
+.lorien-vital.mp i { background: linear-gradient(#a2e3dd,#469da2); }
+.lorien-bar-title { margin-bottom: 5px; color: var(--kiln-gold); }
+.lorien-bar-title strong { font: 600 12px/1.1 "STSong", "SimSun", serif; letter-spacing: .1em; }
+.lorien-weapons, .lorien-skills { display: flex; align-items: stretch; gap: 5px; }
+.lorien-weapon {
+  flex: 1; min-width: 0; display: grid; justify-items: center; gap: 2px;
+  padding: 4px 3px; border: 1px solid #4c5a54; background: #152325;
+}
+.lorien-weapon img { width: min(86px, 94%); height: 18px; object-fit: contain; image-rendering: auto; }
+.lorien-weapon span { font-size: 11px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; max-width: 100%; }
+.lorien-weapon[aria-pressed="true"] { background: #3c3a2b; border-color: #e7c27d; color: #fff0c7; box-shadow: inset 0 -2px #e1ad5c; }
+.lorien-weapon:hover, .lorien-weapon.queued { border-color: #c4b48e; }
+.lorien-skill { display: flex; align-items: center; flex-direction: column; gap: 2px; flex: 1; border: 0; padding: 0; background: none; }
+.lorien-skill span { font-size: 10px; }
+.lorien-skill-art {
+  position: relative; width: 36px; height: 32px; display: block;
+  border: 1px solid #b49867; background-image: url('/art/lorien/skill-icons.webp'); background-size: 300% 100%;
+}
+.lorien-skill-art kbd { position: absolute; top: -2px; left: -2px; background: #192426; font-style: normal; }
+.lorien-skill-art em { position: absolute; inset: 0; display: grid; place-items: center; background: #131a22b8; font: 700 13px Consolas, monospace; color: white; }
+.lorien-skill.skill-Z i { background-position: 50% 0; }
+.lorien-skill.skill-A i { background-position: 100% 0; }
+.lorien-skill:not(:disabled):hover i { border-color: #fff2d1; filter: brightness(1.18); }
+.lorien-tools-button { background: transparent; border: none; border-left: 1px solid #576056; padding: 4px 0 4px 10px; max-width: 52px; }
+.lorien-view .lorien-supplies { bottom: 112px; }
+.lorien-entry-btn { box-shadow: inset 0 0 0 1px #f0ba66; }
+@media (max-width: 730px) {
+  .lorien-dock { bottom: 4px; width: calc(100% - 8px); gap: 8px; padding: 7px; grid-template-columns: minmax(85px, .8fr) minmax(150px, 1.45fr) minmax(120px, 1fr) 32px; }
+  .lorien-vital-title strong { font-size: 14px; }
+  .lorien-weapons, .lorien-skills { gap: 2px; }
+  .lorien-tools-button { padding-left: 3px; font-size: 10px !important; }
+}
+@media (max-width: 440px) {
+  .lorien-dock { grid-template-columns: minmax(0,.85fr) minmax(0,1.5fr) 38px; }
+  .lorien-techniques { grid-row: 2; grid-column: 1 / 4; display: flex; gap: 10px; align-items: center; }
+  .lorien-techniques .lorien-bar-title { gap: 8px; }
+  .lorien-skills { flex: 1; }
+  .lorien-skill { flex-direction: row; gap: 4px; }
+  .lorien-skill-art { width: 27px; height: 23px; }
+  .lorien-tools-button { grid-column: 3; grid-row: 1; }
+}

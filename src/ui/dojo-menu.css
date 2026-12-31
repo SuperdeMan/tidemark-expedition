@@ -1,0 +1,81 @@
+.dojo-sidebar:has(.dojo-links) {scroll-padding-block:48px 12px;scrollbar-color:#947045 #19161d}
+.dojo-sidebar .dojo-links {
+  position:sticky;top:-12px;z-index:4;background:linear-gradient(#2b2529,#181620);padding:5px 0;
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;border-bottom:1px solid #86623c;
+}
+.dojo-links button {color:#e6d5b6;background:#2b242a;border:1px solid #564332;font:12px var(--font-ui);padding:5px 0;cursor:pointer}
+.dojo-links button:hover,.dojo-links button:focus-visible {color:#ffe5b3;border-color:#e3bd76;background:#4a3523}
+.dojo-shell .dojo-pause.menu-window {width:min(596px,100%);padding:4px;text-align:left}
+.dojo-snapshot {display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;padding:20px;color:#d1c5b6}
+.dojo-snapshot strong {flex-basis:100%;font-size:17px;color:#ffdda5}
+.dojo-snapshot b {color:var(--cool);font:600 16px var(--font-mono)}
+.dojo-pause-actions {padding:0 18px 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.dojo-pause-actions button.tide-btn {min-height:42px;justify-content:center;font-size:14px}
+.dojo-shell>.global-toast {bottom:172px;max-width:50%}
+.dojo-shell .training-stage {--training-dock:154px}
+.dojo-shell .training-stage[data-compact=true] {--training-dock:122px}
+.training-stage .v35-hud-layer[data-placement=dojo] .v35-mechanic-tray {bottom:calc(var(--training-dock) + 12px)}
+.training-stage .frame-timeline-overlay {bottom:calc(var(--training-dock) + 46px)}
+.training-stage .style-telemetry {max-width:44%}
+.training-stage .perf-pill {flex-wrap:wrap;justify-content:flex-end;gap:4px 8px;padding:4px 7px}
+.training-stage .perf-pill button {border-color:#806047}
+.training-stage .boss-plate {max-width:54%}
+.training-stage .boss-plate-header {gap:8px}
+.training-stage .boss-name {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.training-stage .boss-meta {flex:none;white-space:nowrap}
+.training-stage .hud-bottom-dock {
+  background:radial-gradient(ellipse at 50% 0,#3a302c77,transparent),linear-gradient(#221d24,#12121b);
+  box-shadow:inset 0 2px #15141a,inset 0 3px #705337,0 -5px 17px #12111b9e;padding:4px 14px 2px;
+}
+.training-stage .quickbar-center {max-width:980px}
+.training-stage .quickbar-meta {height:22px;min-width:0;font-size:12px;color:#c5b7a4}
+.training-stage .quickbar-meta>span {overflow:hidden;text-overflow:ellipsis}
+.training-stage .offbar-cooldown-strip {display:flex;gap:4px;min-width:0}
+.training-stage .offbar-cooldown-strip .buff-pill {display:inline-flex;align-items:center;gap:4px}
+.training-stage .offbar-cooldown-strip .world-skill-icon {width:16px;height:16px;position:static}
+.dojo-skill-pages {display:flex;gap:6px;min-width:0;align-items:stretch}
+.dojo-skill-pages>button.tide-btn {border-color:#926e46;color:#ffe2a7;font-size:12px;min-width:48px;max-width:62px}
+.dojo-skill-pages .slot-grid {grid-template-columns:repeat(6,minmax(0,1fr));flex:1;min-width:0;gap:4px}
+.dojo-skill-pages .skill-slot {
+  height:42px;justify-content:center;align-items:start;gap:4px;min-width:0;padding:0 4px 0 45px;
+  border-color:#785f41;background:linear-gradient(115deg,#362f30,#1d1d27 64%,#14141d);text-align:left;
+}
+.dojo-skill-pages .skill-slot.awakening {background:linear-gradient(115deg,#3c3127,#482b2c,#191822);border-color:#b88c57}
+.dojo-skill-pages .skill-slot:has(.world-skill-icon)::after {display:none}
+.dojo-skill-pages .skill-slot .world-skill-icon {top:2px;left:2px;height:36px;width:36px;opacity:1;object-fit:contain}
+.dojo-skill-pages .skill-slot span.slot-key {
+  position:absolute;top:1px;left:1px;z-index:5;padding:1px 3px;color:#ffdf93;background:#110f17ea;
+  border:1px solid #84643d;font:600 10px/1.2 var(--font-mono);
+}
+.dojo-skill-pages .skill-slot .slot-name,.dojo-skill-pages .skill-slot .slot-cmd {min-width:0;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.dojo-skill-pages .skill-slot .slot-name {font-size:12px}
+.dojo-skill-pages .skill-slot .slot-cmd {max-width:calc(100% - 14px);font-size:10px}
+.dojo-skill-pages .skill-slot span.slot-cube-dot {position:absolute;bottom:3px;right:4px;top:auto}
+.dojo-skill-pages .skill-slot .slot-cd-mask {inset:2px auto 2px 2px;width:36px;font-size:11px;background:#0c0a12b5}
+.training-stage[data-compact=true] :is(.basic-bar,.slot-cmd) {display:none}
+.training-stage[data-compact=true] .dojo-skill-pages .skill-slot {height:38px}
+.training-stage[data-compact=true] .dojo-skill-pages .skill-slot .world-skill-icon {height:32px;width:32px}
+.training-stage[data-compact=true] .dojo-skill-pages .skill-slot .slot-name {padding-right:12px}
+@container (max-width:900px) {
+  .training-stage .boss-plate-header {display:grid;gap:2px;justify-content:start}
+  .training-stage .boss-meta {font-size:10px}
+  .training-stage .hud-bottom-dock {gap:10px;padding-inline:10px}
+  .training-stage .orb-wrap {width:52px;height:52px}
+  .dojo-skill-pages .skill-slot {padding-left:33px;padding-right:2px}
+  .dojo-skill-pages .skill-slot .world-skill-icon,.training-stage[data-compact=true] .dojo-skill-pages .skill-slot .world-skill-icon {width:28px;height:28px;top:6px}
+  .dojo-skill-pages .skill-slot .slot-name {font-size:11px}
+  .dojo-skill-pages .skill-slot .slot-cmd {font-size:9px}
+  .dojo-skill-pages .skill-slot .slot-cd-mask {width:30px}
+  .dojo-skill-pages>button.tide-btn {padding-inline:3px;max-width:49px}
+}
+
+.dojo-sidebar:has(.dojo-links) {scroll-padding-top:82px}
+.dojo-sidebar .dojo-links {grid-template-columns:repeat(5,minmax(0,1fr));flex:none}
+.dojo-links button[aria-current] {background:#523821;border-color:#af8952;color:#ffda99}
+.dojo-weapon-list {display:grid;gap:4px;min-width:0;width:100%;max-height:clamp(230px,48vh,500px);overflow:auto;scrollbar-width:thin;scrollbar-color:#8c7050 #171722}
+.dojo-weapon-list .weapon-item.tide-btn {max-width:100%;white-space:normal}
+.dojo-sidebar .dojo-job-search {width:100%;margin-bottom:7px}
+.dojo-sidebar .dojo-form-options:empty::after {display:block;content:'当前职业没有可替换形态。';font-size:12px;color:#c5b9a8}
+.dojo-sidebar .btn-row .task-note {width:100%}
+.dojo-sidebar [data-dojo-section=stats]>.btn-row {flex-wrap:wrap}
+.dojo-sidebar .dojo-form-options>.weapon-sub {padding-bottom:8px;line-height:1.55}

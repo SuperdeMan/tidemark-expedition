@@ -1,0 +1,94 @@
+.gear-station .inventory-row>.btn-row {gap:4px;flex-wrap:wrap;}
+.gear-station .inventory-row>.btn-row .tide-btn {padding-inline:6px;}
+.enchant-station .tide-btn:disabled,.epic-entry .tide-btn:disabled {color:#c5b7a7;opacity:.7;background:#28222a;border-color:#5c5150;}
+.enchant-station p .tide-btn {margin-left:6px;padding:2px 6px;font-size:11px;}
+.epic-catalog,.enchant-station {min-width:0;font-size:12px;line-height:1.55;font-variant-numeric:tabular-nums;}
+.epic-catalog .section-label,.enchant-station .section-label {gap:5px;flex-wrap:wrap;}
+.epic-shares,.set-progress {background:#191923;border-left:2px solid #c79e5b;padding:7px 10px;color:#ddd2c1;}
+.epic-shares div {font-size:13px;margin-top:3px;}
+.epic-shares b,.set-progress strong,.epic-entry small b,.honors-item b {color:#93ebce;}
+.epic-tools {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.1fr) auto;align-items:center;gap:7px;margin:9px 0;}
+.epic-tools label {cursor:pointer;white-space:nowrap;color:#eddaac;}
+.epic-tools input[type=checkbox] {accent-color:#d8ae75;vertical-align:middle;}
+.epic-catalog summary {cursor:pointer;}
+.epic-quick,.epic-type-row {display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:8px 0;}
+.epic-quick .tide-btn,.epic-type-row .tide-btn {font-size:12px;padding:5px 9px;white-space:normal;}
+.epic-quick .tide-btn[aria-pressed=true],.epic-type-row .tide-btn[aria-pressed=true] {background:#483722;border-color:#ecbc6b;color:#ffe3a2;}
+.epic-weapon-filters {border-block:1px solid #49392f;}
+.epic-weapon-filters .epic-tools {grid-template-columns:minmax(0,1fr) auto auto;}
+.epic-weapon-filters .weapon-criteria {grid-template-columns:repeat(auto-fit,minmax(90px,1fr));}
+.epic-type-row b {color:#97dec9;font-weight:500;font-variant-numeric:tabular-nums;}
+.epic-pages {justify-content:center;color:#ead6b6;}
+.epic-provenance {display:inline-block;color:#a7cfc9;font-size:11px;margin-left:8px;}
+.epic-weapon-filters .epic-type-row .tide-btn {padding:4px 7px;}
+.epic-results .epic-entry>div {min-width:0;overflow-wrap:anywhere;}
+.epic-type-row small {color:#ebd8b6;margin-left:auto;}
+.epic-groups {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;}
+.epic-groups .tide-btn {padding:4px 0;font-size:12px;}
+.epic-groups .tide-btn[aria-pressed=true] {color:#ffedb5;background:#533824;border-color:#dca458;}
+.epic-catalog .epic-groups+.epic-tabs {grid-template-columns:repeat(auto-fit,minmax(min(31%,160px),1fr));}
+.epic-groups+.epic-tabs small {font-size:10.5px;}
+.epic-catalog .epic-results {container-type:inline-size;scrollbar-width:thin;scrollbar-color:#8d7243 #17161c;}
+.epic-catalog:has(.epic-results) {display:flex;flex-direction:column;align-self:start;}
+.epic-tools .tide-select,.enchant-station .tide-select,.material-slot {width:100%;min-width:0;padding:5px;font-size:12px;}
+.material-slot {margin-bottom:8px;}
+.epic-tabs,.enchant-slots {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:8px 0;}
+.epic-tabs .tide-btn,.enchant-slots .tide-btn {font-size:12px;padding:5px 3px;}
+.epic-tabs {grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));}
+.epic-tabs .tide-btn {color:#f8da9c;line-height:1.55;white-space:normal;}
+.epic-tabs .tide-btn[aria-pressed=true],.enchant-slots button[aria-pressed=true] {color:#ffedb5;background:#533824;border-color:#dca458;box-shadow:inset 0 -2px #f6ce85;}
+.epic-tabs small,.epic-entry small,.epic-catalog>small,.enchant-station small,.honors-item small {display:block;color:#cfc4b1;font-size:11px;}
+.set-progress p,.enchant-station p {margin:4px 0;color:#cfc4b1;}
+.epic-catalog .epic-list {max-height:max(255px,calc(var(--screen-height) - 436px));margin:8px 0;}
+.epic-entry,.enchant-target,.honors-item {display:grid;grid-template-columns:53px minmax(0,1fr);align-items:center;gap:4px 9px;background:#16151b;padding:8px;border:1px solid #48372d;border-radius:4px;}
+.epic-entry {flex:none;margin-bottom:5px;}
+.epic-results .epic-entry {margin-bottom:0;}
+.epic-entry .equipment-frame,.enchant-target .equipment-frame {width:51px;height:43px;margin:0;}
+.epic-entry .btn-row,.epic-confirm {grid-column:1/-1;display:flex;justify-content:flex-end;align-items:center;gap:6px;flex-wrap:wrap;}
+.epic-entry .tide-btn,.enchant-cards .tide-btn {font-size:12px;padding:4px 9px;}
+@container (min-width: 645px) {
+  .epic-results .epic-entry {grid-template-columns:74px minmax(0,1fr) auto;min-height:72px;}
+  .epic-results .epic-entry .equipment-frame {width:71px;height:53px;}
+  .epic-results .epic-entry>.btn-row {grid-column:3;}
+}
+.epic-entry button[aria-pressed=true] {color:#97ebc5;border-color:#77a995;}
+.epic-confirm {padding:6px;color:#ffc69a;background:#381e21;}
+.enchant-station {border-top:1px solid #74502d;padding-top:10px;margin-top:12px;}
+.enchant-slots {grid-template-columns:repeat(4,minmax(0,1fr));}
+.enchant-target {margin:8px 0;}
+.enchant-cards {display:grid;gap:5px;max-height:255px;overflow:auto;}
+.enchant-cards .tide-btn {white-space:normal;text-align:left;line-height:1.6;}
+.enchant-sources {margin-top:8px;}
+.enchant-sources summary {cursor:pointer;color:#f3cf88;}
+.enchant-sources p {padding:3px 0;border-bottom:1px solid #4c3930;}
+.gear-divider .honor-entry {background:none;color:#ecc88e;border:0;font:12px var(--font-ui);cursor:pointer;padding:0 4px;letter-spacing:0;white-space:nowrap;}
+.gear-divider .honor-entry[data-ready=true] {color:#8bf1cc;font-weight:700;}
+.honor-entry:hover {text-decoration:underline;}
+.honors-list {overflow:auto;display:grid;gap:7px;min-height:0;}
+.honors-item {grid-template-columns:72px minmax(0,1fr) auto;padding:9px 13px;}
+.honors-item .equipment-frame {width:63px;height:54px;margin:0;}
+.honors-item strong {color:#f8d38c;line-height:1.8;}
+.honors-item[data-focus=true] {background:#202e30;border-color:#649c92;}
+.honors-panel>div:first-of-type,.honors-panel footer span {color:#e1d1ba;font-size:12px;}
+.honor-collection .worn-item>small {margin-left:auto;white-space:nowrap;color:#8bf1cc;}
+@media(max-width:1150px){
+  .epic-shares div,.epic-entry .tide-btn,.epic-tabs .tide-btn {font-size:11px;}
+  .epic-entry .tide-btn {padding:5px 6px;}
+  .epic-tools {gap:4px;}
+  .gear-divider .honor-entry {font-size:11px;padding:0;}
+}
+
+.forge-selectors {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:7px;margin:8px 0;}
+.forge-selectors .tide-select {min-width:0;width:100%;font-size:12px;padding:5px;}
+.anton-shop .epic-tabs {grid-template-columns:repeat(6,minmax(0,1fr));}
+.anton-shop .epic-list {overflow-y:auto;scrollbar-gutter:stable;}
+.anton-shop .epic-entry {gap:5px 10px;}
+.anton-stats,.anton-source {grid-column:1/-1;}
+.anton-stats b {color:#e7d6b6;font-weight:500;}
+.anton-source,.anton-receipt {color:#97ebc5;overflow-wrap:anywhere;}
+.anton-shop .btn-row>span {margin-right:auto;color:#ffe0ac;}
+.anton-shop .tide-btn:disabled {color:#cebfb6;opacity:.72;background:#28222a;}
+.anton-shop .epic-entry .btn-row {padding-top:3px;border-top:1px solid #423433;}
+.anton-shop .epic-entry .btn-row .tide-btn {min-width:76px;}
+.anton-shop .anton-stats small {color:#ead6b6;}
+.anton-shop p {margin:5px 0;color:#decbb3;}

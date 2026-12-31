@@ -1,0 +1,82 @@
+.town-shell .town-content:has(>.wardrobe) {display:flex;flex-direction:column;padding-bottom:9px}
+.town-content:has(>.wardrobe)>:not(.wardrobe) {flex:none}
+.town-shell .town-content>.wardrobe {flex:1 1 360px;min-height:360px;align-items:stretch;grid-template-rows:minmax(0,1fr)}
+.wardrobe>.ward-catalog,.wardrobe>.ward-overview {overflow:auto;min-height:0;overscroll-behavior:contain;scrollbar-color:#826442 #161519;scrollbar-width:thin}
+.wardrobe>.ward-overview {grid-auto-rows:max-content;align-content:start}
+.wardrobe {display:grid;grid-template-columns:minmax(0,1.27fr) minmax(0,1fr);align-items:start;gap:12px;color:#f3e9d4;font-variant-numeric:tabular-nums}
+.wardrobe .section-card {min-width:0;padding:12px}
+.wardrobe button {cursor:pointer;color:inherit;font-family:inherit}
+.ward-catalog .ward-hero {display:flex;align-items:center;gap:12px;margin:-11px -11px 10px;padding:5px 14px;background:
+  linear-gradient(100deg,#44302ba8,#211d25ec 76%),repeating-linear-gradient(45deg,#342332 0 4px,#1c141c 4px 14px);border-bottom:1px solid #8a6243}
+.ward-hero img {height:64px;width:65px;object-fit:contain;filter:drop-shadow(1px 3px 4px #160e0c)}
+.ward-hero strong {font:700 18px var(--font-display);color:#ffdc92}
+.ward-hero span {font-size:13px;margin-left:5px}
+.ward-hero small {display:block;color:#cbbca6;font-size:12px;margin-top:6px}
+.ward-hero button {margin-left:auto;flex:none}
+.ward-heading {display:flex;align-items:center;gap:7px;min-height:22px;font-weight:bold;color:#efd19a;font-size:14px}
+.ward-heading:before {content:'';width:7px;height:7px;border:1px solid #f4d399;background:#835727;transform:rotate(45deg);margin:0 3px}
+.ward-heading span,.ward-heading button {margin-left:auto}
+.ward-heading span,.ward-heading small {font:12px var(--font-ui);color:#d6c2a1}
+.ward-heading .info-quiet {color:#8cdcd8;text-decoration:none}
+.ward-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 7px;margin-top:6px}
+.ward-grid+.ward-heading {margin-top:9px}
+@media (min-width:1200px) and (max-height:805px){
+ .ward-part .ward-item {padding-block:3px}
+ .ward-part .equipment-frame {height:36px}
+ .ward-part .ward-empty {height:31px}
+}
+.ward-part {min-width:0;display:flex;align-items:stretch;gap:3px;background:linear-gradient(105deg,#31282b,#1f1d24);border:1px solid #544235}
+.ward-part[data-filled=false] {background:#18181f;border-color:#3e3531;color:#c5b9aa}
+.ward-item {border:0;padding:4px 5px;background:none;display:grid;grid-template-columns:43px minmax(0,1fr);align-items:center;gap:8px;flex:1;min-width:0;text-align:left}
+.ward-item small,.ward-item strong {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.6}
+.ward-item small {font-size:11px;color:#ccbeaa}
+.ward-item strong {font-size:13px}
+.ward-part .equipment-frame {width:43px;height:40px;margin:0}
+.ward-empty {display:grid;place-items:center;height:36px;margin:2px;font-size:18px;border:1px dashed #645443;color:#988367}
+.ward-part em {color:#8bd8c7;font-style:normal;margin-left:6px}
+.ward-action {min-width:48px;font-size:12px;padding:2px 6px;border:0;border-left:1px solid #67513b7d;background:#18161f;color:#d4baa0}
+.ward-action[data-ready=true],.ward-missing [data-owned=true] {background:#1a3836;color:#a3eee0}
+.ward-part:focus-within,.ward-part:hover {border-color:#b08a55}
+.ward-part .ward-action:hover {background:#4e3e29;color:#ffdf9a}
+.ward-overview {display:grid;gap:10px;min-width:0}
+.ward-branches,.ward-missing {display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}
+.ward-branches button,.ward-missing button {border:1px solid #5e4939;background:#181820;color:#d8c7a9;padding:4px 8px;font-size:12px}
+.ward-branches [data-current=true]:before {content:'◆ ';font-size:10px;color:#9ff2de}
+.ward-branches [aria-pressed=true],.ward-branches button:hover,.ward-missing button:hover {background:#473326;color:#ffdc95;border-color:#c69251}
+.ward-caption {font-size:13px;line-height:1.6}
+.ward-caption b {color:#9ce8d4;margin-right:12px}
+.ward-caption small,.ward-armor>small {display:block;font-size:12px;color:#c2b29d}
+.ward-weapons .state-hints {margin-top:6px}
+.mastery-rail {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-block:9px}
+.mastery-rail button {display:grid;gap:3px;justify-items:center;padding:5px 3px;background:#1c1a1f;border:1px solid #5b493a;color:#c9b497}
+.mastery-rail button[data-match=true] {background:linear-gradient(#20413e,#192627);border-color:#44635a;color:#9ce7d4}
+.mastery-rail button:hover {border-color:#ddb672}
+.mastery-rail button b {font-size:15px}
+.mastery-rail button :is(small,span) {font-size:12px;white-space:nowrap}
+.ward-overview p {font-size:13px;line-height:1.55;margin:5px 0}
+.ward-sets article {margin-top:8px;padding:8px 10px;background:#17171f;border:1px solid #534536}
+.ward-sets article header {display:flex;align-items:center;justify-content:space-between;gap:8px;color:#ffd789;font-size:13px}
+.ward-sets article header small {font-size:12px;color:#d9c39f}
+.ward-sets article p {color:#bda991;font-size:12px}
+.ward-overview [data-live=true] {color:#99e5d2}
+.ward-missing {margin-bottom:0}
+.ward-sets>.info-quiet {margin-top:10px;color:#99e5d2}
+@media(max-width:1199px),(max-height:740px){
+ .wardrobe {gap:8px;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+ .wardrobe .section-card {padding:8px}
+ .ward-catalog .ward-hero {margin:-7px -7px 5px;padding:4px 9px}
+ .ward-hero img {height:48px;width:44px}
+ .ward-grid {gap:3px 4px;margin-top:4px}
+ .ward-item {grid-template-columns:32px minmax(0,1fr);gap:6px;padding:3px}
+ .ward-item strong {font-size:12px}
+ .ward-item :is(small,strong) {line-height:1.4}
+ .ward-part .equipment-frame {width:32px;height:32px}
+ .ward-empty {height:28px}
+ .ward-action {min-width:39px;padding-inline:3px;font-size:11px}
+ .ward-grid+.ward-heading {margin-top:6px}
+ .ward-overview {gap:6px}
+ .ward-catalog .ward-grid {gap:2px 4px}
+ .ward-catalog .ward-item {padding-block:1px}
+ .ward-catalog .ward-item small,.ward-catalog .ward-item strong {line-height:1.32}
+ .ward-branches button,.ward-missing button {padding:4px 6px}
+}

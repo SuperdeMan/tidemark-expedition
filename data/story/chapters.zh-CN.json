@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "stageId": "sky_dragonoid_tower",
+      "speakerId": "sharan",
+      "speaker": "绮珊",
+      "before": "塔梯上有两行脚印。去的人穿着靴子，回来的人长着爪子。",
+      "after": "绮珊收起塔门拓片，认出牵线的符号。"
+    },
+    {
+      "stageId": "sky_puppet_museum",
+      "speakerId": "sharan",
+      "speaker": "绮珊",
+      "before": "人偶的手一直朝楼上指。看看那根线通向哪里。",
+      "after": "断线缠住一枚刻着石像的铜扣。"
+    },
+    {
+      "stageId": "sky_golem_tower",
+      "speakerId": "sharan",
+      "speaker": "绮珊",
+      "before": "石头在换岗。听见两声撞响，就该抬头了。",
+      "after": "浮石的背面留着一排焦黑的灯座。"
+    },
+    {
+      "stageId": "sky_dark_corridor",
+      "speakerId": "sharan",
+      "speaker": "绮珊",
+      "before": "我送上塔的灯又熄了。敲碎烛台，让封在里面的光出来。",
+      "after": "烛光照出一道通往宫殿的金线。",
+      "mechanismId": "sky_dark_corridor@1_0",
+      "plainBefore": "我送上塔的灯又熄了。稳步推进，清剿前方的敌人。让封在里面的光出来。"
+    },
+    {
+      "stageId": "sky_castellan_chamber",
+      "speakerId": "sharan",
+      "speaker": "绮珊",
+      "before": "城主守了太久，连塔下孩子们的名字都忘了。替我报上你的名字。",
+      "after": "绮珊在塔图上补上云层外的轮廓。"
+    },
+    {
+      "stageId": "sky_floating_castle",
+      "speakerId": "ophelia",
+      "speaker": "领航员弥夏",
+      "before": "从塔顶看过去，云上那座城一直在跟着巨兽走。",
+      "after": "云散开了，神殿的白墙露出一角。"
+    },
+    {
+      "stageId": "beh_outer_temple",
+      "speakerId": "ophelia",
+      "speaker": "领航员弥夏",
+      "before": "教徒们还在按时敲钟，却没有一个人来开门。",
+      "after": "钟楼下的足迹消失在树根之间。"
+    },
+    {
+      "stageId": "beh_dendroid_jungle",
+      "speakerId": "ophelia",
+      "speaker": "领航员弥夏",
+      "before": "有几棵树在学我父亲说话。请别回答它们。",
+      "after": "树皮里夹着一页烫焦的祷词。"
+    },
+    {
+      "stageId": "beh_purgatory",
+      "speakerId": "ophelia",
+      "speaker": "领航员弥夏",
+      "before": "熔狱的火把烧得正旺，地上却没有影子。",
+      "after": "余烬里露出一张画着白昼的星图。"
+    },
+    {
+      "stageId": "beh_silver_night",
+      "speakerId": "ophelia",
+      "speaker": "领航员弥夏",
+      "before": "我在白昼台迷过路。别看太阳，沿着巨兽的脊骨走。",
+      "after": "她在星图上画出第一道脊线。"
+    },
+    {
+      "stageId": "beh_first_spine",
+      "speakerId": "ophelia",
+      "speaker": "领航员弥夏",
+      "before": "脚下这阵轰鸣是它在翻身。甲板一抬，记得跳。",
+      "after": "第二道脊线旁多了一道触须的划痕。",
+      "mechanismId": "beh_first_spine@1_0",
+      "plainBefore": "脚下这阵轰鸣是它在翻身。甲板一抬，记得跳。"
+    },
+    {
+      "stageId": "beh_second_spine",
+      "speakerId": "ophelia",
+      "speaker": "领航员弥夏",
+      "before": "灯船第三次经过同一个礁洞了。先斩断四条触须，趁它低头再出手。",
+      "after": "远处传来三声短哨。灯船进港了。弥夏在航图上补回了最后一道航标。"
+    },
+    {
+      "stageId": "und_shallow_keep",
+      "speakerId": "klonter",
+      "speaker": "伊铎",
+      "before": "地底的风带着盐味。先到浅眠石窟看看那支失联的巡队。",
+      "after": "巡队的灯罩里缠满了蛛丝。"
+    },
+    {
+      "stageId": "und_spider_kingdom",
+      "speakerId": "klonter",
+      "speaker": "伊铎",
+      "before": "第七盏矿灯还亮着。蛛网那一头或许有人。",
+      "after": "灯背上刻着守墓人的姓名。"
+    },
+    {
+      "stageId": "und_dark_elf_cemetery",
+      "speakerId": "klonter",
+      "speaker": "伊铎",
+      "before": "碑上的名字被刮去了，马蹄印却一夜比一夜深。",
+      "after": "墓道尽头传来冶炉的风声。"
+    },
+    {
+      "stageId": "und_molten_cavern",
+      "speakerId": "klonter",
+      "speaker": "伊铎",
+      "before": "铁索又红了。找个能落脚的地方，别在岩浆边久留。",
+      "after": "一块冷却的铁片映出了两道人影。"
+    },
+    {
+      "stageId": "und_shadow_labyrinth",
+      "speakerId": "klonter",
+      "speaker": "伊铎",
+      "before": "断影卫把盔甲藏进了柱影里。先破柱，再看他的脚步。",
+      "after": "迷宫的影子退开，城门重现。",
+      "mechanismId": "und_shadow_labyrinth@1_0",
+      "plainBefore": "断影卫把盔甲藏进了柱影里。先破柱，再看他的脚步。"
+    },
+    {
+      "stageId": "und_underfoot_entrance",
+      "speakerId": "klonter",
+      "speaker": "伊铎",
+      "before": "我去和守军交涉。请让他们看清来路上还有活人。",
+      "after": "守军递来的信封沾着未化的雪。"
+    },
+    {
+      "stageId": "snow_frozenheart",
+      "speakerId": "bwanga",
+      "speaker": "凛峦",
+      "before": "有个孩子把整座山画在冰上，唯独漏了回家的小路。",
+      "after": "凛峦沿画上的山脊画了一道线。"
+    },
+    {
+      "stageId": "snow_mountain_ridge",
+      "speakerId": "bwanga",
+      "speaker": "凛峦",
+      "before": "旗杆全倒向北边。今早上山的人说，风是从脚下吹来的。",
+      "after": "队伍在山口找到半只绳梯。"
+    },
+    {
+      "stageId": "snow_ryku_point",
+      "speakerId": "bwanga",
+      "speaker": "凛峦",
+      "before": "天井里的回声慢了半拍。下去看看，是谁在下面敲冰。",
+      "after": "井底的火种还温着。"
+    },
+    {
+      "stageId": "snow_white_wasteland",
+      "speakerId": "bwanga",
+      "speaker": "凛峦",
+      "before": "雪埋旧垒里还有火。冷得握不住武器时，回到火边来。",
+      "after": "篝火旁搭起了通往冰宫的路标。",
+      "mechanismId": "snow_white_wasteland@1_0",
+      "plainBefore": "雪埋旧垒里还有火。冷得握不住武器时，回到火边来。"
+    },
+    {
+      "stageId": "snow_ice_palace",
+      "speakerId": "bwanga",
+      "speaker": "凛峦",
+      "before": "王座前的雪没人踩过，窗上却结着龙爪形的霜。",
+      "after": "宫墙背后露出一道巨大的爪印。"
+    },
+    {
+      "stageId": "snow_skasa_lair",
+      "speakerId": "bwanga",
+      "speaker": "凛峦",
+      "before": "皑牙一吸气，山上的鸟就全静了。先躲开贴地的震波。",
+      "after": "冰龙的咆哮沉入了雪峰深处。凛峦收起一片未融的霜鳞，嘱托你带回钟楼城的弯月酒馆。"
+    },
+    {
+      "stageId": "snow_bwanga_camp",
+      "speakerId": "bwanga",
+      "speaker": "凛峦",
+      "before": "把冰龙的故事留给孩子们。带上你常用的武器，到营地来。",
+      "after": "凛峦在酒馆的请柬上签了名。"
+    },
+    {
+      "stageId": "myre_moonlight_tavern",
+      "speakerId": "sosia",
+      "speaker": "弥芙",
+      "before": "客人把桌子拼成了擂台。替我看住门，别让他们砸了招牌。",
+      "after": "柜台上留下了被划破的钱袋。"
+    },
+    {
+      "stageId": "myre_corrupt_thieves",
+      "speakerId": "sosia",
+      "speaker": "弥芙",
+      "before": "小偷放过了金币，只拿走了仓库里所有的笛子。",
+      "after": "一串小脚印朝迷笛村拐去。"
+    },
+    {
+      "stageId": "myre_hamelin",
+      "speakerId": "sosia",
+      "speaker": "弥芙",
+      "before": "钟声一响，全村的人就朝同一个方向走。听听钟声底下还有什么。",
+      "after": "最后一缕笛声消失在藤都城外。"
+    },
+    {
+      "stageId": "myre_grozny",
+      "speakerId": "sosia",
+      "speaker": "弥芙",
+      "before": "花市关门已经三个月了。今早却送来一束还在动的花。",
+      "after": "花瓣里掉出一片红色鳞粉。"
+    },
+    {
+      "stageId": "myre_blood_butterfly",
+      "speakerId": "sosia",
+      "speaker": "弥芙",
+      "before": "茧里传出了抓挠声。趁它没裂开，把它打破。",
+      "after": "弥芙从破茧里认出了村里的旧手帕。",
+      "mechanismId": "myre_blood_butterfly@1_0",
+      "plainBefore": "茧里传出了抓挠声。稳步推进，清剿前方的敌人。"
+    },
+    {
+      "stageId": "myre_village_of_confusion",
+      "speakerId": "sosia",
+      "speaker": "弥芙",
+      "before": "昨夜，三个陌生人都说这方手帕是自己的。去村里问个明白。",
+      "after": "酒馆的留言板上钉起一封云上界急信。"
+    },
+    {
+      "stageId": "gh_outskirts",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "皇都外围那盏路灯在发求救码。帮我把街口清出来。",
+      "after": "城防图重新标亮了东门。"
+    },
+    {
+      "stageId": "gh_east_gate",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "东门的瞭望镜还在转，镜子后面却没人应答。",
+      "after": "瞭望记录里出现了南门的机甲编号。"
+    },
+    {
+      "stageId": "gh_south_gate",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "南门还有一台能走的 AT-5T。愿意试试驾驶座吗？",
+      "after": "南门的 AT-5T 拖着硝烟回到防线，城墙上的弹孔还等着黑栓军指挥部彻底哑火后修补。",
+      "mechanismId": "gh_south_gate@1_0",
+      "plainBefore": "南门还有一台能走的 AT-5T。愿意试试驾驶座吗？"
+    },
+    {
+      "stageId": "gh_north_gate",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "北面传来两次开门声。守军只下过一次命令。",
+      "after": "北门守军换了夜间识别信号。"
+    },
+    {
+      "stageId": "gh_night_assault",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "今夜全城熄灯。只有补给车敢开着灯跑。",
+      "after": "车辙通向城外的仓库。"
+    },
+    {
+      "stageId": "gh_supply_line",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "弹药箱上的封条都是新的。得有人让这批货停下来。",
+      "after": "运单背面写着撤离时刻。"
+    },
+    {
+      "stageId": "gh_pursuit_express",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "押车人改道了。趁最后一队还没散，跟上他们。",
+      "after": "截获的命令指向皇都防线。"
+    },
+    {
+      "stageId": "gh_battlefield",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "最后一盏信号灯交给你。天亮前，替岚京守住它。",
+      "after": "海港恢复了列车班次。"
+    },
+    {
+      "stageId": "oc_pirates_train",
+      "speakerId": "kiri",
+      "speaker": "塔薇",
+      "before": "车票背面画着骷髅。我倒要看看，是谁在替铁路局卖票。",
+      "after": "车长找回了西线的钥匙。"
+    },
+    {
+      "stageId": "oc_westbound",
+      "speakerId": "kiri",
+      "speaker": "塔薇",
+      "before": "信号旗升到一半就断了。去前车看看还有多少人能动。",
+      "after": "列车开进了栖原港的浓雾。"
+    },
+    {
+      "stageId": "oc_bahn_hafen",
+      "speakerId": "kiri",
+      "speaker": "塔薇",
+      "before": "枪声到了，雾里才亮起火光。别站在长街中央。",
+      "after": "弹道在地图上交汇于鹰哨高地。"
+    },
+    {
+      "stageId": "oc_arden_highlands",
+      "speakerId": "kiri",
+      "speaker": "塔薇",
+      "before": "高地上的木箱比你想的结实。瞄准线扫过来时，躲到箱后。",
+      "after": "箱盖内侧印着指挥部的军徽。",
+      "mechanismId": "oc_arden_highlands@1_0",
+      "plainBefore": "高地上的木箱比你想的结实。瞄准线扫过来时，稳步推进，清剿前方的敌人。"
+    },
+    {
+      "stageId": "oc_kartel_hq",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "有人还在用皇都的旧频段发号施令。这次得让它彻底安静。",
+      "after": "旧频段的杂音彻底停了。岚京城墙上的弹孔正在一块块修补，皇都的军旗重新升上了广场。"
+    },
+    {
+      "stageId": "tg_great_blaze",
+      "speakerId": "siran",
+      "speaker": "白岭",
+      "before": "我记得那场火的味道。今天，它又从门缝里钻了出来。",
+      "after": "烧焦的树皮上浮出另一年的日期。"
+    },
+    {
+      "stageId": "tg_epidemic",
+      "speakerId": "siran",
+      "speaker": "白岭",
+      "before": "这条路我走过。那时，城里还没人知道第一场病从哪儿来。",
+      "after": "医馆账册里夹着一张旧军票。"
+    },
+    {
+      "stageId": "tg_kartel_birth",
+      "speakerId": "siran",
+      "speaker": "白岭",
+      "before": "军票上的印章还没刻好。来吧，去见见最早用它的人。",
+      "after": "白岭翻到记着圣战的那一页。"
+    },
+    {
+      "stageId": "tg_black_crusade",
+      "speakerId": "siran",
+      "speaker": "白岭",
+      "before": "战旗下面有两道影子。看清是谁在替谁挥剑。",
+      "after": "战场上遗落的封条带着帝国的印记。",
+      "mechanismId": "tg_black_crusade@1_0",
+      "plainBefore": "战旗下面有两道影子。看清是谁在替谁挥剑。"
+    },
+    {
+      "stageId": "tg_confidential_area",
+      "speakerId": "siran",
+      "speaker": "白岭",
+      "before": "档案馆把这一天撕掉了。去封锁线里，替我补上这一页。",
+      "after": "缺页处压着一张洞穴草图。"
+    },
+    {
+      "stageId": "tg_old_screaming",
+      "speakerId": "siran",
+      "speaker": "白岭",
+      "before": "那年我们四个人一起进了洞。到今天，我还记得第五道脚步声。",
+      "after": "洞口的剑痕覆上了薄冰。"
+    },
+    {
+      "stageId": "tg_winter_chill",
+      "speakerId": "siran",
+      "speaker": "白岭",
+      "before": "冰龙还没长大。听仔细，风里是不是有人在拨弦？",
+      "after": "琴音从结冰的门轴下传出。"
+    },
+    {
+      "stageId": "tg_awakening_mystery",
+      "speakerId": "siran",
+      "speaker": "白岭",
+      "before": "线的另一头是雅弦。先弄清这曲子究竟是谁让她弹的。",
+      "after": "琴声散去，时隙之门的裂纹渐渐合拢。风里又只剩下青漪山道上的松针香。"
+    },
+    {
+      "stageId": "ps_kore",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "克雷的值班表上写着停机，电表却转得快要飞了。",
+      "after": "异常电流转向普鲁兹。"
+    },
+    {
+      "stageId": "ps_furtz",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "普鲁兹的保险丝熔了三次。去找那台还在往外送电的机器。",
+      "after": "读数里多了一串规律的脉冲。"
+    },
+    {
+      "stageId": "ps_trombe",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "特伦斯的每一次震动都和脉冲对得上。带着这张波形图去。",
+      "after": "最后一条电缆通往赤核。"
+    },
+    {
+      "stageId": "ps_grandine",
+      "speakerId": "melvin",
+      "speaker": "柯伦",
+      "before": "最后一座电站了。发电机还在给护盾供电，先切断它。",
+      "after": "主闸切断，电网的尖啸终于平息下来。远方天际线的红光却还没有退，星环号的集结信号已在甲板亮起。",
+      "mechanismId": "ps_grandine@1_0",
+      "plainBefore": "最后一座电站了。发电机还在给护盾供电，稳步推进，清剿前方的敌人。"
+    }
+  ]
+}

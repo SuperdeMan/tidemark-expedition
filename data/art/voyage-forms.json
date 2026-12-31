@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "entries": {
+    "br_flame_walk": {
+      "sheet": "art/world/transforms/br_flame_walk.webp",
+      "cols": 3,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 136,
+      "frameCount": 6,
+      "coatSheet": "art/world/transforms/br_flame_walk-coat.webp",
+      "foot": [
+        96,
+        126
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "action": "guard",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            52,
+            18,
+            131,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 1,
+          "action": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            29,
+            35,
+            127,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 2,
+          "action": "kick",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            43,
+            18,
+            164,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 3,
+          "action": "high",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            49,
+            15,
+            157,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 4,
+          "action": "knee",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            51,
+            15,
+            132,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 5,
+          "action": "fly",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            42,
+            45,
+            173,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        }
+      ]
+    },
+    "smk_seven_sins": {
+      "sheet": "art/world/transforms/smk_seven_sins.webp",
+      "cols": 3,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 136,
+      "frameCount": 6,
+      "coatSheet": "art/world/transforms/smk_seven_sins-coat.webp",
+      "foot": [
+        96,
+        126
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "action": "guard",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            43,
+            13,
+            132,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 1,
+          "action": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            47,
+            13,
+            137,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 2,
+          "action": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            49,
+            29,
+            134,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 3,
+          "action": "rip",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            46,
+            28,
+            155,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 4,
+          "action": "raise",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            37,
+            10,
+            129,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        },
+        {
+          "index": 5,
+          "action": "hit",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            41,
+            17,
+            141,
+            126
+          ],
+          "weaponVisible": false,
+          "coat": true
+        }
+      ]
+    },
+    "voyage_riders": {
+      "sheet": "art/world/transforms/voyage_riders.webp",
+      "cols": 3,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 136,
+      "frameCount": 6,
+      "coatSheet": "art/world/transforms/voyage_riders-coat.webp",
+      "foot": [
+        96,
+        126
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "action": "guard",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            46,
+            28,
+            128,
+            126
+          ],
+          "grip": [
+            23,
+            -59
+          ],
+          "weaponAngle": -0.9,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 1,
+          "action": "thrust",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            46,
+            34,
+            152,
+            126
+          ],
+          "grip": [
+            51,
+            -60
+          ],
+          "weaponAngle": -0.09,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 2,
+          "action": "lift",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            49,
+            25,
+            126,
+            126
+          ],
+          "grip": [
+            24,
+            -96
+          ],
+          "weaponAngle": -0.92,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 3,
+          "action": "guard",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            49,
+            23,
+            130,
+            126
+          ],
+          "grip": [
+            25,
+            -62
+          ],
+          "weaponAngle": -0.9,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 4,
+          "action": "breath",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            46,
+            31,
+            151,
+            126
+          ],
+          "grip": [
+            50,
+            -66
+          ],
+          "weaponAngle": -0.16,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 5,
+          "action": "charge",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            50,
+            23,
+            128,
+            126
+          ],
+          "grip": [
+            24,
+            -97
+          ],
+          "weaponAngle": -0.96,
+          "weaponVisible": true,
+          "coat": true
+        }
+      ]
+    },
+    "cw_astra_mount": {
+      "sheet": "art/world/fields/cw_astra_mount.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 288,
+      "cellHeight": 176,
+      "frameCount": 4,
+      "foot": [
+        154,
+        146
+      ],
+      "saddleAnchor": [
+        154,
+        88
+      ],
+      "framePeriodTicks": 5
+    },
+    "ds_regent": {
+      "sheet": "art/world/transforms/ds_regent.webp",
+      "cols": 2,
+      "rows": 2,
+      "cellWidth": 224,
+      "cellHeight": 184,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "framePeriodTicks": 6
+    }
+  }
+}

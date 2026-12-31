@@ -1,0 +1,292 @@
+{
+  "classId": "weapon_master",
+  "minWeaponRules": 36,
+  "extraSkills": [
+    {
+      "id": "wm_flowing_stance",
+      "canonicalRefId": "v36:weapon_master:wm_flowing_stance",
+      "referenceUse": "original",
+      "name": "流锋",
+      "slotKey": "A",
+      "unlockLevel": 20,
+      "spCost": 25,
+      "cubeCost": 0,
+      "mpCostBase": 42,
+      "cooldownSec": 3.5,
+      "command": [
+        "Down",
+        "Up",
+        "Z"
+      ],
+      "scalingMode": "fixed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "minWeaponRules": 36,
+      "skillOrigin": "v36_active",
+      "defaultHotbarPage": 1,
+      "defaultHotbarSlot": "S",
+      "assignableToHotbar": true,
+      "weaponStyleNote": "X刺(短剑剑气/太刀双出血) / C跃(光剑2段/钝器眩晕) / Z升(巨剑下劈) / Space狂(25s物暴+12%/暴伤+15%)",
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 24,
+        "superArmorTicks": [
+          1,
+          24
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": []
+      }
+    },
+    {
+      "id": "wm_draw_sword_ex",
+      "canonicalRefId": "v36:weapon_master:wm_draw_sword_ex",
+      "referenceUse": "original",
+      "name": "月弧拔刀",
+      "slotKey": "G",
+      "unlockLevel": 70,
+      "spCost": 70,
+      "cubeCost": 2,
+      "mpCostBase": 280,
+      "cooldownSec": 22,
+      "command": [
+        "Down",
+        "Forward",
+        "Space"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "minWeaponRules": 36,
+      "skillOrigin": "v36_active",
+      "defaultHotbarPage": 1,
+      "defaultHotbarSlot": "Q",
+      "assignableToHotbar": true,
+      "weaponStyleNote": "大范围环身斩后向前发出剑气。近斩已命中的敌人不会再受剑气伤害。按住蓄力可强化攻击，巨剑蓄力时延长霸体。",
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 46,
+        "superArmorTicks": [
+          1,
+          24
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              14,
+              18
+            ],
+            "hitbox": {
+              "x": [
+                -160,
+                260
+              ],
+              "y": [
+                -110,
+                110
+              ],
+              "z": [
+                0,
+                140
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 2150,
+            "fixedValue": 0,
+            "basePoiseDamage": 24,
+            "hitstopMult": 1.35,
+            "hitstunTicks": 28,
+            "launch": {
+              "x": 180,
+              "y": 0,
+              "z": 160
+            },
+            "statusInflict": null,
+            "vfxType": "wm_draw_ex_slash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wm_heart_piercer",
+      "canonicalRefId": "v36:weapon_master:wm_heart_piercer",
+      "referenceUse": "original",
+      "name": "藏锋一剑",
+      "slotKey": "H",
+      "unlockLevel": 75,
+      "spCost": 80,
+      "cubeCost": 3,
+      "mpCostBase": 360,
+      "cooldownSec": 28,
+      "command": [
+        "Up",
+        "Forward",
+        "Space"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "minWeaponRules": 36,
+      "skillOrigin": "v36_active",
+      "defaultHotbarPage": 1,
+      "defaultHotbarSlot": "W",
+      "assignableToHotbar": true,
+      "weaponStyleNote": "连续斩击五次，光剑或太刀增加一次。按住等待出剑，再按本招可提前引爆裂痕。",
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 42,
+        "superArmorTicks": [
+          1,
+          32
+        ],
+        "invulnTicks": [
+          14,
+          22
+        ],
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              14,
+              18
+            ],
+            "hitbox": {
+              "x": [
+                20,
+                440
+              ],
+              "y": [
+                -96,
+                96
+              ],
+              "z": [
+                0,
+                150
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 2680,
+            "fixedValue": 0,
+            "basePoiseDamage": 26,
+            "hitstopMult": 1.25,
+            "hitstunTicks": 28,
+            "launch": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "statusInflict": {
+              "type": "immobilize",
+              "chance": 1,
+              "basePower": 0,
+              "durationTicks": 18
+            },
+            "vfxType": "wm_heart_pierce"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wm_instant_flash",
+      "canonicalRefId": "v36:weapon_master:wm_instant_flash",
+      "referenceUse": "original",
+      "name": "瞬光剑",
+      "slotKey": "W",
+      "unlockLevel": 80,
+      "spCost": 90,
+      "cubeCost": 3,
+      "mpCostBase": 400,
+      "cooldownSec": 35,
+      "command": [
+        "Back",
+        "Forward",
+        "Space"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "minWeaponRules": 36,
+      "skillOrigin": "v36_active",
+      "defaultHotbarPage": 1,
+      "defaultHotbarSlot": "E",
+      "assignableToHotbar": true,
+      "weaponStyleNote": "向前穿刺并连续释放五道剑气，再按本招可提前使出终结斩。",
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 44,
+        "superArmorTicks": [
+          1,
+          36
+        ],
+        "invulnTicks": [
+          1,
+          18
+        ],
+        "dashVelocityX": 1120,
+        "hits": [
+          {
+            "activeTicks": [
+              12,
+              16
+            ],
+            "hitbox": {
+              "x": [
+                -261,
+                159
+              ],
+              "y": [
+                -105,
+                105
+              ],
+              "z": [
+                0,
+                155
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 2240,
+            "fixedValue": 0,
+            "basePoiseDamage": 28,
+            "hitstopMult": 1.2,
+            "hitstunTicks": 26,
+            "launch": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "statusInflict": {
+              "type": "immobilize",
+              "chance": 1,
+              "basePower": 0,
+              "durationTicks": 22
+            },
+            "vfxType": "wm_instant_flash_slash"
+          }
+        ]
+      }
+    }
+  ]
+}

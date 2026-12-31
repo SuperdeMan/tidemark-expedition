@@ -1,0 +1,498 @@
+{
+  "version": 1,
+  "entries": {
+    "bm_teana": {
+      "sheet": "art/world/transforms/bm_teana.webp",
+      "coatSheet": "art/world/transforms/bm_teana-coat.webp",
+      "cols": 4,
+      "rows": 3,
+      "cellWidth": 192,
+      "cellHeight": 136,
+      "frameCount": 12,
+      "foot": [
+        96,
+        126
+      ],
+      "weaponVisible": true,
+      "frames": [
+        {
+          "index": 0,
+          "action": "idle",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            42,
+            14,
+            130,
+            126
+          ],
+          "grip": [
+            25,
+            -77
+          ],
+          "weaponAngle": -0.74,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 1,
+          "action": "rush",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            34,
+            27,
+            144,
+            126
+          ],
+          "grip": [
+            43,
+            -69
+          ],
+          "weaponAngle": -0.24,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 2,
+          "action": "windup",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            37,
+            22,
+            144,
+            126
+          ],
+          "grip": [
+            39,
+            -46
+          ],
+          "weaponAngle": 0.13,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 3,
+          "action": "sweep",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            32,
+            15,
+            147,
+            126
+          ],
+          "grip": [
+            34,
+            -72
+          ],
+          "weaponAngle": -0.15,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 4,
+          "action": "rise",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            40,
+            11,
+            125,
+            126
+          ],
+          "grip": [
+            23,
+            -112
+          ],
+          "weaponAngle": -1.24,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 5,
+          "action": "pivot",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            29,
+            17,
+            151,
+            126
+          ],
+          "grip": [
+            50,
+            -74
+          ],
+          "weaponAngle": 0.28,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 6,
+          "action": "lunge",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            32,
+            38,
+            160,
+            126
+          ],
+          "grip": [
+            58,
+            -59
+          ],
+          "weaponAngle": -0.08,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 7,
+          "action": "press",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            32,
+            23,
+            142,
+            126
+          ],
+          "grip": [
+            37,
+            -44
+          ],
+          "weaponAngle": 0.6,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 8,
+          "action": "overhead",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            30,
+            9,
+            140,
+            126
+          ],
+          "grip": [
+            6,
+            -111
+          ],
+          "weaponAngle": -1.64,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 9,
+          "action": "spread",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            33,
+            19,
+            151,
+            126
+          ],
+          "grip": [
+            45,
+            -72
+          ],
+          "weaponAngle": -0.18,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 10,
+          "action": "dive",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            39,
+            27,
+            140,
+            126
+          ],
+          "grip": [
+            39,
+            -48
+          ],
+          "weaponAngle": 0.94,
+          "weaponVisible": true,
+          "coat": true
+        },
+        {
+          "index": 11,
+          "action": "hit",
+          "foot": [
+            96,
+            126
+          ],
+          "bounds": [
+            39,
+            25,
+            140,
+            126
+          ],
+          "grip": [
+            32,
+            -78
+          ],
+          "weaponAngle": -0.78,
+          "weaponVisible": true,
+          "coat": true
+        }
+      ]
+    },
+    "avenger_demon": {
+      "sheet": "art/world/transforms/avenger_demon.webp",
+      "cols": 4,
+      "rows": 3,
+      "cellWidth": 256,
+      "cellHeight": 184,
+      "frameCount": 12,
+      "foot": [
+        128,
+        170
+      ],
+      "weaponVisible": false,
+      "frames": [
+        {
+          "index": 0,
+          "action": "idle",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            34,
+            20,
+            196,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 1,
+          "action": "charge",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            29,
+            36,
+            228,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 2,
+          "action": "rake",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            21,
+            25,
+            237,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 3,
+          "action": "tear",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            22,
+            41,
+            238,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 4,
+          "action": "cross",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            37,
+            27,
+            196,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 5,
+          "action": "slam",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            41,
+            40,
+            219,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 6,
+          "action": "pounce",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            3,
+            81,
+            253,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 7,
+          "action": "grasp",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            28,
+            30,
+            228,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 8,
+          "action": "spin",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            33,
+            32,
+            200,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 9,
+          "action": "execution",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            33,
+            45,
+            217,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 10,
+          "action": "roar",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            23,
+            16,
+            226,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        },
+        {
+          "index": 11,
+          "action": "hit",
+          "foot": [
+            128,
+            170
+          ],
+          "bounds": [
+            26,
+            29,
+            219,
+            170
+          ],
+          "weaponVisible": false,
+          "coat": false
+        }
+      ]
+    },
+    "ek_unicorn_mount": {
+      "sheet": "art/world/fields/ek_unicorn_mount.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 224,
+      "cellHeight": 160,
+      "frameCount": 4,
+      "foot": [
+        112,
+        148
+      ],
+      "saddleAnchor": [
+        112,
+        74
+      ],
+      "framePeriodTicks": 4,
+      "weaponVisible": true
+    }
+  }
+}

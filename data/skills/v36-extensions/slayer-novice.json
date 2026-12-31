@@ -1,0 +1,193 @@
+{
+  "classId": "slayer_novice",
+  "minWeaponRules": 36,
+  "extraSkills": [
+    {
+      "id": "nv_earth_wave",
+      "canonicalRefId": "v36:slayer_novice:nv_earth_wave",
+      "referenceUse": "original",
+      "name": "震地潮刃",
+      "slotKey": "G",
+      "unlockLevel": 8,
+      "spCost": 20,
+      "cubeCost": 0,
+      "mpCostBase": 22,
+      "cooldownSec": 3.5,
+      "command": [
+        "Down",
+        "Forward",
+        "Space"
+      ],
+      "scalingMode": "cast_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "minWeaponRules": 36,
+      "skillOrigin": "v36_active",
+      "defaultHotbarPage": 1,
+      "defaultHotbarSlot": "A",
+      "assignableToHotbar": true,
+      "weaponStyleNote": "贴地扇形扫地推进波（射程 310px，支持 OTG 倒地扫地与低浮空）",
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 24,
+        "superArmorTicks": null,
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              8,
+              13
+            ],
+            "hitbox": {
+              "x": [
+                12,
+                210
+              ],
+              "y": [
+                -64,
+                64
+              ],
+              "z": [
+                0,
+                88
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 620,
+            "fixedValue": 0,
+            "basePoiseDamage": 14,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 20,
+            "launch": {
+              "x": 110,
+              "y": 0,
+              "z": 165
+            },
+            "statusInflict": null,
+            "vfxType": "asura_wave_crescent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nv_gore_cross",
+      "canonicalRefId": "v36:slayer_novice:nv_gore_cross",
+      "referenceUse": "original",
+      "name": "交叉血斩",
+      "slotKey": "H",
+      "unlockLevel": 10,
+      "spCost": 20,
+      "cubeCost": 0,
+      "mpCostBase": 26,
+      "cooldownSec": 4,
+      "command": [
+        "Up",
+        "Forward",
+        "Space"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "minWeaponRules": 36,
+      "skillOrigin": "v36_active",
+      "defaultHotbarPage": 1,
+      "defaultHotbarSlot": "S",
+      "assignableToHotbar": true,
+      "weaponStyleNote": "横竖双斩 + 末段飞出短距血气十字波（65% 出血）",
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 28,
+        "superArmorTicks": null,
+        "invulnTicks": null,
+        "dashVelocityX": 45,
+        "hits": [
+          {
+            "activeTicks": [
+              5,
+              9
+            ],
+            "hitbox": {
+              "x": [
+                8,
+                132
+              ],
+              "y": [
+                -46,
+                46
+              ],
+              "z": [
+                0,
+                112
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 340,
+            "fixedValue": 0,
+            "basePoiseDamage": 10,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 18,
+            "launch": {
+              "x": 65,
+              "y": 0,
+              "z": 20
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.65,
+              "basePower": 180
+            },
+            "vfxType": "gore_cross"
+          },
+          {
+            "activeTicks": [
+              13,
+              18
+            ],
+            "hitbox": {
+              "x": [
+                12,
+                158
+              ],
+              "y": [
+                -52,
+                52
+              ],
+              "z": [
+                0,
+                118
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 380,
+            "fixedValue": 0,
+            "basePoiseDamage": 12,
+            "hitstopMult": 1,
+            "hitstunTicks": 22,
+            "launch": {
+              "x": 110,
+              "y": 0,
+              "z": 70
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.65,
+              "basePower": 210
+            },
+            "vfxType": "gore_cross"
+          }
+        ]
+      }
+    }
+  ]
+}

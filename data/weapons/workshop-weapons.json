@@ -1,0 +1,89 @@
+{
+  "weapons": [
+    {
+      "id": "epic_wpn_daychord_85",
+      "canonicalItemId": null,
+      "canonicalMappingMode": "original",
+      "name": "昼弦",
+      "weaponTypeCode": "60",
+      "weaponSubType": "lightsabre",
+      "weaponSubTypeCn": "光剑",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 994,
+        "magAtk": 980,
+        "indepAtk": 648,
+        "str": 73,
+        "int": 64,
+        "physCritPct": 5,
+        "magCritPct": 4
+      },
+      "speedTierCn": "极快",
+      "attackSpeedPct": 10,
+      "castSpeedPct": 2,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 3,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 0.9,
+      "yRangeBonusPct": 0,
+      "innateElement": "light",
+      "requiresLightsabreMastery": true,
+      "modifiers": {},
+      "visual": {
+        "style": "daychord",
+        "bladeColor": "#FFF595",
+        "hiltColor": "#B5793B",
+        "trailColor": "#FFF595",
+        "lengthPx": 100
+      },
+      "summary": "每三次有效命中引发一次折光脉冲，追加本段主伤害的 36%。"
+    },
+    {
+      "id": "epic_wpn_tidescript_85",
+      "canonicalItemId": null,
+      "canonicalMappingMode": "original",
+      "name": "潮签",
+      "weaponTypeCode": "20",
+      "weaponSubType": "katana",
+      "weaponSubTypeCn": "太刀",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1022,
+        "magAtk": 1004,
+        "indepAtk": 648,
+        "str": 73,
+        "int": 64,
+        "physCritPct": 5,
+        "magCritPct": 4
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 6,
+      "castSpeedPct": 4,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 1,
+      "yRangeBonusPct": 0,
+      "innateElement": "ice",
+      "requiresLightsabreMastery": false,
+      "modifiers": {},
+      "visual": {
+        "style": "tidescript",
+        "bladeColor": "#86E0EF",
+        "hiltColor": "#44658A",
+        "trailColor": "#86E0EF",
+        "lengthPx": 111
+      },
+      "summary": "普通攻击给目标留下潮印。90 帧内以技能命中同一目标，消耗印记并追加本段主伤害的 42%。"
+    }
+  ],
+  "accessories": []
+}

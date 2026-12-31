@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "entries": {
+    "magic_circle_base": {
+      "sheet": "art/world/fields/magic_circle_base.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 256,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 6,
+      "bindFieldRadius": true
+    },
+    "asura_vajra_ring": {
+      "sheet": "art/world/fields/asura_vajra_ring.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 256,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 5,
+      "bindFieldRadius": true
+    },
+    "summons_mech_atlas": {
+      "sheet": "art/world/fields/summons_mech_atlas.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 0,
+      "bindFieldRadius": false
+    },
+    "summoner_contracts": {
+      "sheet": "art/world/fields/summoner_contracts.webp",
+      "cols": 3,
+      "rows": 2,
+      "cellWidth": 144,
+      "cellHeight": 144,
+      "frameCount": 6,
+      "anchor": [
+        0.5,
+        0.875
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 0,
+      "bindFieldRadius": false,
+      "frameByField": {
+        "summoner_hoder": 0,
+        "summoner_ador": 1,
+        "summoner_sandor": 2,
+        "summoner_hulk": 3,
+        "summoner_louise": 4,
+        "summoner_echeverria": 5
+      }
+    },
+    "asura_dark_eye": {
+      "sheet": "art/world/fields/asura_dark_eye.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 5,
+      "bindFieldRadius": false
+    },
+    "mech_g_series_forms": {
+      "sheet": "art/world/fields/mech_g_series_forms.webp",
+      "cols": 3,
+      "rows": 2,
+      "cellWidth": 144,
+      "cellHeight": 144,
+      "frameCount": 6,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 0,
+      "bindFieldRadius": false,
+      "frameByField": {
+        "g1": 0,
+        "g2": 1,
+        "g3": 2
+      }
+    },
+    "sb_ghosts_atlas": {
+      "sheet": "art/world/fields/sb_ghosts_atlas.webp",
+      "cols": 4,
+      "rows": 4,
+      "cellWidth": 144,
+      "cellHeight": 144,
+      "frameCount": 16,
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 5,
+      "bindFieldRadius": false,
+      "frameByField": {
+        "soul_bender_kazan": 0,
+        "soul_bender_bremen": 4,
+        "soul_bender_saya": 8,
+        "soul_bender_rhasa": 12
+      }
+    },
+    "exorcist_beasts_atlas": {
+      "sheet": "art/world/fields/exorcist_beasts_atlas.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 144,
+      "cellHeight": 144,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 4,
+      "bindFieldRadius": false,
+      "frameByField": {
+        "exorcist_genbu": 0,
+        "exorcist_byakko": 4
+      }
+    },
+    "summoner_contracts_anim": {
+      "sheet": "art/world/fields/summoner_contracts_anim.webp",
+      "cols": 6,
+      "rows": 2,
+      "cellWidth": 144,
+      "cellHeight": 144,
+      "frameCount": 12,
+      "anchor": [
+        0.5,
+        0.875
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 10,
+      "bindFieldRadius": false,
+      "frameByField": {
+        "summoner_hoder": 0,
+        "summoner_ador": 1,
+        "summoner_sandor": 2,
+        "summoner_hulk": 3,
+        "summoner_louise": 4,
+        "summoner_echeverria": 5
+      }
+    },
+    "voyage_companions": {
+      "sheet": "art/world/fields/voyage_companions.webp",
+      "cols": 6,
+      "rows": 2,
+      "cellWidth": 144,
+      "cellHeight": 144,
+      "frameCount": 12,
+      "anchor": [
+        0.5,
+        0.875
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 0,
+      "bindFieldRadius": false,
+      "frameByField": {
+        "iw_phantom": 0,
+        "ds_nicholas": 1,
+        "rfv_nyarly": 2,
+        "te_gale_force": 3,
+        "vt_madd_bear": 4,
+        "cw_astra": 5
+      }
+    },
+    "te_g_series_forms": {
+      "sheet": "art/world/fields/te_g_series_forms.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 144,
+      "cellHeight": 144,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 0,
+      "bindFieldRadius": false
+    }
+  }
+}

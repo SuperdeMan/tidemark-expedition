@@ -1,0 +1,333 @@
+{
+  "dungeons": [
+    {
+      "id": "anton_black_smoke",
+      "region": "anton_raid",
+      "regionCn": "烬背攻坚战",
+      "name": "黑雾涌口 (阻截·吞雾兽/雷铎)",
+      "recommendedLevel": [
+        85,
+        85
+      ],
+      "firstClearExp": 0,
+      "repeatExp": 0,
+      "goldReward": 320000,
+      "theme": "anton_smoke",
+      "unlockAfter": "ps_grandine",
+      "milestoneTag": "anton_phase1_smoke",
+      "clearMaterials": {
+        "antonSoulFragments": 4
+      },
+      "featuredDrops": [],
+      "bossId": "boss_nerbe_smoke",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:2",
+            "mob_kartel_biker:1"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "boss_tog_devourer:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_nerbe_smoke:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anton_cannon_battleground",
+      "region": "anton_raid",
+      "regionCn": "烬背攻坚战",
+      "name": "舰炮与震波防线 (副队协防/紧急支援)",
+      "recommendedLevel": [
+        85,
+        85
+      ],
+      "firstClearExp": 0,
+      "repeatExp": 0,
+      "goldReward": 280000,
+      "theme": "anton_volcano",
+      "unlockAfter": "anton_black_smoke",
+      "milestoneTag": "anton_phase1_defense",
+      "clearMaterials": {
+        "antonSoulFragments": 3
+      },
+      "featuredDrops": [
+        "副队防线稳定度 +45%"
+      ],
+      "bossId": "boss_battleground_twin",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "boss_cannon_defense:1"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_battleground_twin:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anton_leg_pillar",
+      "region": "anton_raid",
+      "regionCn": "烬背攻坚战",
+      "name": "撑天石柱 (阻截决战·搬僵尸/曜瞳)",
+      "recommendedLevel": [
+        85,
+        85
+      ],
+      "firstClearExp": 0,
+      "repeatExp": 0,
+      "goldReward": 380000,
+      "theme": "anton_volcano",
+      "unlockAfter": "anton_black_smoke",
+      "milestoneTag": "anton_phase1_leg",
+      "clearMaterials": {
+        "antonSoulFragments": 5
+      },
+      "featuredDrops": [
+        "阻截通关钥匙"
+      ],
+      "bossId": "boss_agnes_leg",
+      "puzzleObjective": {
+        "name": "擎天双光阵引导 (单机时间预算达标 <= 55%)",
+        "switches": [
+          {
+            "id": "leg_left",
+            "x": 380,
+            "y": 430,
+            "label": "左侧光阵"
+          },
+          {
+            "id": "leg_right",
+            "x": 760,
+            "y": 510,
+            "label": "右侧光阵"
+          }
+        ],
+        "resetWheel": {
+          "x": 220,
+          "y": 470,
+          "label": "次元复位手轮 (F1)"
+        },
+        "windowSec": 12
+      },
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "boss_kratek_zombie:1"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_agnes_leg:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anton_energy_block",
+      "region": "anton_raid",
+      "regionCn": "烬背攻坚战",
+      "name": "断流之战 (巨兽凝视)",
+      "recommendedLevel": [
+        85,
+        85
+      ],
+      "firstClearExp": 0,
+      "repeatExp": 0,
+      "goldReward": 360000,
+      "theme": "anton_energy",
+      "unlockAfter": "anton_leg_pillar",
+      "milestoneTag": "anton_phase2_energy",
+      "clearMaterials": {
+        "antonSoulFragments": 5
+      },
+      "featuredDrops": [
+        "火山能量罩归零"
+      ],
+      "bossId": "boss_egene_energy",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_egene_energy:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anton_black_volcano",
+      "region": "anton_raid",
+      "regionCn": "烬背攻坚战",
+      "name": "黑脊火山 (灭杀主峰·火山主宰诺焰)",
+      "recommendedLevel": [
+        85,
+        85
+      ],
+      "firstClearExp": 0,
+      "repeatExp": 0,
+      "goldReward": 450000,
+      "theme": "anton_volcano",
+      "unlockAfter": "anton_energy_block",
+      "milestoneTag": "anton_phase2_volcano",
+      "clearMaterials": {
+        "antonSoulFragments": 6
+      },
+      "featuredDrops": [
+        "火山通关核心"
+      ],
+      "bossId": "boss_mateka_volcano",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "boss_kratek_zombie:1"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_mateka_volcano:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anton_heart",
+      "region": "anton_raid",
+      "regionCn": "烬背攻坚战",
+      "name": "烬背之心 (终局翻牌战)",
+      "recommendedLevel": [
+        85,
+        85
+      ],
+      "firstClearExp": 0,
+      "repeatExp": 0,
+      "goldReward": 680000,
+      "theme": "anton_heart",
+      "unlockAfter": "anton_black_volcano",
+      "milestoneTag": "anton_raid_cleared",
+      "clearMaterials": {
+        "antonSoulFragments": 8
+      },
+      "featuredDrops": [
+        "初烬系列武器",
+        "无尽吞潮首饰",
+        "烬背之心宝珠"
+      ],
+      "bossId": "boss_anton_heart",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_anton_heart:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

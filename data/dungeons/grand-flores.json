@@ -1,0 +1,742 @@
+{
+  "dungeons": [
+    {
+      "id": "lorien_1",
+      "region": "lorien",
+      "regionCn": "松灯林",
+      "name": "松灯林",
+      "recommendedLevel": [
+        1,
+        2
+      ],
+      "firstClearExp": 2200,
+      "repeatExp": 800,
+      "goldReward": 1400,
+      "theme": "lorien_forest",
+      "unlockAfter": null,
+      "milestoneTag": "lorien_rescued",
+      "featuredDrops": [
+        "新手铁剑",
+        "粗制皮甲",
+        "哥布林手骨"
+      ],
+      "bossId": "boss_tau_beast",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_goblin_thrower:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_goblin_thrower:3"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_tau_beast:1",
+            "mob_goblin_thrower:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lorien_deep",
+      "region": "lorien",
+      "regionCn": "松灯林",
+      "name": "松灯林深处",
+      "recommendedLevel": [
+        2,
+        4
+      ],
+      "firstClearExp": 8500,
+      "repeatExp": 2400,
+      "goldReward": 2200,
+      "theme": "lorien_forest",
+      "unlockAfter": "lorien_1",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 8
+      },
+      "featuredDrops": [
+        "精钢太刀",
+        "投掷十夫长短刃"
+      ],
+      "bossId": "boss_tau_beast",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_goblin_thrower:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "elite_goblin_captain:1",
+            "mob_goblin_thrower:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "2_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tau_guard:2",
+            "mob_goblin_thrower:2"
+          ]
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_tau_beast:1",
+            "mob_tau_guard:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf_mirkwood",
+      "region": "grand_flores",
+      "regionCn": "苍荫林海",
+      "name": "雾枝密林",
+      "recommendedLevel": [
+        4,
+        6
+      ],
+      "firstClearExp": 19000,
+      "repeatExp": 5200,
+      "goldReward": 3200,
+      "theme": "mirkwood",
+      "unlockAfter": "lorien_deep",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 10
+      },
+      "featuredDrops": [
+        "密林猫妖利爪太刀",
+        "魔封轻甲胸甲"
+      ],
+      "bossId": "elite_goblin_captain",
+      "rooms": [
+        {
+          "coord": "0_1",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_lugaru_cat:3"
+          ]
+        },
+        {
+          "coord": "1_1",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east",
+            "north"
+          ],
+          "spawns": [
+            "mob_lugaru_cat:3",
+            "mob_goblin_thrower:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "south"
+          ],
+          "spawns": [
+            "mob_tau_guard:2"
+          ],
+          "fairyType": "wind_speed"
+        },
+        {
+          "coord": "2_1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "elite_goblin_captain:1",
+            "mob_lugaru_cat:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf_mirkwood_deep",
+      "region": "grand_flores",
+      "regionCn": "苍荫林海",
+      "name": "雾枝密林深处",
+      "recommendedLevel": [
+        6,
+        8
+      ],
+      "firstClearExp": 34000,
+      "repeatExp": 8800,
+      "goldReward": 4100,
+      "theme": "mirkwood",
+      "unlockAfter": "gf_mirkwood",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 12
+      },
+      "featuredDrops": [
+        "狂暴巨兽巨剑",
+        "牛头护卫重甲"
+      ],
+      "bossId": "boss_tau_beast",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_lugaru_cat:3",
+            "mob_goblin_thrower:1"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tau_guard:2",
+            "mob_lugaru_cat:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "elite_goblin_captain:1",
+            "mob_lugaru_cat:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_tau_beast:1",
+            "mob_lugaru_cat:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf_thunderland",
+      "region": "grand_flores",
+      "regionCn": "苍荫林海",
+      "name": "惊雷废城",
+      "recommendedLevel": [
+        8,
+        10
+      ],
+      "firstClearExp": 52000,
+      "repeatExp": 13500,
+      "goldReward": 5200,
+      "theme": "thunder_ruins",
+      "unlockAfter": "gf_mirkwood_deep",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 2
+      },
+      "featuredDrops": [
+        "引雷者托卡的光电短剑",
+        "引雷者托卡卡片 (光强+8)"
+      ],
+      "bossId": "elite_thunder_kinol",
+      "rooms": [
+        {
+          "coord": "0_1",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_goblin_thrower:3",
+            "mob_lugaru_cat:1"
+          ]
+        },
+        {
+          "coord": "1_1",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east",
+            "north"
+          ],
+          "spawns": [
+            "mob_tau_guard:2",
+            "mob_goblin_thrower:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "south"
+          ],
+          "spawns": [
+            "mob_lugaru_cat:3"
+          ],
+          "fairyType": "ice_cd"
+        },
+        {
+          "coord": "2_1",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_goblin_thrower:3",
+            "mob_tau_guard:1"
+          ]
+        },
+        {
+          "coord": "3_1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "elite_thunder_kinol:1",
+            "mob_goblin_thrower:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf_poison_thunderland",
+      "region": "grand_flores",
+      "regionCn": "苍荫林海",
+      "name": "毒沼雷墟",
+      "recommendedLevel": [
+        10,
+        12
+      ],
+      "firstClearExp": 48000,
+      "repeatExp": 14000,
+      "goldReward": 6400,
+      "theme": "poison_ruins",
+      "unlockAfter": "gf_thunderland",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 15
+      },
+      "featuredDrops": [
+        "毒猫王的淬毒太刀",
+        "毒沼雷墟护腕"
+      ],
+      "bossId": "elite_thunder_kinol",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_poison_cat:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_poison_cat:3",
+            "mob_goblin_thrower:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tau_guard:2",
+            "mob_poison_cat:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "elite_thunder_kinol:1",
+            "mob_poison_cat:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf_frost_mirkwood",
+      "region": "grand_flores",
+      "regionCn": "苍荫林海",
+      "name": "霜枝密林",
+      "recommendedLevel": [
+        12,
+        14
+      ],
+      "firstClearExp": 72000,
+      "repeatExp": 19500,
+      "goldReward": 7600,
+      "theme": "frost_forest",
+      "unlockAfter": "gf_poison_thunderland",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 3
+      },
+      "featuredDrops": [
+        "霜寒之白霜魔杖/短剑",
+        "白霜女巫卡片 (冰强+10)"
+      ],
+      "bossId": "elite_frost_keraha",
+      "rooms": [
+        {
+          "coord": "0_1",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_lugaru_cat:3",
+            "mob_goblin_thrower:2"
+          ]
+        },
+        {
+          "coord": "1_1",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east",
+            "north"
+          ],
+          "spawns": [
+            "mob_tau_guard:2",
+            "mob_poison_cat:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "south"
+          ],
+          "spawns": [
+            "mob_lugaru_cat:3"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "2_1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "elite_frost_keraha:1",
+            "mob_lugaru_cat:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf_grakqarak",
+      "region": "grand_flores",
+      "regionCn": "苍荫林海",
+      "name": "角谷营地",
+      "recommendedLevel": [
+        13,
+        15
+      ],
+      "firstClearExp": 68000,
+      "repeatExp": 21000,
+      "goldReward": 9000,
+      "theme": "grakqarak",
+      "unlockAfter": "gf_frost_mirkwood",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 18
+      },
+      "featuredDrops": [
+        "赫岩的狂暴巨斧/巨剑",
+        "牛首王赫岩卡片 (力量+18)"
+      ],
+      "bossId": "boss_tau_king_shauta",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_tau_guard:2",
+            "mob_goblin_thrower:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tau_guard:3",
+            "mob_lugaru_cat:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "elite_goblin_captain:1",
+            "mob_tau_guard:1"
+          ],
+          "fairyType": "wind_speed"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_tau_king_shauta:1",
+            "mob_tau_guard:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf_blazing_grakqarak",
+      "region": "grand_flores",
+      "regionCn": "苍荫林海",
+      "name": "赤焰角谷",
+      "recommendedLevel": [
+        15,
+        17
+      ],
+      "firstClearExp": 112000,
+      "repeatExp": 28000,
+      "goldReward": 11500,
+      "theme": "blazing_forest",
+      "unlockAfter": "gf_grakqarak",
+      "milestoneTag": "binoche_defeated",
+      "clearMaterials": {
+        "hellInvitations": 5
+      },
+      "featuredDrops": [
+        "炎日太刀",
+        "★ 绯烬女巫卡片 (武器火属性攻击!)"
+      ],
+      "bossId": "boss_flame_binoche",
+      "rooms": [
+        {
+          "coord": "0_1",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_goblin_thrower:3",
+            "mob_tau_guard:1"
+          ]
+        },
+        {
+          "coord": "1_1",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east",
+            "north"
+          ],
+          "spawns": [
+            "mob_tau_guard:2",
+            "mob_poison_cat:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "south"
+          ],
+          "spawns": [
+            "mob_goblin_thrower:3"
+          ],
+          "fairyType": "ice_cd"
+        },
+        {
+          "coord": "2_1",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "elite_goblin_captain:1",
+            "mob_tau_guard:2"
+          ]
+        },
+        {
+          "coord": "3_1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_flame_binoche:1",
+            "mob_goblin_thrower:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf_shadow_thunderland",
+      "region": "grand_flores",
+      "regionCn": "苍荫林海",
+      "name": "夜幕雷墟 (转职试炼)",
+      "recommendedLevel": [
+        17,
+        20
+      ],
+      "firstClearExp": 88000,
+      "repeatExp": 32000,
+      "goldReward": 15000,
+      "theme": "shadow_ruins",
+      "unlockAfter": "gf_blazing_grakqarak",
+      "milestoneTag": "awakening_job_ready",
+      "featuredDrops": [
+        "寒墓君的寒冰太刀",
+        "盗骸者寒墓君卡片 (物攻+16)",
+        "★ Lv.18 转职试炼资格"
+      ],
+      "bossId": "boss_ghoul_guis",
+      "rooms": [
+        {
+          "coord": "0_1",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_zombie_ghoul:3"
+          ]
+        },
+        {
+          "coord": "1_1",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east",
+            "north"
+          ],
+          "spawns": [
+            "mob_zombie_ghoul:3",
+            "mob_poison_cat:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "south"
+          ],
+          "spawns": [
+            "mob_zombie_ghoul:3"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "2_1",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "elite_thunder_kinol:1",
+            "mob_zombie_ghoul:2"
+          ]
+        },
+        {
+          "coord": "3_1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ghoul_guis:1",
+            "mob_zombie_ghoul:2"
+          ]
+        }
+      ]
+    }
+  ]
+}

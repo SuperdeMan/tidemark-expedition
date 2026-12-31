@@ -1,0 +1,2186 @@
+{
+  "packs": [
+    {
+      "classId": "berserker",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "bz_soul_crush_ex",
+          "canonicalRefId": "v36:berserker:bz_soul_crush_ex",
+          "referenceUse": "original",
+          "name": "灭魂掌",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 240,
+          "cooldownSec": 18,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": true,
+          "warpGrabRangePx": 145,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "高阶无敌聚怪抓取（warpRange=145, invuln=26t），捏爆巨血柱 + 20s 力量 +420，霸体转血爆抓轰炮",
+          "buffEffect": {
+            "id": "buff_bz_soul_crush_str",
+            "name": "灭魂力量增幅",
+            "durationSec": 20,
+            "strBonus": 420
+          },
+          "timeline": {
+            "totalTicks": 38,
+            "superArmorTicks": [
+              1,
+              32
+            ],
+            "invulnTicks": [
+              6,
+              32
+            ],
+            "dashVelocityX": 120,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  11
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    165
+                  ],
+                  "y": [
+                    -76,
+                    76
+                  ],
+                  "z": [
+                    0,
+                    130
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 20000,
+                "basePoiseDamage": 24,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 40,
+                  "y": 0,
+                  "z": 80
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 1,
+                  "basePower": 1450
+                },
+                "vfxType": "blood_grab"
+              },
+              {
+                "activeTicks": [
+                  22,
+                  28
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    240
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 44000,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.4,
+                "hitstunTicks": 32,
+                "launch": {
+                  "x": 180,
+                  "y": 0,
+                  "z": 280
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 1,
+                  "basePower": 1650
+                },
+                "vfxType": "blood_eruption"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bz_blood_eruption",
+          "canonicalRefId": "v36:berserker:bz_blood_eruption",
+          "referenceUse": "original",
+          "name": "赤流迸发",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 310,
+          "cooldownSec": 24,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "18t 短前摇脱手召唤火山口喷发 6 段高浮空血柱（持续 72t），本体立即可自由接血剑/震地崩裂",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 26,
+            "superArmorTicks": [
+              1,
+              18
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  18
+                ],
+                "hitbox": {
+                  "x": [
+                    -120,
+                    260
+                  ],
+                  "y": [
+                    -125,
+                    125
+                  ],
+                  "z": [
+                    0,
+                    210
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 75000,
+                "basePoiseDamage": 36,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 90,
+                  "y": 0,
+                  "z": 310
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 1,
+                  "basePower": 1750
+                },
+                "vfxType": "blood_eruption"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bz_blood_boom",
+          "canonicalRefId": "v36:berserker:bz_blood_boom",
+          "referenceUse": "original",
+          "name": "噬血之怒",
+          "slotKey": "H",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 360,
+          "cooldownSec": 30,
+          "command": [
+            "Back",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "hpCostPct": 10,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "燃烧 10% HP 瞬发全屏狂暴血爆，蓄力/血之唤醒联动最高额外增伤 +35%",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 34,
+            "superArmorTicks": [
+              1,
+              28
+            ],
+            "invulnTicks": [
+              8,
+              18
+            ],
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  20
+                ],
+                "hitbox": {
+                  "x": [
+                    -280,
+                    320
+                  ],
+                  "y": [
+                    -160,
+                    160
+                  ],
+                  "z": [
+                    0,
+                    220
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 86000,
+                "basePoiseDamage": 44,
+                "hitstopMult": 1.5,
+                "hitstunTicks": 34,
+                "launch": {
+                  "x": 220,
+                  "y": 0,
+                  "z": 260
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 1,
+                  "basePower": 1950
+                },
+                "vfxType": "blood_slash_mega"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bz_blood_meteor",
+          "canonicalRefId": "v36:berserker:bz_blood_meteor",
+          "referenceUse": "original",
+          "name": "血星陨",
+          "slotKey": "W",
+          "unlockLevel": 80,
+          "spCost": 90,
+          "cubeCost": 3,
+          "mpCostBase": 420,
+          "cooldownSec": 36,
+          "command": [
+            "Down",
+            "Down",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "F",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "上斩后横斩，以交叉斩收尾。按前延长突进，再按本招可提前收刀。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 36,
+            "superArmorTicks": [
+              1,
+              26
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  20
+                ],
+                "hitbox": {
+                  "x": [
+                    10,
+                    320
+                  ],
+                  "y": [
+                    -120,
+                    120
+                  ],
+                  "z": [
+                    0,
+                    185
+                  ]
+                },
+                "damageMode": "physical_fixed",
+                "percentValue": 0,
+                "fixedValue": 96000,
+                "basePoiseDamage": 46,
+                "hitstopMult": 1.45,
+                "hitstunTicks": 32,
+                "launch": {
+                  "x": 160,
+                  "y": 0,
+                  "z": 240
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 1,
+                  "basePower": 2100
+                },
+                "vfxType": "blood_slash_mega"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "asura",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "asura_wave_burst",
+          "canonicalRefId": "v36:asura:asura_wave_burst",
+          "referenceUse": "original",
+          "name": "震潮",
+          "slotKey": "D",
+          "unlockLevel": 20,
+          "spCost": 25,
+          "cubeCost": 0,
+          "mpCostBase": 48,
+          "cooldownSec": 7.5,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "360° 瞬发霸体震波击飞自保 + 立即生成 2 枚听潮刻印",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 20,
+            "superArmorTicks": [
+              1,
+              16
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  4,
+                  10
+                ],
+                "hitbox": {
+                  "x": [
+                    -195,
+                    195
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    150
+                  ]
+                },
+                "damageMode": "magical_fixed",
+                "percentValue": 0,
+                "fixedValue": 13800,
+                "basePoiseDamage": 22,
+                "hitstopMult": 1.05,
+                "hitstunTicks": 24,
+                "launch": {
+                  "x": 220,
+                  "y": 0,
+                  "z": 250
+                },
+                "statusInflict": null,
+                "vfxType": "wave_burst"
+              }
+            ]
+          }
+        },
+        {
+          "id": "asura_extreme_ice",
+          "canonicalRefId": "v36:asura:asura_extreme_ice",
+          "referenceUse": "original",
+          "name": "冰渊断潮",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 250,
+          "cooldownSec": 20,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "3 排超宽冰山高速推进 + 90% 强冻强控，末段冰峰碎裂对冻结目标额外破冰爆发",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 32,
+            "superArmorTicks": [
+              1,
+              22
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  18
+                ],
+                "hitbox": {
+                  "x": [
+                    16,
+                    410
+                  ],
+                  "y": [
+                    -128,
+                    128
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "magical_fixed",
+                "percentValue": 0,
+                "fixedValue": 56000,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 110,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": {
+                  "type": "freeze",
+                  "chance": 0.9,
+                  "basePower": 0,
+                  "durationTicks": 120
+                },
+                "vfxType": "asura_ice_columns"
+              }
+            ]
+          }
+        },
+        {
+          "id": "asura_extreme_fire",
+          "canonicalRefId": "v36:asura:asura_extreme_fire",
+          "referenceUse": "original",
+          "name": "烈焰断潮",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 310,
+          "cooldownSec": 26,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "火焰地带在施放后持续攻击，共十二次，最后一击集中爆发。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 30,
+            "superArmorTicks": [
+              1,
+              20
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    12,
+                    360
+                  ],
+                  "y": [
+                    -135,
+                    135
+                  ],
+                  "z": [
+                    0,
+                    185
+                  ]
+                },
+                "damageMode": "magical_fixed",
+                "percentValue": 0,
+                "fixedValue": 68000,
+                "basePoiseDamage": 36,
+                "hitstopMult": 1.2,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 95,
+                  "y": 0,
+                  "z": 195
+                },
+                "statusInflict": {
+                  "type": "burn",
+                  "chance": 0.85,
+                  "basePower": 1650
+                },
+                "vfxType": "asura_fire_columns"
+              }
+            ]
+          }
+        },
+        {
+          "id": "asura_thunder_vajra",
+          "canonicalRefId": "v36:asura:asura_thunder_vajra",
+          "referenceUse": "original",
+          "name": "引雷长杵",
+          "slotKey": "W",
+          "unlockLevel": 80,
+          "spCost": 90,
+          "cubeCost": 3,
+          "mpCostBase": 410,
+          "cooldownSec": 36,
+          "command": [
+            "Back",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "F",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "头顶跟随雷云 25s 自动劈追踪天雷感电；再按 SecTrig 召巨型降魔杵砸地终结",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 30,
+            "superArmorTicks": [
+              1,
+              22
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  18
+                ],
+                "hitbox": {
+                  "x": [
+                    -120,
+                    340
+                  ],
+                  "y": [
+                    -140,
+                    140
+                  ],
+                  "z": [
+                    0,
+                    210
+                  ]
+                },
+                "damageMode": "magical_fixed",
+                "percentValue": 0,
+                "fixedValue": 88000,
+                "basePoiseDamage": 42,
+                "hitstopMult": 1.35,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 120,
+                  "y": 0,
+                  "z": 180
+                },
+                "statusInflict": {
+                  "type": "electrocution",
+                  "chance": 0.85,
+                  "basePower": 1900
+                },
+                "vfxType": "asura_vajra_ring"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "soul_bender",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "soul_bender_dark_moon",
+          "canonicalRefId": "v36:soul_bender:soul_bender_dark_moon",
+          "referenceUse": "original",
+          "name": "暗月帷幕",
+          "slotKey": "F",
+          "unlockLevel": 25,
+          "spCost": 30,
+          "cubeCost": 0,
+          "mpCostBase": 68,
+          "cooldownSec": 16,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "全屏暗雾：自身暗强 +35（20s）+ 范围内敌人暗抗 -35（15s）",
+          "buffEffect": {
+            "id": "buff_sb_dark_moon",
+            "name": "暗月帷幕",
+            "durationSec": 20,
+            "intBonus": 180,
+            "skillAttackPct": 14,
+            "magCritPct": 8
+          },
+          "timeline": {
+            "totalTicks": 20,
+            "superArmorTicks": [
+              1,
+              14
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": []
+          }
+        },
+        {
+          "id": "soul_bender_saya_ex",
+          "canonicalRefId": "v36:soul_bender:soul_bender_saya_ex",
+          "referenceUse": "original",
+          "name": "冻晶阵",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 255,
+          "cooldownSec": 22,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "220px 极寒结晶阵（240t，每 24t 冰晶柱 + 75% 冰冻），与普通冰阵/罗刹独立共存",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 26,
+            "superArmorTicks": [
+              1,
+              16
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    -110,
+                    310
+                  ],
+                  "y": [
+                    -135,
+                    135
+                  ],
+                  "z": [
+                    0,
+                    170
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 6200,
+                "fixedValue": 0,
+                "basePoiseDamage": 30,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 60,
+                  "y": 0,
+                  "z": 120
+                },
+                "statusInflict": {
+                  "type": "freeze",
+                  "chance": 0.75,
+                  "basePower": 0,
+                  "durationTicks": 100
+                },
+                "vfxType": "asura_ice_columns"
+              }
+            ]
+          }
+        },
+        {
+          "id": "soul_bender_tombstone_ex",
+          "canonicalRefId": "v36:soul_bender:soul_bender_tombstone_ex",
+          "referenceUse": "original",
+          "name": "三重墓阵",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 325,
+          "cooldownSec": 28,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "ChargeAim 定点召唤中心巨黑碑（降暗抗 -25%）+ 持续落 3 波追踪爆炸暗碑",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 32,
+            "superArmorTicks": [
+              1,
+              22
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  20
+                ],
+                "hitbox": {
+                  "x": [
+                    -110,
+                    340
+                  ],
+                  "y": [
+                    -140,
+                    140
+                  ],
+                  "z": [
+                    0,
+                    190
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 7400,
+                "fixedValue": 0,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 85,
+                  "y": 0,
+                  "z": 150
+                },
+                "statusInflict": {
+                  "type": "curse",
+                  "chance": 0.65,
+                  "basePower": 1450
+                },
+                "vfxType": "magic_circle_base"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "sword_master",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "sm_imperial_sword",
+          "canonicalRefId": "v36:sword_master:sm_imperial_sword",
+          "referenceUse": "original",
+          "name": "帝国剑法",
+          "slotKey": "D",
+          "unlockLevel": 15,
+          "spCost": 20,
+          "cubeCost": 0,
+          "mpCostBase": 18,
+          "cooldownSec": 0.4,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            1,
+            10
+          ],
+          "allowsBasicCancelOutTicks": [
+            4,
+            14
+          ],
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "与 X 无缝穿插四剑分化：短剑双奥义斩 / 太刀极速 3 连 / 巨剑霸体蓄力劈 / 钝器震地波",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 18,
+            "superArmorTicks": null,
+            "invulnTicks": null,
+            "dashVelocityX": 70,
+            "hits": [
+              {
+                "activeTicks": [
+                  4,
+                  8
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    155
+                  ],
+                  "y": [
+                    -56,
+                    56
+                  ],
+                  "z": [
+                    0,
+                    118
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 260,
+                "fixedValue": 0,
+                "basePoiseDamage": 8,
+                "hitstopMult": 0.85,
+                "hitstunTicks": 18,
+                "launch": {
+                  "x": 45,
+                  "y": 0,
+                  "z": 15
+                },
+                "statusInflict": null,
+                "vfxType": "blade_wave"
+              },
+              {
+                "activeTicks": [
+                  10,
+                  15
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    175
+                  ],
+                  "y": [
+                    -62,
+                    62
+                  ],
+                  "z": [
+                    0,
+                    125
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 300,
+                "fixedValue": 0,
+                "basePoiseDamage": 10,
+                "hitstopMult": 0.9,
+                "hitstunTicks": 20,
+                "launch": {
+                  "x": 65,
+                  "y": 0,
+                  "z": 35
+                },
+                "statusInflict": null,
+                "vfxType": "slash_arc"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sm_blade_eruption",
+          "canonicalRefId": "v36:sword_master:sm_blade_eruption",
+          "referenceUse": "original",
+          "name": "裂锋破空",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 360,
+          "cooldownSec": 24,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "按当前魔剑属性（冰/火/光/暗）连插 4 柄巨型属性魔剑引发连锁爆裂",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 34,
+            "superArmorTicks": [
+              1,
+              24
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  22
+                ],
+                "hitbox": {
+                  "x": [
+                    10,
+                    390
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    185
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 5400,
+                "fixedValue": 0,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 140,
+                  "y": 0,
+                  "z": 210
+                },
+                "statusInflict": null,
+                "vfxType": "blade_wave"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sm_hurricane_blade",
+          "canonicalRefId": "v36:sword_master:sm_hurricane_blade",
+          "referenceUse": "original",
+          "name": "旋岚剑",
+          "slotKey": "H",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 420,
+          "cooldownSec": 30,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "脱手旋转元素剑阵（180t，强吸附 + 当前魔剑属性高频切割）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 28,
+            "superArmorTicks": [
+              1,
+              18
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  9,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    -90,
+                    320
+                  ],
+                  "y": [
+                    -130,
+                    130
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 6400,
+                "fixedValue": 0,
+                "basePoiseDamage": 36,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 70,
+                  "y": 0,
+                  "z": 90
+                },
+                "statusInflict": null,
+                "vfxType": "suction_vortex_loop"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "vagabond",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "vag_cross_sword",
+          "canonicalRefId": "v36:vagabond:vag_cross_sword",
+          "referenceUse": "original",
+          "name": "双锋交错",
+          "slotKey": "F",
+          "unlockLevel": 35,
+          "spCost": 40,
+          "cubeCost": 1,
+          "mpCostBase": 185,
+          "cooldownSec": 14,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "脱手巨型双锋交错气强控定身 36t 后引爆，支持提前按 SecTrig 瞬爆",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 26,
+            "superArmorTicks": [
+              1,
+              18
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 80,
+            "hits": [
+              {
+                "activeTicks": [
+                  7,
+                  13
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    275
+                  ],
+                  "y": [
+                    -96,
+                    96
+                  ],
+                  "z": [
+                    0,
+                    155
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2550,
+                "fixedValue": 0,
+                "basePoiseDamage": 24,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 80,
+                  "y": 0,
+                  "z": 110
+                },
+                "statusInflict": {
+                  "type": "immobilize",
+                  "chance": 1,
+                  "basePower": 0,
+                  "durationTicks": 36
+                },
+                "vfxType": "blade_wave"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vag_lotus_dance",
+          "canonicalRefId": "v36:vagabond:vag_lotus_dance",
+          "referenceUse": "original",
+          "name": "莲华舞",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 340,
+          "cooldownSec": 24,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "地面四式各两击。空中起手省略前斩，威力移至回旋斩。回旋前按前可留在前方。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 38,
+            "superArmorTicks": [
+              1,
+              34
+            ],
+            "invulnTicks": [
+              2,
+              28
+            ],
+            "dashVelocityX": 420,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  12
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    260
+                  ],
+                  "y": [
+                    -96,
+                    96
+                  ],
+                  "z": [
+                    0,
+                    165
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1600,
+                "fixedValue": 0,
+                "basePoiseDamage": 14,
+                "hitstopMult": 0.9,
+                "hitstunTicks": 22,
+                "launch": {
+                  "x": 60,
+                  "y": 0,
+                  "z": 90
+                },
+                "statusInflict": null,
+                "vfxType": "sword_dance_slash"
+              },
+              {
+                "activeTicks": [
+                  15,
+                  21
+                ],
+                "hitbox": {
+                  "x": [
+                    -80,
+                    280
+                  ],
+                  "y": [
+                    -104,
+                    104
+                  ],
+                  "z": [
+                    0,
+                    165
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1700,
+                "fixedValue": 0,
+                "basePoiseDamage": 14,
+                "hitstopMult": 0.95,
+                "hitstunTicks": 24,
+                "launch": {
+                  "x": 85,
+                  "y": 0,
+                  "z": 120
+                },
+                "statusInflict": null,
+                "vfxType": "sword_dance_slash"
+              },
+              {
+                "activeTicks": [
+                  25,
+                  32
+                ],
+                "hitbox": {
+                  "x": [
+                    -110,
+                    310
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2100,
+                "fixedValue": 0,
+                "basePoiseDamage": 18,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 165,
+                  "y": 0,
+                  "z": 210
+                },
+                "statusInflict": null,
+                "vfxType": "flame_pillar"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vag_cherry_calamity",
+          "canonicalRefId": "v36:vagabond:vag_cherry_calamity",
+          "referenceUse": "original",
+          "name": "落樱劫",
+          "slotKey": "H",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 410,
+          "cooldownSec": 32,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "掠过敌人后返回起点，收剑时结算伤害。突进中按前可留在前方，再按本招可提前收剑。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 42,
+            "superArmorTicks": [
+              1,
+              36
+            ],
+            "invulnTicks": [
+              2,
+              26
+            ],
+            "dashVelocityX": 460,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    -120,
+                    340
+                  ],
+                  "y": [
+                    -120,
+                    120
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 3300,
+                "fixedValue": 0,
+                "basePoiseDamage": 22,
+                "hitstopMult": 1.1,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 90,
+                  "y": 0,
+                  "z": 110
+                },
+                "statusInflict": null,
+                "vfxType": "sword_dance_slash"
+              },
+              {
+                "activeTicks": [
+                  26,
+                  34
+                ],
+                "hitbox": {
+                  "x": [
+                    -160,
+                    420
+                  ],
+                  "y": [
+                    -145,
+                    145
+                  ],
+                  "z": [
+                    0,
+                    195
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 3300,
+                "fixedValue": 0,
+                "basePoiseDamage": 24,
+                "hitstopMult": 1.35,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 180,
+                  "y": 0,
+                  "z": 220
+                },
+                "statusInflict": null,
+                "vfxType": "awakening_tempest"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "demon_slayer",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "ds_snake_thrust",
+          "canonicalRefId": "v36:demon_slayer:ds_snake_thrust",
+          "referenceUse": "original",
+          "name": "链刃·刺",
+          "slotKey": "D",
+          "unlockLevel": 20,
+          "spCost": 25,
+          "cubeCost": 0,
+          "mpCostBase": 88,
+          "cooldownSec": 5,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "中远距 280px 高速鞭刃穿刺回拉（55% 出血）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 24,
+            "superArmorTicks": [
+              2,
+              14
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 45,
+            "hits": [
+              {
+                "activeTicks": [
+                  7,
+                  13
+                ],
+                "hitbox": {
+                  "x": [
+                    12,
+                    290
+                  ],
+                  "y": [
+                    -56,
+                    56
+                  ],
+                  "z": [
+                    0,
+                    128
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1150,
+                "fixedValue": 0,
+                "basePoiseDamage": 18,
+                "hitstopMult": 1,
+                "hitstunTicks": 22,
+                "launch": {
+                  "x": -110,
+                  "y": 0,
+                  "z": 55
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 0.55,
+                  "basePower": 620
+                },
+                "vfxType": "whip_lash"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ds_blood_feast",
+          "canonicalRefId": "v36:demon_slayer:ds_blood_feast",
+          "referenceUse": "original",
+          "name": "绯刃乱舞",
+          "slotKey": "H",
+          "unlockLevel": 40,
+          "spCost": 45,
+          "cubeCost": 1,
+          "mpCostBase": 280,
+          "cooldownSec": 18,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "长按最多挥击十四次，最后以重击收尾。连续按普攻可加速。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 46,
+            "superArmorTicks": [
+              1,
+              40
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 30,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    260
+                  ],
+                  "y": [
+                    -82,
+                    82
+                  ],
+                  "z": [
+                    0,
+                    145
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1400,
+                "fixedValue": 0,
+                "basePoiseDamage": 16,
+                "hitstopMult": 0.85,
+                "hitstunTicks": 22,
+                "launch": {
+                  "x": -40,
+                  "y": 0,
+                  "z": 40
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 0.8,
+                  "basePower": 1150
+                },
+                "vfxType": "whip_lash"
+              },
+              {
+                "activeTicks": [
+                  26,
+                  36
+                ],
+                "hitbox": {
+                  "x": [
+                    -20,
+                    310
+                  ],
+                  "y": [
+                    -105,
+                    105
+                  ],
+                  "z": [
+                    0,
+                    165
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1750,
+                "fixedValue": 0,
+                "basePoiseDamage": 24,
+                "hitstopMult": 1.3,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 160,
+                  "y": 0,
+                  "z": 180
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 0.8,
+                  "basePower": 1350
+                },
+                "vfxType": "blood_slash_mega"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ds_seal_pierce",
+          "canonicalRefId": "v36:demon_slayer:ds_seal_pierce",
+          "referenceUse": "original",
+          "name": "缚灵印",
+          "slotKey": "G",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 360,
+          "cooldownSec": 22,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": true,
+          "warpGrabRangePx": 260,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "长鞭贯穿定身 30t 强控抓取，随后按 SecTrig 或自动引爆全范围血魔裂片（100% 出血）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 42,
+            "superArmorTicks": [
+              1,
+              36
+            ],
+            "invulnTicks": [
+              6,
+              30
+            ],
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  12
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    275
+                  ],
+                  "y": [
+                    -82,
+                    82
+                  ],
+                  "z": [
+                    0,
+                    145
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2000,
+                "fixedValue": 0,
+                "basePoiseDamage": 24,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 40
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 1,
+                  "basePower": 1450
+                },
+                "vfxType": "whip_lash"
+              },
+              {
+                "activeTicks": [
+                  26,
+                  34
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    320
+                  ],
+                  "y": [
+                    -120,
+                    120
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2400,
+                "fixedValue": 0,
+                "basePoiseDamage": 30,
+                "hitstopMult": 1.35,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 150,
+                  "y": 0,
+                  "z": 210
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 1,
+                  "basePower": 1650
+                },
+                "vfxType": "blood_slash_mega"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "dark_knight",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "dk_dark_grab",
+          "canonicalRefId": "v36:dark_knight:dk_dark_grab",
+          "referenceUse": "original",
+          "name": "暗影擒魂",
+          "slotKey": "D",
+          "unlockLevel": 20,
+          "spCost": 25,
+          "cubeCost": 0,
+          "mpCostBase": 84,
+          "cooldownSec": 5,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": true,
+          "warpGrabRangePx": 120,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "低 CD 无敌垫刀抓取 + 力/智双维增幅 Buff，补齐 1~3 阶垫招与保命",
+          "buffEffect": {
+            "id": "buff_dk_dark_grab",
+            "name": "暗黑嗜魂力量",
+            "durationSec": 15,
+            "strBonus": 220,
+            "intBonus": 220
+          },
+          "timeline": {
+            "totalTicks": 26,
+            "superArmorTicks": [
+              1,
+              20
+            ],
+            "invulnTicks": [
+              5,
+              22
+            ],
+            "dashVelocityX": 90,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  12
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    145
+                  ],
+                  "y": [
+                    -64,
+                    64
+                  ],
+                  "z": [
+                    0,
+                    125
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1180,
+                "fixedValue": 0,
+                "basePoiseDamage": 20,
+                "hitstopMult": 1.1,
+                "hitstunTicks": 24,
+                "launch": {
+                  "x": 140,
+                  "y": 0,
+                  "z": 180
+                },
+                "statusInflict": null,
+                "vfxType": "abyss_cleave"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dk_phantom_flash",
+          "canonicalRefId": "v36:dark_knight:dk_phantom_flash",
+          "referenceUse": "original",
+          "name": "幽焰斩",
+          "slotKey": "F",
+          "unlockLevel": 35,
+          "spCost": 40,
+          "cubeCost": 1,
+          "mpCostBase": 195,
+          "cooldownSec": 12,
+          "command": [
+            "Down",
+            "Down",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "高速瞬移定身 + 延迟暗影爆裂（支持 SecTrig 提前引爆）",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 28,
+            "superArmorTicks": [
+              1,
+              22
+            ],
+            "invulnTicks": [
+              2,
+              14
+            ],
+            "dashVelocityX": 680,
+            "hits": [
+              {
+                "activeTicks": [
+                  6,
+                  12
+                ],
+                "hitbox": {
+                  "x": [
+                    -180,
+                    180
+                  ],
+                  "y": [
+                    -82,
+                    82
+                  ],
+                  "z": [
+                    0,
+                    145
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1050,
+                "fixedValue": 0,
+                "basePoiseDamage": 20,
+                "hitstopMult": 1.1,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "statusInflict": {
+                  "type": "immobilize",
+                  "chance": 1,
+                  "basePower": 0,
+                  "durationTicks": 22
+                },
+                "vfxType": "abyss_cleave"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dk_triple_draw",
+          "canonicalRefId": "v36:dark_knight:dk_triple_draw",
+          "referenceUse": "original",
+          "name": "暗影三连",
+          "slotKey": "Q",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 365,
+          "cooldownSec": 24,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "D",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "3 道暗影巨剑气推进，适配 6 阶 200% 连招终结清屏主力",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 36,
+            "superArmorTicks": [
+              1,
+              26
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  20
+                ],
+                "hitbox": {
+                  "x": [
+                    -80,
+                    380
+                  ],
+                  "y": [
+                    -128,
+                    128
+                  ],
+                  "z": [
+                    0,
+                    175
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 5400,
+                "fixedValue": 0,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.3,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 180,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": null,
+                "vfxType": "abyss_cleave"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dk_dark_outrage",
+          "canonicalRefId": "v36:dark_knight:dk_dark_outrage",
+          "referenceUse": "original",
+          "name": "断魂狱刃",
+          "slotKey": "H",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 430,
+          "cooldownSec": 28,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "F",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "跃起抛物线砸地 + 暗红熔岩血柱多段脱手喷发",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 34,
+            "superArmorTicks": [
+              1,
+              28
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 140,
+            "hits": [
+              {
+                "activeTicks": [
+                  14,
+                  22
+                ],
+                "hitbox": {
+                  "x": [
+                    -95,
+                    320
+                  ],
+                  "y": [
+                    -135,
+                    135
+                  ],
+                  "z": [
+                    0,
+                    195
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 6500,
+                "fixedValue": 0,
+                "basePoiseDamage": 38,
+                "hitstopMult": 1.35,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 150,
+                  "y": 0,
+                  "z": 260
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 0.8,
+                  "basePower": 1600
+                },
+                "vfxType": "blood_slash_mega"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

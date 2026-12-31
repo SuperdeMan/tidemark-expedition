@@ -1,0 +1,1044 @@
+{
+  "packs": [
+    {
+      "classId": "rogue",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "rog_shining_cut",
+          "canonicalRefId": "v36:rogue:rog_shining_cut",
+          "referenceUse": "original",
+          "name": "弧影步",
+          "slotKey": "A",
+          "unlockLevel": 15,
+          "spCost": 20,
+          "cubeCost": 0,
+          "mpCostBase": 36,
+          "cooldownSec": 4.5,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            1,
+            10
+          ],
+          "allowsBasicCancelOutTicks": [
+            4,
+            12
+          ],
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "2段极速折返穿身无敌斩(每段+1星，第2段可反向)，支持CancelGraph强制取消后摇",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 22,
+            "superArmorTicks": [
+              1,
+              18
+            ],
+            "invulnTicks": [
+              1,
+              10
+            ],
+            "dashVelocityX": 460,
+            "hits": [
+              {
+                "activeTicks": [
+                  4,
+                  10
+                ],
+                "hitbox": {
+                  "x": [
+                    -20,
+                    240
+                  ],
+                  "y": [
+                    -64,
+                    64
+                  ],
+                  "z": [
+                    0,
+                    140
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 1380,
+                "fixedValue": 0,
+                "basePoiseDamage": 14,
+                "hitstopMult": 0.7,
+                "hitstunTicks": 18,
+                "launch": {
+                  "x": 110,
+                  "y": 0,
+                  "z": 60
+                },
+                "statusInflict": null,
+                "vfxType": "dagger_flash"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rog_double_jump",
+          "canonicalRefId": "v36:rogue:rog_double_jump",
+          "referenceUse": "original",
+          "name": "空跃疾步",
+          "slotKey": "S",
+          "unlockLevel": 20,
+          "spCost": 25,
+          "cubeCost": 0,
+          "mpCostBase": 24,
+          "cooldownSec": 1.5,
+          "command": [
+            "Down",
+            "Down",
+            "Space"
+          ],
+          "scalingMode": "fixed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            1,
+            12
+          ],
+          "allowsBasicCancelOutTicks": [
+            2,
+            12
+          ],
+          "isGrab": false,
+          "isAerial": true,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "airCast": {
+            "mode": "both",
+            "minZ": 0,
+            "maxPerJump": 1,
+            "hoverGravityMult": 0.25,
+            "maxHoverTicks": 14,
+            "recoilVz": 280,
+            "recoilVx": 140,
+            "landingCancel": false
+          },
+          "weaponStyleNote": "空中二段跃起滞空重定位(每跳1次)；地面无敌侧闪取消后摇并攒+1星",
+          "buffEffect": {
+            "id": "buff_rog_double_jump",
+            "name": "疾驰侧步",
+            "durationSec": 2,
+            "moveSpeedPct": 15
+          },
+          "timeline": {
+            "totalTicks": 14,
+            "superArmorTicks": [
+              1,
+              10
+            ],
+            "invulnTicks": [
+              1,
+              8
+            ],
+            "dashVelocityX": 320,
+            "hits": []
+          }
+        },
+        {
+          "id": "rog_hurricane_rush",
+          "canonicalRefId": "v36:rogue:rog_hurricane_rush",
+          "referenceUse": "original",
+          "name": "逐风连舞",
+          "slotKey": "Q",
+          "unlockLevel": 40,
+          "spCost": 45,
+          "cubeCost": 1,
+          "mpCostBase": 190,
+          "cooldownSec": 18,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": true,
+          "warpGrabRangePx": 160,
+          "isAerial": true,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "Q",
+          "assignableToHotbar": true,
+          "airCast": {
+            "mode": "both",
+            "minZ": 0,
+            "maxPerJump": 1,
+            "hoverGravityMult": 0.15,
+            "maxHoverTicks": 32,
+            "recoilVz": 80,
+            "landingCancel": false
+          },
+          "weaponStyleNote": "抓住目标后连续乱舞十一击，再接四段分身斩和终结攻击。空中也可施放。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 42,
+            "superArmorTicks": [
+              1,
+              36
+            ],
+            "invulnTicks": [
+              4,
+              34
+            ],
+            "dashVelocityX": 180,
+            "hits": [
+              {
+                "activeTicks": [
+                  26,
+                  34
+                ],
+                "hitbox": {
+                  "x": [
+                    -40,
+                    260
+                  ],
+                  "y": [
+                    -96,
+                    96
+                  ],
+                  "z": [
+                    0,
+                    160
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 3850,
+                "fixedValue": 0,
+                "basePoiseDamage": 30,
+                "hitstopMult": 1.2,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 150,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": null,
+                "vfxType": "hurricane_spin"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rog_excel_strike",
+          "canonicalRefId": "v36:rogue:rog_excel_strike",
+          "referenceUse": "original",
+          "name": "旋落刺",
+          "slotKey": "W",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 290,
+          "cooldownSec": 24,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "isAerial": true,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "W",
+          "assignableToHotbar": true,
+          "airCast": {
+            "mode": "both",
+            "minZ": 0,
+            "maxPerJump": 1,
+            "hoverGravityMult": 0.2,
+            "maxHoverTicks": 24,
+            "recoilVz": -220,
+            "recoilVx": 220,
+            "landingCancel": false
+          },
+          "weaponStyleNote": "地空两用斜下螺旋钻地冲击波(3950%)+专属聚怪爆破Hit End(1950%)，总5900%",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 38,
+            "superArmorTicks": [
+              1,
+              30
+            ],
+            "invulnTicks": [
+              1,
+              14
+            ],
+            "dashVelocityX": 260,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  20
+                ],
+                "hitbox": {
+                  "x": [
+                    -60,
+                    290
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    165
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 3950,
+                "fixedValue": 0,
+                "basePoiseDamage": 32,
+                "hitstopMult": 1.25,
+                "hitstunTicks": 28,
+                "launch": {
+                  "x": 140,
+                  "y": 0,
+                  "z": 180
+                },
+                "statusInflict": null,
+                "vfxType": "sonic_burst"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "kunoichi",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "kun_flying_swallow",
+          "canonicalRefId": "v36:kunoichi:kun_flying_swallow",
+          "referenceUse": "original",
+          "name": "燕返飞刃",
+          "slotKey": "D",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 255,
+          "cooldownSec": 18,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "isAerial": true,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "airCast": {
+            "mode": "both",
+            "minZ": 0,
+            "maxPerJump": 1,
+            "hoverGravityMult": 0.15,
+            "maxHoverTicks": 28,
+            "recoilVz": 260,
+            "landingCancel": false
+          },
+          "weaponStyleNote": "38t地空两用(recoilVz:260)+3波间隔6t共12枚追踪火焰苦无弹幕雨(12×380%=4560%)",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 38,
+            "superArmorTicks": [
+              1,
+              24
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  20
+                ],
+                "hitbox": {
+                  "x": [
+                    20,
+                    340
+                  ],
+                  "y": [
+                    -110,
+                    110
+                  ],
+                  "z": [
+                    0,
+                    160
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 4560,
+                "fixedValue": 0,
+                "basePoiseDamage": 28,
+                "hitstopMult": 0.85,
+                "hitstunTicks": 22,
+                "launch": {
+                  "x": 60,
+                  "y": 0,
+                  "z": 80
+                },
+                "statusInflict": {
+                  "type": "burn",
+                  "chance": 0.65,
+                  "basePower": 200
+                },
+                "vfxType": "fire_ninjutsu"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kun_fuma_shuriken",
+          "canonicalRefId": "v36:kunoichi:kun_fuma_shuriken",
+          "referenceUse": "original",
+          "name": "风魔飞轮",
+          "slotKey": "W",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 305,
+          "cooldownSec": 24,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "Q",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "四枚手里剑回收后合为巨型手里剑，再次投出并爆炸。再按本招可提前回收，空中直接投出巨型手里剑。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 42,
+            "superArmorTicks": [
+              1,
+              28
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  18
+                ],
+                "hitbox": {
+                  "x": [
+                    20,
+                    380
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    150
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 5880,
+                "fixedValue": 0,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.1,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 100,
+                  "y": 0,
+                  "z": 110
+                },
+                "statusInflict": {
+                  "type": "burn",
+                  "chance": 0.75,
+                  "basePower": 230
+                },
+                "vfxType": "fire_ninjutsu"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kun_orochi",
+          "canonicalRefId": "v36:kunoichi:kun_orochi",
+          "referenceUse": "original",
+          "name": "八首炎蛇",
+          "slotKey": "E",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 365,
+          "cooldownSec": 32,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "cast_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "W",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "40t结印16t(6印)+脱手八岐大蛇(r=235,160t,每20t脉冲)：起手1200%+8脉冲×740%=7120%+100%灼烧",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 40,
+            "superArmorTicks": [
+              1,
+              30
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  12,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    10,
+                    280
+                  ],
+                  "y": [
+                    -130,
+                    130
+                  ],
+                  "z": [
+                    0,
+                    160
+                  ]
+                },
+                "damageMode": "magical_percent",
+                "percentValue": 1200,
+                "fixedValue": 0,
+                "basePoiseDamage": 16,
+                "hitstopMult": 0.9,
+                "hitstunTicks": 24,
+                "launch": {
+                  "x": 60,
+                  "y": 0,
+                  "z": 90
+                },
+                "statusInflict": {
+                  "type": "burn",
+                  "chance": 1,
+                  "basePower": 260
+                },
+                "vfxType": "flame_pillar"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "vanguard",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "van_rainbow_arc",
+          "canonicalRefId": "v36:vanguard:van_rainbow_arc",
+          "referenceUse": "original",
+          "name": "贯日虹",
+          "slotKey": "Q",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 250,
+          "cooldownSec": 20,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "强霸体抛物线跃空重戟劈地挑空震波(4450%)，无缝衔接战戟猛攻双向柔化",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 44,
+            "superArmorTicks": [
+              1,
+              36
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 280,
+            "hits": [
+              {
+                "activeTicks": [
+                  18,
+                  26
+                ],
+                "hitbox": {
+                  "x": [
+                    -40,
+                    340
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    185
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 4450,
+                "fixedValue": 0,
+                "basePoiseDamage": 34,
+                "hitstopMult": 1.35,
+                "hitstunTicks": 30,
+                "launch": {
+                  "x": 140,
+                  "y": 0,
+                  "z": 260
+                },
+                "statusInflict": null,
+                "vfxType": "dragon_impact"
+              }
+            ]
+          }
+        },
+        {
+          "id": "van_earth_splitter",
+          "canonicalRefId": "v36:vanguard:van_earth_splitter",
+          "referenceUse": "original",
+          "name": "穿云断地",
+          "slotKey": "W",
+          "unlockLevel": 70,
+          "spCost": 70,
+          "cubeCost": 2,
+          "mpCostBase": 305,
+          "cooldownSec": 26,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "Q",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "蓄力重劈释放5段贯屏地裂岩浆冲击波(5600%)，高削韧霸道顿帧",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 48,
+            "superArmorTicks": [
+              1,
+              38
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 80,
+            "hits": [
+              {
+                "activeTicks": [
+                  16,
+                  24
+                ],
+                "hitbox": {
+                  "x": [
+                    0,
+                    440
+                  ],
+                  "y": [
+                    -120,
+                    120
+                  ],
+                  "z": [
+                    0,
+                    185
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 5600,
+                "fixedValue": 0,
+                "basePoiseDamage": 38,
+                "hitstopMult": 1.4,
+                "hitstunTicks": 32,
+                "launch": {
+                  "x": 180,
+                  "y": 0,
+                  "z": 210
+                },
+                "statusInflict": {
+                  "type": "burn",
+                  "chance": 0.55,
+                  "basePower": 220
+                },
+                "vfxType": "seismic_slam"
+              }
+            ]
+          }
+        },
+        {
+          "id": "van_doom_pierce",
+          "canonicalRefId": "v36:vanguard:van_doom_pierce",
+          "referenceUse": "original",
+          "name": "轮回穿刺",
+          "slotKey": "E",
+          "unlockLevel": 75,
+          "spCost": 80,
+          "cubeCost": 3,
+          "mpCostBase": 360,
+          "cooldownSec": 32,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "W",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "6段狂暴穿刺强拉拽接反手大范围纵劈斩杀(7120%)",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 52,
+            "superArmorTicks": [
+              1,
+              44
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 140,
+            "hits": [
+              {
+                "activeTicks": [
+                  14,
+                  24
+                ],
+                "hitbox": {
+                  "x": [
+                    -20,
+                    390
+                  ],
+                  "y": [
+                    -110,
+                    110
+                  ],
+                  "z": [
+                    0,
+                    180
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 7120,
+                "fixedValue": 0,
+                "basePoiseDamage": 42,
+                "hitstopMult": 1.4,
+                "hitstunTicks": 32,
+                "launch": {
+                  "x": 220,
+                  "y": 0,
+                  "z": 190
+                },
+                "statusInflict": {
+                  "type": "bleeding",
+                  "chance": 0.65,
+                  "basePower": 250
+                },
+                "vfxType": "halberd_cleave"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classId": "elven_knight",
+      "minWeaponRules": 36,
+      "extraSkills": [
+        {
+          "id": "ek_nature_guardian",
+          "canonicalRefId": "v36:elven_knight:ek_nature_guardian",
+          "referenceUse": "original",
+          "name": "森灵庇佑",
+          "slotKey": "S",
+          "unlockLevel": 25,
+          "spCost": 30,
+          "cubeCost": 0,
+          "mpCostBase": 75,
+          "cooldownSec": 25,
+          "command": [
+            "Down",
+            "Up",
+            "Z"
+          ],
+          "scalingMode": "fixed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": null,
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "A",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "20s常驻霸体护盾(减伤20%+吸收25% MaxHP)，期间全程霸体防止中断6C连击链",
+          "buffEffect": {
+            "id": "buff_ek_nature_guardian",
+            "name": "森灵庇佑",
+            "durationSec": 20,
+            "moveSpeedPct": 8
+          },
+          "timeline": {
+            "totalTicks": 18,
+            "superArmorTicks": [
+              1,
+              18
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 0,
+            "hits": []
+          }
+        },
+        {
+          "id": "ek_twister_lance",
+          "canonicalRefId": "v36:elven_knight:ek_twister_lance",
+          "referenceUse": "original",
+          "name": "旋风枪",
+          "slotKey": "Q",
+          "unlockLevel": 40,
+          "spCost": 45,
+          "cubeCost": 1,
+          "mpCostBase": 175,
+          "cooldownSec": 16,
+          "command": [
+            "Down",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "attack_speed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": [
+            2,
+            10
+          ],
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "S",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "长按可连续旋转十次并吸附周围的敌人，再以前刺收招。",
+          "buffEffect": null,
+          "timeline": {
+            "totalTicks": 42,
+            "superArmorTicks": [
+              1,
+              34
+            ],
+            "invulnTicks": null,
+            "dashVelocityX": 140,
+            "hits": [
+              {
+                "activeTicks": [
+                  10,
+                  18
+                ],
+                "hitbox": {
+                  "x": [
+                    -90,
+                    250
+                  ],
+                  "y": [
+                    -115,
+                    115
+                  ],
+                  "z": [
+                    0,
+                    155
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 3660,
+                "fixedValue": 0,
+                "basePoiseDamage": 28,
+                "hitstopMult": 1.15,
+                "hitstunTicks": 26,
+                "launch": {
+                  "x": 140,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": null,
+                "vfxType": "pegasus_charge"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ek_unicorn_mount",
+          "canonicalRefId": "v36:elven_knight:ek_unicorn_mount",
+          "referenceUse": "original",
+          "name": "骑兽召来",
+          "slotKey": "W",
+          "unlockLevel": 60,
+          "spCost": 60,
+          "cubeCost": 2,
+          "mpCostBase": 270,
+          "cooldownSec": 45,
+          "command": [
+            "Up",
+            "Forward",
+            "Space"
+          ],
+          "scalingMode": "fixed",
+          "isBasicTraining": false,
+          "cancelFromBasicWindowTicks": null,
+          "allowsBasicCancelOutTicks": null,
+          "isGrab": false,
+          "minWeaponRules": 36,
+          "skillOrigin": "v36_active",
+          "defaultHotbarPage": 1,
+          "defaultHotbarSlot": "Q",
+          "assignableToHotbar": true,
+          "weaponStyleNote": "召唤守护神兽独角兽(form:elven_unicorn 20s独立坐骑栏，分伤35%+霸体)，再按或Space无硬直下马返还残余CD",
+          "buffEffect": {
+            "id": "form:elven_unicorn",
+            "name": "独角兽骑乘",
+            "durationSec": 20,
+            "attackSpeedPct": 10,
+            "moveSpeedPct": 30,
+            "skillAttackPct": 12,
+            "physCritPct": 6
+          },
+          "timeline": {
+            "totalTicks": 24,
+            "superArmorTicks": [
+              1,
+              24
+            ],
+            "invulnTicks": [
+              1,
+              12
+            ],
+            "dashVelocityX": 0,
+            "hits": [
+              {
+                "activeTicks": [
+                  8,
+                  16
+                ],
+                "hitbox": {
+                  "x": [
+                    -110,
+                    240
+                  ],
+                  "y": [
+                    -110,
+                    110
+                  ],
+                  "z": [
+                    0,
+                    160
+                  ]
+                },
+                "damageMode": "physical_percent",
+                "percentValue": 2400,
+                "fixedValue": 0,
+                "basePoiseDamage": 24,
+                "hitstopMult": 1.1,
+                "hitstunTicks": 24,
+                "launch": {
+                  "x": 120,
+                  "y": 0,
+                  "z": 160
+                },
+                "statusInflict": null,
+                "vfxType": "pegasus_charge"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

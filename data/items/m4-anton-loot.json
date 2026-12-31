@@ -1,0 +1,222 @@
+{
+  "gearPool": [
+    {
+      "id": "m4_savior_lightsabre_85",
+      "name": "初烬光剑",
+      "slot": "weapon",
+      "weaponSubType": "lightsabre",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 1125,
+      "magAtk": 1030,
+      "indepAtk": 718,
+      "str": 115,
+      "critPct": 14,
+      "innateElement": "light",
+      "specialText": "初烬使徒武器：常驻 +35% 技攻；攻击积满魔能按 [F1]/魔能解放 展开金色光翼再乘算 +20% 技攻（总倍率 1.62×）！"
+    },
+    {
+      "id": "m4_savior_katana_85",
+      "name": "初烬太刀",
+      "slot": "weapon",
+      "weaponSubType": "katana",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 1100,
+      "magAtk": 1185,
+      "indepAtk": 728,
+      "str": 112,
+      "critPct": 15,
+      "innateElement": null,
+      "specialText": "初烬使徒武器：常驻 +35% 技攻；满魔能按 [F1]/魔能解放 再乘算 +20% 技攻（总倍率 1.62×）！"
+    },
+    {
+      "id": "m4_savior_glove_85",
+      "name": "初烬拳套",
+      "slot": "weapon",
+      "weaponSubType": "boxing_glove",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 1140,
+      "magAtk": 1020,
+      "indepAtk": 725,
+      "str": 118,
+      "critPct": 14,
+      "innateElement": "light",
+      "specialText": "初烬使徒武器：常驻 +35% 技攻；满魔能按 [F1]/魔能解放 再乘算 +20% 技攻（总倍率 1.62×）！"
+    },
+    {
+      "id": "m4_savior_revolver_85",
+      "name": "初烬左轮枪",
+      "slot": "weapon",
+      "weaponSubType": "revolver",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 1155,
+      "magAtk": 1015,
+      "indepAtk": 720,
+      "str": 116,
+      "critPct": 16,
+      "innateElement": null,
+      "specialText": "初烬使徒武器：常驻 +35% 技攻；满魔能按 [F1]/魔能解放 再乘算 +20% 技攻（总倍率 1.62×）！"
+    },
+    {
+      "id": "m4_savior_staff_85",
+      "name": "初烬法杖",
+      "slot": "weapon",
+      "weaponSubType": "staff",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 1025,
+      "magAtk": 1245,
+      "indepAtk": 740,
+      "str": 114,
+      "critPct": 14,
+      "innateElement": "fire",
+      "specialText": "初烬使徒武器：常驻 +35% 技攻；满魔能按 [F1]/魔能解放 再乘算 +20% 技攻（总倍率 1.62×）！"
+    },
+    {
+      "id": "m4_savior_cross_85",
+      "name": "初烬十字架",
+      "slot": "weapon",
+      "weaponSubType": "cross",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 1095,
+      "magAtk": 1190,
+      "indepAtk": 745,
+      "str": 120,
+      "critPct": 14,
+      "innateElement": "light",
+      "specialText": "初烬使徒武器：常驻 +35% 技攻；满魔能按 [F1]/魔能解放 再乘算 +20% 技攻（总倍率 1.62×）！"
+    },
+    {
+      "id": "m4_shengyao_triumph_85",
+      "name": "曜心·启源神兵",
+      "slot": "weapon",
+      "weaponSubType": "katana",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 1240,
+      "magAtk": 1280,
+      "indepAtk": 795,
+      "str": 142,
+      "critPct": 18,
+      "innateElement": "light",
+      "specialText": "曜心：全职通配！常驻 +40% 技攻，魔能解放无缝续杯再乘算 +22% 技攻（总倍率 1.708×）！"
+    },
+    {
+      "id": "m4_avarice_bracelet_85",
+      "name": "无尽吞潮之力 · 手镯 (烬背巨兽首饰)",
+      "slot": "accessory",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 92,
+      "magAtk": 92,
+      "indepAtk": 168,
+      "str": 115,
+      "critPct": 12,
+      "hpBonus": 1800,
+      "innateElement": "fire",
+      "specialText": "烬背巨兽终极手镯：暴击伤害 +30%（无冲突独立加算）并赋予全属强 +22！"
+    },
+    {
+      "id": "m4_avarice_ring_85",
+      "name": "无尽吞潮之殇 · 戒指 (烬背巨兽首饰)",
+      "slot": "accessory",
+      "rarity": "epic",
+      "levelReq": 85,
+      "physAtk": 96,
+      "magAtk": 96,
+      "indepAtk": 175,
+      "str": 122,
+      "critPct": 14,
+      "hpBonus": 1600,
+      "innateElement": "light",
+      "specialText": "烬背巨兽终极戒指：独立附加 +25% 最终白字伤害与全技能冷却 -10%！"
+    }
+  ],
+  "monsterCards": [
+    {
+      "id": "card_anton_heart",
+      "name": "烬心宝珠 (使徒顶配)",
+      "sourceBossId": "boss_anton_heart",
+      "targetSlot": "weapon",
+      "grantElement": "fire",
+      "physAtkBonus": 45,
+      "strBonus": 35,
+      "elemDamageBonus": {
+        "fire": 15,
+        "ice": 15,
+        "light": 15,
+        "dark": 15
+      },
+      "summary": "全属性强化 +15 · 力量 +35 · 物理攻击 +45（附火属性）"
+    }
+  ],
+  "antonRecipes": [
+    {
+      "id": "anton_recipe_savior_katana",
+      "targetGearId": "m4_savior_katana_85",
+      "name": "初烬太刀 (20片红豆保底自选)",
+      "materialCost": 20,
+      "goldCost": 200000
+    },
+    {
+      "id": "anton_recipe_savior_lightsabre",
+      "targetGearId": "m4_savior_lightsabre_85",
+      "name": "初烬光剑 (20片红豆保底自选)",
+      "materialCost": 20,
+      "goldCost": 200000
+    },
+    {
+      "id": "anton_recipe_savior_glove",
+      "targetGearId": "m4_savior_glove_85",
+      "name": "初烬拳套 (20片红豆保底自选)",
+      "materialCost": 20,
+      "goldCost": 200000
+    },
+    {
+      "id": "anton_recipe_savior_revolver",
+      "targetGearId": "m4_savior_revolver_85",
+      "name": "初烬左轮枪 (20片红豆保底自选)",
+      "materialCost": 20,
+      "goldCost": 200000
+    },
+    {
+      "id": "anton_recipe_savior_staff",
+      "targetGearId": "m4_savior_staff_85",
+      "name": "初烬法杖 (20片红豆保底自选)",
+      "materialCost": 20,
+      "goldCost": 200000
+    },
+    {
+      "id": "anton_recipe_savior_cross",
+      "targetGearId": "m4_savior_cross_85",
+      "name": "初烬十字架 (20片红豆保底自选)",
+      "materialCost": 20,
+      "goldCost": 200000
+    },
+    {
+      "id": "anton_recipe_shengyao",
+      "targetGearId": "m4_shengyao_triumph_85",
+      "name": "曜心·启源神兵 (30片红豆直接兑换)",
+      "materialCost": 30,
+      "goldCost": 450000
+    },
+    {
+      "id": "anton_recipe_avarice_bracelet",
+      "targetGearId": "m4_avarice_bracelet_85",
+      "name": "无尽吞潮之力手镯 (15片红豆兑换)",
+      "materialCost": 15,
+      "goldCost": 160000
+    },
+    {
+      "id": "anton_recipe_avarice_ring",
+      "targetGearId": "m4_avarice_ring_85",
+      "name": "无尽吞潮之殇戒指 (15片红豆兑换)",
+      "materialCost": 15,
+      "goldCost": 160000
+    }
+  ]
+}

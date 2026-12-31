@@ -1,0 +1,401 @@
+.world-stage-thumbnail {
+  width: calc(100% + 18px);
+  height: 66px;
+  display: block;
+  object-fit: cover;
+  margin: -9px -9px 6px;
+  border-bottom: 1px solid #8c7a55;
+}
+.dungeon-card {
+  overflow: hidden;
+}
+.dungeon-card.locked .world-stage-thumbnail {
+  filter: saturate(0.53);
+}
+.equipment-frame {
+  display: inline-block;
+  container: equipment / size;
+  overflow: clip;
+  width: 48px;
+  height: 28px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.world-equipment-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* Downsampling must preserve narrow blades, chains and bow strings. */
+  image-rendering: auto;
+}
+.equipment-frame.large {
+  display: block;
+  width: 96px;
+  height: 54px;
+  margin: 4px auto 7px;
+}
+/* Separate the tiny icon presentation from combat: the long edge sits
+   on the diagonal, and an extra fraction of a pixel keeps fine edges visible. */
+@container equipment (max-aspect-ratio: 3/2) {
+  .world-equipment-icon[data-shape="long"] {transform:rotate(-26deg) scale(.99);}
+  .world-equipment-icon[data-shape="slim"] {transform:rotate(-29deg) scale(1.04,1.32);}
+}
+@container equipment (aspect-ratio > 3/2) and (max-aspect-ratio: 2/1) {
+  .world-equipment-icon[data-shape="slim"] {transform:rotate(-17deg) scale(1,1.2);}
+}
+img.world-equipment-icon[data-reinforced] {
+  filter: drop-shadow(0 0 2px var(--forge-glow)) drop-shadow(0 0 4px var(--forge-glow));
+}
+@media (prefers-reduced-motion: no-preference) {
+  img.world-equipment-icon[data-reinforced] {
+    animation: forge-sheen 1.25s ease-in-out infinite alternate;
+  }
+}
+@keyframes forge-sheen {
+  from { filter: drop-shadow(0 0 1px var(--forge-glow)) drop-shadow(0 0 2px var(--forge-glow)); }
+  to { filter: drop-shadow(0 0 2px var(--forge-glow)) drop-shadow(0 0 6px var(--forge-glow)); }
+}
+.forge-item-box .equipment-frame.large {
+  float: right;
+  margin: 2px 8px;
+}
+.world-skill-icon {
+  width: 25px;
+  height: 25px;
+  object-fit: cover;
+  vertical-align: middle;
+  border: 1px solid #9a865b;
+  margin-right: 6px;
+}
+.skill-slot .world-skill-icon {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  opacity: 0.74;
+  object-fit: cover;
+  pointer-events: none;
+}
+.skill-slot:has(.world-skill-icon) {
+  isolation: isolate;
+  overflow: hidden;
+}
+.skill-slot:has(.world-skill-icon)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #09141114 8%, #0b1119a9 55%, #0a1219f2);
+  pointer-events: none;
+}
+.skill-slot:has(.world-skill-icon) > span {
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 1px 2px #000;
+}
+.skill-slot:has(.world-skill-icon) .slot-cd-mask {
+  z-index: 4;
+}
+.world-awakening.awakening-cutin {
+  pointer-events: none;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  overflow: hidden;
+  box-sizing: border-box;
+  top: 16%;
+  left: 2%;
+  width: min(350px, 38%);
+  height: clamp(50px, 7.3vh, 68px);
+  transform: none;
+  padding: 3px 12px;
+  border: 0;
+  border-bottom: 2px solid var(--seal);
+  background: linear-gradient(100deg, #081317f0, #1a2329f5 65%, #151d29dd);
+  box-shadow: 0 6px 24px #060b1359;
+}
+.world-awakening > div {
+  flex: 1;
+  text-align: left;
+  min-width: 0;
+}
+.world-awakening.awakening-cutin {
+  flex-direction: row;
+  right: auto;
+  animation: world-cutin 0.22s ease-out both;
+}
+@keyframes world-cutin {
+  from {
+    opacity: 0.2;
+    clip-path: inset(0 65% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+.world-town-portrait {
+  float: left;
+  width: 52px;
+  height: 60px;
+  margin: 0 11px 0 0;
+  object-fit: contain;
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-awakening.awakening-cutin {
+    animation: none;
+  }
+}
+.world-awakening .cutin-title,
+.world-awakening .cutin-skill {
+  display: block;
+  color: var(--seal);
+}
+.world-awakening .cutin-skill {
+  color: #fff3d8;
+  font-size: clamp(12px, 1.55vw, 18px);
+}
+.world-awakening-face {
+  height: 100%;
+  max-width: 94px;
+  object-fit: contain;
+  align-self: flex-end;
+}
+.world-awakening-seal {
+  width: 34px;
+  height: 34px;
+  object-fit: cover;
+  border: 1px solid var(--seal);
+  border-radius: 3px;
+}
+.world-awakening.tier-2 {
+  border-top: 1px solid var(--seal);
+}
+.world-awakening.tier-3 {
+  border-top: 2px solid var(--seal);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--seal) 50%, transparent);
+}
+.world-studio-pose {
+  width: 115px;
+  height: 82px;
+  image-rendering: pixelated;
+  object-fit: contain;
+}
+.world-film { position:fixed; inset:0; background:#111a1c; z-index:200; display:flex; flex-direction:column; }
+.world-film .pixi-host { min-height:0; flex:1; }
+.world-film-bar { display:flex; align-items:center; flex-wrap:wrap; justify-content:center; gap:12px; padding:12px; color:#f3e0b7; background:#192523; border-top:1px solid #a28b5e; }
+
+/* 1B.1-04 Unified Awakening Cut-In Overlay (strictly inside stage bounds, never blocks HUD/telegraphs) */
+/* The dungeon stage ends at the skill dock. The dojo dock sits inside the stage. */
+.awakening-cutin-1b {
+  --dock-space: 112px;
+  pointer-events: none;
+  position: absolute;
+  z-index: 18;
+  isolation: isolate;
+  box-sizing: border-box;
+  bottom: var(--dock-space);
+  opacity: var(--cutin-opacity, 1);
+  transform: translate3d(var(--cutin-shift, 0px), 0, 0);
+  color: #fff8e6;
+}
+.dungeon-stage-area .awakening-cutin-1b { --dock-space: 0px; }
+.awakening-cutin-1b.side-left { left: 0; }
+.awakening-cutin-1b.side-right { right: 0; }
+.awakening-cutin-1b.mode-full,
+.awakening-cutin-1b.mode-theater {
+  --sweep: 108deg;
+  --flare: var(--seal);
+  width: var(--cutin-max-w,42%);
+  height: min(var(--cutin-max-h,52%),calc(100% - var(--dock-space)));
+  max-width: 820px;
+  display: grid;
+  align-items: end;
+}
+.awakening-cutin-1b.mode-full.tier-2 { --flare: color-mix(in srgb, var(--seal) 66%, #86efff); }
+.awakening-cutin-1b.mode-full.tier-3,
+.awakening-cutin-1b.mode-theater { --flare: #ffe7a5; }
+.cutin-theater-bars {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 17;
+  opacity: var(--cutin-opacity, 1);
+}
+.cutin-theater-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 6%;
+  background: linear-gradient(180deg, rgba(6, 4, 12, 0.86), rgba(6, 4, 12, 0.56));
+}
+.cutin-theater-bar.top { top: 0; border-bottom: 1px solid color-mix(in srgb, var(--seal, #ffe7a5) 45%, transparent); }
+.cutin-theater-bar.bottom {
+  bottom: 0;
+  background: linear-gradient(0deg, rgba(6, 4, 12, 0.86), rgba(6, 4, 12, 0.56));
+  border-top: 1px solid color-mix(in srgb, var(--seal, #ffe7a5) 45%, transparent);
+}
+.cutin-theater-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 46%;
+  height: 18px;
+  transform: skewY(-2.5deg);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--seal, #ffe7a5) 45%, #fff5cc) 48%, transparent);
+  opacity: 0.52;
+}
+.awakening-cutin-1b .cutin-emblem-ring {
+  position: absolute;
+  z-index: 0;
+  width: 56%;
+  aspect-ratio: 1;
+  left: 10%;
+  bottom: 12%;
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--flare) 78%, #fff);
+  box-shadow: 0 0 22px color-mix(in srgb, var(--flare) 55%, transparent);
+  opacity: 0.68;
+}
+.awakening-cutin-1b .cutin-1b-art-frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  /* Ground the portrait against the outer edge with a soft diagonal ink stroke. */
+  background: radial-gradient(ellipse at 15% 88%, color-mix(in srgb,var(--flare) 47%,transparent),transparent 62%);
+  mask-image: linear-gradient(to right,black 89%,transparent 100%);
+}
+.awakening-cutin-1b.side-right .cutin-1b-art-frame { transform: scaleX(-1); }
+.cutin-1b-art-frame::before,
+.cutin-1b-art-frame::after {
+  content: "";
+  position: absolute;
+  inset: 4% 1% 0 0;
+  background: linear-gradient(var(--sweep),#090e1e 3%,color-mix(in srgb,var(--flare) 48%,#0d1826) 58%,transparent 93%);
+  clip-path: polygon(0 36%,64% 13%,44% 25%,100% 14%,76% 32%,94% 31%,56% 85%,90% 78%,47% 100%,0 100%);
+}
+.cutin-1b-art-frame::after {
+  background: linear-gradient(to right,var(--flare),white 40%,var(--flare) 64%,transparent);
+  clip-path: polygon(0 28%,88% 9%,26% 25%,54% 21%,0 36%);
+  opacity: .87;
+}
+.awakening-cutin-1b .cutin-1b-art-img {
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  left: -3%;
+  width: 103%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left bottom;
+  transform-origin: left bottom;
+  transform: scale(var(--cutin-zoom, 1));
+  filter: drop-shadow(1px 3px 3px #0009);
+}
+.awakening-cutin-1b .cutin-1b-caption {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 9px 6% 12px;
+  background: linear-gradient(0deg,#080a16e8,transparent);
+  mask-image: linear-gradient(to right,black 85%,transparent);
+}
+.awakening-cutin-1b.side-right .cutin-1b-caption {
+  flex-direction: row-reverse;
+  mask-image: linear-gradient(to left,black 85%,transparent);
+}
+.awakening-cutin-1b.side-right .cutin-1b-text { text-align: right; }
+.awakening-cutin-1b.mode-full .cutin-1b-text,
+.awakening-cutin-1b.mode-theater .cutin-1b-text {
+  max-width: 85%;
+  text-shadow: 0 2px 4px #010511,1px 1px 1px #090b17;
+}
+.awakening-cutin-1b.mode-full .cutin-title,
+.awakening-cutin-1b.mode-theater .cutin-title {
+  color: var(--flare);
+  font-weight: 800;
+  letter-spacing: .18em;
+  font-size: clamp(10px,1vw,15px);
+}
+.awakening-cutin-1b.mode-full .cutin-skill,
+.awakening-cutin-1b.mode-theater .cutin-skill {
+  color: #fff;
+  font-weight: 900;
+  font-family: "STKaiti","KaiTi","Microsoft YaHei",serif;
+  font-size: clamp(16px,2.2vw,34px);
+  line-height: 1.15;
+  letter-spacing: .035em;
+  font-style: italic;
+  padding: 1px 5px 2px 0;
+  -webkit-text-stroke: .7px #221727;
+  paint-order: stroke fill;
+}
+.awakening-cutin-1b.mode-full .world-awakening-seal,
+.awakening-cutin-1b.mode-theater .world-awakening-seal { display: none; }
+.awakening-cutin-1b.mode-compact {
+  width: min(312px,var(--cutin-max-w,42%));
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-bottom: 2px solid var(--seal);
+  background: #0c101af2;
+  overflow: hidden;
+}
+.awakening-cutin-1b.mode-compact .world-awakening-face { width: 36px; height: 36px; object-fit: contain; }
+.awakening-cutin-1b.mode-compact .world-awakening-seal { width: 30px; height: 30px; object-fit: contain; }
+.awakening-cutin-1b .cutin-1b-text { flex: 1; min-width: 0; }
+.awakening-cutin-1b .cutin-title { display: block; font-size: 11px; line-height: 1.2; color: var(--seal); }
+.awakening-cutin-1b .cutin-skill {
+  display: block;
+  font-size: clamp(12px,1.45vw,17px);
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 1B.1-05 Commit-Confirmed Victory K.O. Overlay (350ms non-blocking stage climax) */
+.victory-ko-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 48%, #ff9b3d24 0%, #09060d66 68%, #0403088c 100%);
+  cursor: pointer;
+  user-select: none;
+}
+.victory-ko-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 14px 36px;
+  border-top: 2px solid #ffd452;
+  border-bottom: 2px solid #ff6b3d;
+  background: linear-gradient(90deg, #10091200, #160c14e6 20%, #160c14e6 80%, #10091200);
+  text-align: center;
+}
+.victory-ko-title {
+  font-family: "Impact", "Arial Black", sans-serif;
+  font-size: clamp(44px, 6.2vw, 72px);
+  line-height: 1;
+  letter-spacing: 0.14em;
+  color: #ffe37a;
+  text-shadow: 0 3px 0 #701a08, 0 0 24px #ff7b29cc;
+}
+.victory-ko-sub {
+  font-size: 12px;
+  color: #f3e0b7;
+  letter-spacing: 0.06em;
+  opacity: 0.9;
+}

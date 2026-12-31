@@ -1,0 +1,323 @@
+/* V35 Class Mechanic, Boss Buildup, Leap, Quick Rebound CD & World Toy HUD */
+
+.v35-hud-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 16;
+  font-family: system-ui, "Microsoft YaHei", sans-serif;
+}
+
+/* Boss status buildup bars tucked cleanly beneath top-left Boss plate */
+.v35-boss-buildup-strip {
+  position: absolute;
+  top: 108px;
+  left: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 440px;
+}
+
+.v35-buildup-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: rgba(15, 11, 22, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  font-size: 11px;
+  color: #f3ecdc;
+}
+
+.v35-buildup-name {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.v35-buildup-track {
+  width: 64px;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.v35-buildup-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 60ms linear;
+}
+
+.v35-buildup-val {
+  font-variant-numeric: tabular-nums;
+  font-size: 10px;
+  color: #dfd4be;
+}
+
+/* Bottom mechanic & status tray: sits above Dojo bottom dock or inside Dungeon stage bottom */
+.v35-mechanic-tray {
+  position: absolute;
+  left: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100% - 32px);
+}
+
+.v35-hud-layer[data-placement='dojo'] .v35-mechanic-tray {
+  bottom: 146px;
+}
+
+.v35-hud-layer[data-placement='dungeon'] .v35-mechanic-tray {
+  bottom: 12px;
+}
+
+.v35-widget-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: rgba(16, 12, 24, 0.88);
+  border: 1px solid rgba(244, 214, 140, 0.38);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+  color: #f4ebd8;
+  font-size: 12px;
+}
+
+.v35-voyage-card {flex-wrap:wrap;max-width:min(390px,calc(100vw - 48px))}
+.v35-meter-method {font-size:11px;color:#c5d9e8}
+.v35-voyage-card.full {
+  border-color: rgba(255, 224, 102, 0.85);
+  box-shadow: 0 0 12px rgba(255, 212, 59, 0.35);
+}
+
+.v35-widget-title {
+  font-weight: 700;
+  color: #f4d68c;
+  white-space: nowrap;
+}
+
+.v35-widget-badge {
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 800;
+  font-size: 11px;
+  background: rgba(255, 212, 59, 0.18);
+  border: 1px solid rgba(255, 212, 59, 0.5);
+  color: #ffe875;
+}
+
+/* Elven Knight 1C-6C dynamic green sweet-spot rhythm gauge */
+.v35-elven-track {
+  position: relative;
+  width: 148px;
+  height: 12px;
+  border-radius: 6px;
+  background: #1b1726;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  overflow: hidden;
+}
+
+.v35-elven-sweet {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(64, 224, 128, 0.55), rgba(114, 255, 168, 0.82), rgba(64, 224, 128, 0.55));
+  border-left: 1px solid #a8ffca;
+  border-right: 1px solid #a8ffca;
+}
+
+.v35-elven-cursor {
+  position: absolute;
+  top: -1px;
+  bottom: -1px;
+  width: 4px;
+  margin-left: -2px;
+  border-radius: 2px;
+  background: #ffffff;
+  box-shadow: 0 0 6px #ffffff;
+}
+
+.v35-elven-cursor[data-sweet='true'] {
+  background: #ffe866;
+  box-shadow: 0 0 8px #62f594;
+}
+
+/* Dark Knight 6-stage & generic pips (Sword Master / Vanguard / Vagabond) */
+.v35-pip-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.v35-pip {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.v35-pip.lit {
+  background: linear-gradient(180deg, #ffe885, #f59f00);
+  border-color: #fff3bf;
+  box-shadow: 0 0 5px rgba(255, 212, 59, 0.65);
+}
+
+.v35-pip.lit.cyan {
+  background: linear-gradient(180deg, #a5f3ff, #38b6ff);
+  border-color: #e6fbff;
+  box-shadow: 0 0 5px rgba(82, 200, 255, 0.65);
+}
+
+.v35-pip.lit.violet {
+  background: linear-gradient(180deg, #e0aaff, #9d4edd);
+  border-color: #f3d9ff;
+  box-shadow: 0 0 5px rgba(177, 102, 255, 0.65);
+}
+
+.v35-pip.lit.crimson {
+  background: linear-gradient(180deg, #ff8787, #e03131);
+  border-color: #ffd6d6;
+  box-shadow: 0 0 5px rgba(255, 92, 112, 0.65);
+}
+
+.v35-pip.lit.emerald {
+  background: linear-gradient(180deg, #8ce99a, #2f9e44);
+  border-color: #d3f9d8;
+}
+
+.v35-stars {
+  display: inline-flex;
+  gap: 2px;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.v35-star {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.v35-star.lit {
+  color: #ffe066;
+  text-shadow: 0 0 6px rgba(255, 212, 59, 0.7);
+}
+
+.v35-hitend-ready {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(255, 77, 109, 0.25);
+  border: 1px solid #ff6b8a;
+  color: #ffd6e0;
+  font-weight: 800;
+  font-size: 11px;
+}
+
+.v35-mini-bar {
+  width: 68px;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.v35-mini-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #ff7a3d, #ffe066);
+}
+
+.v35-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: rgba(15, 12, 22, 0.85);
+  border: 1px solid rgba(140, 220, 255, 0.35);
+  font-size: 11px;
+  font-weight: 700;
+  color: #d8f4ff;
+  font-variant-numeric: tabular-nums;
+}
+
+.v35-status-pill.cd {
+  border-color: rgba(158, 174, 198, 0.45);
+  color: #c2cedf;
+}
+
+.v35-status-pill.active {
+  border-color: rgba(255, 224, 102, 0.65);
+  color: #fff2a6;
+}
+
+.v35-toy-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 224, 102, 0.65);
+  background: rgba(34, 24, 14, 0.9);
+  color: #ffe885;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+.v35-toy-btn:hover:not(:disabled) {
+  background: rgba(64, 46, 22, 0.95);
+  border-color: #fff3b0;
+}
+
+.v35-toy-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  border-color: rgba(160, 160, 180, 0.35);
+  color: #b7bec9;
+}
+
+/* LocalDuel top protection mini bars */
+.duel-prot-bars {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 3px;
+}
+
+.duel-prot-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #c9c0b0;
+}
+
+.duel-prot-track {
+  width: 58px;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.duel-prot-fill.air {
+  height: 100%;
+  background: #4db8ff;
+}
+
+.duel-prot-fill.stand {
+  height: 100%;
+  background: #ffe054;
+}
+
+.duel-prot-fill.triggered {
+  background: #ffffff;
+}

@@ -1,0 +1,34 @@
+{
+  "name": "tidemark-expedition",
+  "private": true,
+  "license": "MIT",
+  "version": "1.0.28",
+  "type": "module",
+  "description": "潮痕远征 · 离线横版动作冒险，支持单人战役与同屏双人对战。",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && tsc -p tsconfig.core.json --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run --maxWorkers=2",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "typecheck:core": "tsc -p tsconfig.core.json --noEmit",
+    "check:public": "node scripts/release/check-public.mjs",
+    "build:windows": "npm run check:public && npm run build && cargo build --manifest-path src-tauri/Cargo.toml --locked --release --features tauri/custom-protocol"
+  },
+  "dependencies": {
+    "pixi.js": "^8.9.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "4.1.12"
+  }
+}

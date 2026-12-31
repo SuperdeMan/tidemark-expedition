@@ -1,0 +1,287 @@
+{
+  "gearPool": [
+    {
+      "id": "m1_wpn_iron_katana",
+      "name": "苔岭生锈铁刀",
+      "slot": "weapon",
+      "weaponSubType": "katana",
+      "rarity": "common",
+      "levelReq": 1,
+      "physAtk": 58,
+      "magAtk": 54,
+      "indepAtk": 95,
+      "str": 6,
+      "critPct": 1,
+      "innateElement": null,
+      "specialText": "托伦赠送的新手铁刀"
+    },
+    {
+      "id": "m1_wpn_steel_katana",
+      "name": "精钢武士太刀",
+      "slot": "weapon",
+      "weaponSubType": "katana",
+      "rarity": "uncommon",
+      "levelReq": 4,
+      "physAtk": 112,
+      "magAtk": 106,
+      "indepAtk": 155,
+      "str": 14,
+      "critPct": 2,
+      "innateElement": null,
+      "specialText": "攻击速度 +4%"
+    },
+    {
+      "id": "m1_wpn_lorien_rare_katana",
+      "name": "松灯林精铁魔封太刀",
+      "slot": "weapon",
+      "weaponSubType": "katana",
+      "rarity": "rare",
+      "levelReq": 2,
+      "physAtk": 98,
+      "magAtk": 94,
+      "indepAtk": 140,
+      "str": 12,
+      "critPct": 3,
+      "innateElement": null,
+      "specialText": "魔法封印 (稀有): 物理暴击 +3% · 力量 +12"
+    },
+    {
+      "id": "m1_arm_lorien_rare_coat",
+      "name": "松灯林探险家魔封护甲",
+      "slot": "armor",
+      "armorMaterial": "light",
+      "rarity": "rare",
+      "levelReq": 2,
+      "physAtk": 8,
+      "magAtk": 8,
+      "indepAtk": 18,
+      "str": 14,
+      "critPct": 2,
+      "hpBonus": 320,
+      "innateElement": null,
+      "specialText": "魔法封印 (稀有): 最大生命 +320 · 力量 +14"
+    },
+    {
+      "id": "m1_wpn_mirkwood_blade",
+      "name": "密林猫妖利爪太刀",
+      "slot": "weapon",
+      "weaponSubType": "katana",
+      "rarity": "rare",
+      "levelReq": 8,
+      "physAtk": 176,
+      "magAtk": 168,
+      "indepAtk": 225,
+      "str": 24,
+      "critPct": 4,
+      "innateElement": null,
+      "specialText": "魔法封印: 力量 A (+18) · 出血触发"
+    },
+    {
+      "id": "m1_wpn_kinol_shortsword",
+      "name": "引雷者托卡的光电短剑",
+      "slot": "weapon",
+      "weaponSubType": "short_sword",
+      "rarity": "rare",
+      "levelReq": 10,
+      "physAtk": 195,
+      "magAtk": 238,
+      "indepAtk": 260,
+      "str": 22,
+      "critPct": 5,
+      "innateElement": "light",
+      "specialText": "自带光属性攻击 · 攻击概率感电"
+    },
+    {
+      "id": "m1_wpn_shauta_zanbato",
+      "name": "赫岩的狂暴巨剑",
+      "slot": "weapon",
+      "weaponSubType": "zanbato",
+      "rarity": "unique",
+      "levelReq": 14,
+      "physAtk": 318,
+      "magAtk": 215,
+      "indepAtk": 340,
+      "str": 42,
+      "critPct": 4,
+      "innateElement": null,
+      "specialText": "领主神器 · 破招伤害 +12% · 极致 9 刻卡肉"
+    },
+    {
+      "id": "m1_wpn_blazing_sun_katana",
+      "name": "炎日太刀",
+      "slot": "weapon",
+      "weaponSubType": "katana",
+      "rarity": "unique",
+      "levelReq": 16,
+      "physAtk": 345,
+      "magAtk": 330,
+      "indepAtk": 395,
+      "str": 48,
+      "critPct": 6,
+      "innateElement": "fire",
+      "specialText": "领主神器 · 火属性攻击 · 火属性附加 12% 白字！"
+    },
+    {
+      "id": "m1_wpn_guis_frost_lightsabre",
+      "name": "寒墓君的寒冰光剑",
+      "slot": "weapon",
+      "weaponSubType": "lightsabre",
+      "rarity": "unique",
+      "levelReq": 18,
+      "physAtk": 362,
+      "magAtk": 325,
+      "indepAtk": 425,
+      "str": 52,
+      "critPct": 7,
+      "innateElement": "ice",
+      "specialText": "百兵剑士转职领主神器 · 冰属性攻击 · 3刻极速感电连斩"
+    },
+    {
+      "id": "m1_wpn_guis_blood_katana",
+      "name": "寒墓君的噬血太刀",
+      "slot": "weapon",
+      "weaponSubType": "katana",
+      "rarity": "unique",
+      "levelReq": 18,
+      "physAtk": 378,
+      "magAtk": 350,
+      "indepAtk": 465,
+      "str": 58,
+      "critPct": 6,
+      "innateElement": "dark",
+      "specialText": "赤刃狂徒领主神器 · 暗属性攻击 · 出血伤害 +20%"
+    },
+    {
+      "id": "m1_arm_novice_cloth",
+      "name": "亚麻冒险胸甲",
+      "slot": "armor",
+      "rarity": "common",
+      "levelReq": 1,
+      "physAtk": 0,
+      "magAtk": 0,
+      "indepAtk": 0,
+      "str": 8,
+      "critPct": 0,
+      "hpBonus": 180,
+      "innateElement": null,
+      "specialText": "基础防具"
+    },
+    {
+      "id": "m1_arm_grand_flores_plate",
+      "name": "苍荫护林战甲",
+      "slot": "armor",
+      "armorMaterial": "plate",
+      "rarity": "rare",
+      "levelReq": 12,
+      "physAtk": 24,
+      "magAtk": 24,
+      "indepAtk": 45,
+      "str": 36,
+      "critPct": 4,
+      "hpBonus": 650,
+      "innateElement": null,
+      "specialText": "圣物三速 +8% · 全技能攻击力 +8%"
+    },
+    {
+      "id": "m1_acc_bone_ring_proto",
+      "name": "遗迹破招指环 (骨环雏形)",
+      "slot": "accessory",
+      "rarity": "unique",
+      "levelReq": 15,
+      "physAtk": 18,
+      "magAtk": 18,
+      "indepAtk": 35,
+      "str": 24,
+      "critPct": 5,
+      "innateElement": null,
+      "counterBonusPct": 35,
+      "specialText": "破招命中时基础面板额外 +35%"
+    }
+  ],
+  "monsterCards": [
+    {
+      "id": "card_fire_binoche",
+      "name": "绯烬女巫卡片 (火女卡)",
+      "sourceBossId": "boss_flame_binoche",
+      "targetSlot": "weapon",
+      "grantElement": "fire",
+      "physAtkBonus": 12,
+      "elemDamageBonus": {
+        "fire": 14
+      },
+      "summary": "经典神卡：赋予武器【火属性攻击】且火属强 +14、物攻 +12"
+    },
+    {
+      "id": "card_thunder_kinol",
+      "name": "引雷者托卡卡片",
+      "sourceBossId": "elite_thunder_kinol",
+      "targetSlot": "weapon",
+      "grantElement": "light",
+      "physAtkBonus": 8,
+      "elemDamageBonus": {
+        "light": 10
+      },
+      "summary": "赋予武器【光属性攻击】且光属强 +10"
+    },
+    {
+      "id": "card_frost_keraha",
+      "name": "白霜女巫卡片",
+      "sourceBossId": "elite_frost_keraha",
+      "targetSlot": "weapon",
+      "grantElement": "ice",
+      "physAtkBonus": 10,
+      "elemDamageBonus": {
+        "ice": 12
+      },
+      "summary": "赋予武器【冰属性攻击】且冰属强 +12"
+    },
+    {
+      "id": "card_tau_king_shauta",
+      "name": "牛首王赫岩卡片",
+      "sourceBossId": "boss_tau_king_shauta",
+      "targetSlot": "armor",
+      "grantElement": null,
+      "strBonus": 24,
+      "physAtkBonus": 15,
+      "summary": "附魔防具：力量 +24、物理攻击 +15"
+    },
+    {
+      "id": "card_ghoul_guis",
+      "name": "盗骸者寒墓君卡片",
+      "sourceBossId": "boss_ghoul_guis",
+      "targetSlot": "weapon",
+      "grantElement": "dark",
+      "physAtkBonus": 18,
+      "elemDamageBonus": {
+        "dark": 14
+      },
+      "summary": "赋予武器【暗属性攻击】且暗属强 +14、物攻 +18"
+    }
+  ],
+  "tavernMeals": [
+    {
+      "id": "meal_roast_boar",
+      "name": "月光烤野猪肉",
+      "costGold": 500,
+      "strBonus": 45,
+      "hpPctBonus": 15,
+      "summary": "本轮出征 力量 +45、生命上限 +15%"
+    },
+    {
+      "id": "meal_elf_nectar",
+      "name": "格兰精灵香精",
+      "costGold": 600,
+      "cooldownReductionPct": 12,
+      "speedBonusPct": 10,
+      "summary": "本轮出征 冷却缩减 -12%、三速 +10%"
+    },
+    {
+      "id": "meal_tequila_lucky",
+      "name": "弥芙陈酿龙舌兰",
+      "costGold": 800,
+      "dropRateBonusPct": 25,
+      "critPctBonus": 8,
+      "summary": "本轮出征 神器/卡片掉率 +25%、暴击率 +8%"
+    }
+  ]
+}

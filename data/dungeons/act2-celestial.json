@@ -1,0 +1,2109 @@
+{
+  "dungeons": [
+    {
+      "id": "gh_outskirts",
+      "region": "ghent",
+      "regionCn": "云上界·岚京",
+      "name": "岚京外围",
+      "recommendedLevel": [
+        60,
+        61
+      ],
+      "firstClearExp": 62000000,
+      "repeatExp": 22000000,
+      "goldReward": 82000,
+      "theme": "ghent_city",
+      "unlockAfter": "myre_village_of_confusion",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 24,
+        "furnaceCoals": 36
+      },
+      "featuredDrops": [
+        "云上界制式钢甲"
+      ],
+      "bossId": "mob_kartel_biker",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:2",
+            "mob_kartel_biker:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_east_gate",
+      "region": "ghent",
+      "regionCn": "云上界·岚京",
+      "name": "岚京东门",
+      "recommendedLevel": [
+        61,
+        62
+      ],
+      "firstClearExp": 66000000,
+      "repeatExp": 23000000,
+      "goldReward": 86000,
+      "theme": "ghent_city",
+      "unlockAfter": "gh_outskirts",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 24
+      },
+      "featuredDrops": [
+        "黑栓军突击步枪"
+      ],
+      "bossId": "boss_bentinck",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:1",
+            "mob_kartel_trooper:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_bentinck:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_south_gate",
+      "region": "ghent",
+      "regionCn": "云上界·岚京",
+      "name": "岚京南门 (AT-5T机甲战)",
+      "recommendedLevel": [
+        62,
+        63
+      ],
+      "firstClearExp": 70000000,
+      "repeatExp": 24000000,
+      "goldReward": 90000,
+      "theme": "ghent_city",
+      "unlockAfter": "gh_east_gate",
+      "milestoneTag": "ghent_south_liberated",
+      "clearMaterials": {
+        "hellInvitations": 26
+      },
+      "featuredDrops": [
+        "AT-5T机甲支援增益"
+      ],
+      "bossId": "boss_gt_spark",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:1"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_gt_spark:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_north_gate",
+      "region": "ghent",
+      "regionCn": "云上界·岚京",
+      "name": "岚京北门",
+      "recommendedLevel": [
+        63,
+        64
+      ],
+      "firstClearExp": 74000000,
+      "repeatExp": 25000000,
+      "goldReward": 94000,
+      "theme": "ghent_city",
+      "unlockAfter": "gh_south_gate",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "powerfulEnergies": 22,
+        "furnaceCoals": 38
+      },
+      "featuredDrops": [],
+      "bossId": "boss_gt_spark",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_gt_spark:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_night_assault",
+      "region": "ghent",
+      "regionCn": "云上界·岚京",
+      "name": "长夜突袭",
+      "recommendedLevel": [
+        64,
+        65
+      ],
+      "firstClearExp": 78000000,
+      "repeatExp": 26000000,
+      "goldReward": 98000,
+      "theme": "ghent_night",
+      "unlockAfter": "gh_north_gate",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 26
+      },
+      "featuredDrops": [
+        "黑栓军夜袭护腕"
+      ],
+      "bossId": "boss_bentinck",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:1",
+            "mob_kartel_trooper:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_bentinck:1",
+            "mob_kartel_trooper:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_supply_line",
+      "region": "ghent",
+      "regionCn": "云上界·岚京",
+      "name": "截断补给线",
+      "recommendedLevel": [
+        65,
+        66
+      ],
+      "firstClearExp": 82000000,
+      "repeatExp": 28000000,
+      "goldReward": 102000,
+      "theme": "ghent_night",
+      "unlockAfter": "gh_night_assault",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "powerfulEnergies": 24,
+        "hellInvitations": 28
+      },
+      "featuredDrops": [],
+      "bossId": "boss_gt_spark",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_gt_spark:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_pursuit_express",
+      "region": "ghent",
+      "regionCn": "云上界·岚京",
+      "name": "退敌追缉战",
+      "recommendedLevel": [
+        66,
+        67
+      ],
+      "firstClearExp": 86000000,
+      "repeatExp": 29000000,
+      "goldReward": 108000,
+      "theme": "ghent_city",
+      "unlockAfter": "gh_supply_line",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 28
+      },
+      "featuredDrops": [
+        "皇都近卫军勋章"
+      ],
+      "bossId": "boss_bentinck",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ],
+          "fairyType": "wind_speed"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_bentinck:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gh_battlefield",
+      "region": "ghent",
+      "regionCn": "云上界·岚京",
+      "name": "岚京防御战",
+      "recommendedLevel": [
+        67,
+        68
+      ],
+      "firstClearExp": 92000000,
+      "repeatExp": 31000000,
+      "goldReward": 115000,
+      "theme": "ghent_city",
+      "unlockAfter": "gh_pursuit_express",
+      "milestoneTag": "ghent_defended",
+      "clearMaterials": {
+        "hellInvitations": 30
+      },
+      "featuredDrops": [
+        "皇女旗帜陈列解锁"
+      ],
+      "bossId": "boss_gt_spark",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_gt_spark:1",
+            "mob_kartel_trooper:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oc_pirates_train",
+      "region": "oceanic_express",
+      "regionCn": "跨海铁道",
+      "name": "海盗登车",
+      "recommendedLevel": [
+        68,
+        70
+      ],
+      "firstClearExp": 120000000,
+      "repeatExp": 38000000,
+      "goldReward": 122000,
+      "theme": "oceanic_train",
+      "unlockAfter": "gh_battlefield",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 30
+      },
+      "featuredDrops": [
+        "海贼船长护肩"
+      ],
+      "bossId": "boss_black_scale_moveny",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:1",
+            "mob_kartel_trooper:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_black_scale_moveny:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oc_westbound",
+      "region": "oceanic_express",
+      "regionCn": "跨海铁道",
+      "name": "收复西线",
+      "recommendedLevel": [
+        69,
+        71
+      ],
+      "firstClearExp": 130000000,
+      "repeatExp": 41000000,
+      "goldReward": 128000,
+      "theme": "oceanic_train",
+      "unlockAfter": "oc_pirates_train",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 30
+      },
+      "featuredDrops": [
+        "裂隙门票解锁提示"
+      ],
+      "bossId": "boss_black_scale_moveny",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ],
+          "fairyType": "ice_cd"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_black_scale_moveny:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oc_bahn_hafen",
+      "region": "oceanic_express",
+      "regionCn": "跨海铁道",
+      "name": "雾港栖原",
+      "recommendedLevel": [
+        71,
+        72
+      ],
+      "firstClearExp": 140000000,
+      "repeatExp": 44000000,
+      "goldReward": 135000,
+      "theme": "oceanic_train",
+      "unlockAfter": "oc_westbound",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "powerfulEnergies": 28,
+        "hellInvitations": 32
+      },
+      "featuredDrops": [],
+      "bossId": "boss_gt_spark",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_gt_spark:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oc_arden_highlands",
+      "region": "oceanic_express",
+      "regionCn": "跨海铁道",
+      "name": "鹰哨高地",
+      "recommendedLevel": [
+        72,
+        74
+      ],
+      "firstClearExp": 145000000,
+      "repeatExp": 46000000,
+      "goldReward": 142000,
+      "theme": "ghent_night",
+      "unlockAfter": "oc_bahn_hafen",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 34
+      },
+      "featuredDrops": [
+        "阿登狙击护目镜"
+      ],
+      "bossId": "boss_enzo_sipo",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_enzo_sipo:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oc_kartel_hq",
+      "region": "oceanic_express",
+      "regionCn": "跨海铁道",
+      "name": "黑栓军指挥部 (二觉前哨)",
+      "recommendedLevel": [
+        73,
+        75
+      ],
+      "firstClearExp": 165000000,
+      "repeatExp": 52000000,
+      "goldReward": 160000,
+      "theme": "ghent_night",
+      "unlockAfter": "oc_arden_highlands",
+      "milestoneTag": "kartel_hq_cleared",
+      "clearMaterials": {
+        "hellInvitations": 40,
+        "bossCatalysts": 3
+      },
+      "featuredDrops": [
+        "青漪武道会·二觉试炼解锁"
+      ],
+      "bossId": "boss_enzo_sipo",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "boss_bentinck:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_enzo_sipo:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tg_great_blaze",
+      "region": "time_gate",
+      "regionCn": "时隙之门",
+      "name": "苍荫大火",
+      "recommendedLevel": [
+        75,
+        76
+      ],
+      "firstClearExp": 250000000,
+      "repeatExp": 78000000,
+      "goldReward": 168000,
+      "theme": "time_gate",
+      "unlockAfter": "oc_kartel_hq",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 36
+      },
+      "featuredDrops": [
+        "85史诗深渊先遣池"
+      ],
+      "bossId": "boss_flame_binoche",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_flame_binoche:1",
+            "mob_time_wraith:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tg_epidemic",
+      "region": "time_gate",
+      "regionCn": "时隙之门",
+      "name": "病潮源头",
+      "recommendedLevel": [
+        75,
+        77
+      ],
+      "firstClearExp": 265000000,
+      "repeatExp": 82000000,
+      "goldReward": 172000,
+      "theme": "time_gate",
+      "unlockAfter": "tg_great_blaze",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 36
+      },
+      "featuredDrops": [
+        "时空碎片结晶"
+      ],
+      "bossId": "boss_nilvas_demon",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:2",
+            "mob_scar_rat:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_nilvas_demon:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tg_kartel_birth",
+      "region": "time_gate",
+      "regionCn": "时隙之门",
+      "name": "黑栓军之初",
+      "recommendedLevel": [
+        76,
+        77
+      ],
+      "firstClearExp": 275000000,
+      "repeatExp": 85000000,
+      "goldReward": 178000,
+      "theme": "time_gate",
+      "unlockAfter": "tg_epidemic",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 38
+      },
+      "featuredDrops": [
+        "昔日砂漠左轮"
+      ],
+      "bossId": "boss_enzo_sipo",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_enzo_sipo:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tg_black_crusade",
+      "region": "time_gate",
+      "regionCn": "时隙之门",
+      "name": "暮色圣战",
+      "recommendedLevel": [
+        77,
+        78
+      ],
+      "firstClearExp": 285000000,
+      "repeatExp": 88000000,
+      "goldReward": 184000,
+      "theme": "time_gate",
+      "unlockAfter": "tg_kartel_birth",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 40
+      },
+      "featuredDrops": [
+        "誓约者圣战徽章"
+      ],
+      "bossId": "boss_nilvas_demon",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_nilvas_demon:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tg_confidential_area",
+      "region": "time_gate",
+      "regionCn": "时隙之门",
+      "name": "封禁地库",
+      "recommendedLevel": [
+        77,
+        79
+      ],
+      "firstClearExp": 290000000,
+      "repeatExp": 90000000,
+      "goldReward": 188000,
+      "theme": "time_gate",
+      "unlockAfter": "tg_black_crusade",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 44,
+        "hellInvitations": 40
+      },
+      "featuredDrops": [],
+      "bossId": "boss_mecha_tau",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:1",
+            "mob_time_wraith:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_mecha_tau:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tg_old_screaming",
+      "region": "time_gate",
+      "regionCn": "时隙之门",
+      "name": "旧日哀钟",
+      "recommendedLevel": [
+        78,
+        79
+      ],
+      "firstClearExp": 295000000,
+      "repeatExp": 92000000,
+      "goldReward": 195000,
+      "theme": "time_gate",
+      "unlockAfter": "tg_confidential_area",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 42
+      },
+      "featuredDrops": [
+        "白锋四剑客昔日残影"
+      ],
+      "bossId": "boss_suju_grandmaster",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_suju_grandmaster:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tg_winter_chill",
+      "region": "time_gate",
+      "regionCn": "时隙之门",
+      "name": "凝冬关",
+      "recommendedLevel": [
+        79,
+        80
+      ],
+      "firstClearExp": 300000000,
+      "repeatExp": 95000000,
+      "goldReward": 200000,
+      "theme": "snow_palace",
+      "unlockAfter": "tg_old_screaming",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 42
+      },
+      "featuredDrops": [
+        "少年皑牙寒晶"
+      ],
+      "bossId": "boss_skasa_dragon",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_skasa_dragon:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tg_awakening_mystery",
+      "region": "time_gate",
+      "regionCn": "时隙之门",
+      "name": "琴声尽头 (吟游诗人雅弦)",
+      "recommendedLevel": [
+        79,
+        80
+      ],
+      "firstClearExp": 310000000,
+      "repeatExp": 98000000,
+      "goldReward": 215000,
+      "theme": "time_gate",
+      "unlockAfter": "tg_winter_chill",
+      "milestoneTag": "iris_defeated",
+      "clearMaterials": {
+        "hellInvitations": 48,
+        "powerfulEnergies": 32
+      },
+      "featuredDrops": [
+        "熔湾工业基地解锁"
+      ],
+      "bossId": "boss_iris_fortune",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:1"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_iris_fortune:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ps_kore",
+      "region": "power_station",
+      "regionCn": "熔湾电站群",
+      "name": "砂轮发电站",
+      "recommendedLevel": [
+        80,
+        82
+      ],
+      "firstClearExp": 620000000,
+      "repeatExp": 180000000,
+      "goldReward": 225000,
+      "theme": "power_station",
+      "unlockAfter": "tg_awakening_mystery",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 45
+      },
+      "featuredDrops": [
+        "85级深渊毕业史诗池"
+      ],
+      "bossId": "mob_power_sentinel",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2",
+            "mob_kartel_biker:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ps_furtz",
+      "region": "power_station",
+      "regionCn": "熔湾电站群",
+      "name": "苍焰发电站",
+      "recommendedLevel": [
+        81,
+        83
+      ],
+      "firstClearExp": 650000000,
+      "repeatExp": 195000000,
+      "goldReward": 238000,
+      "theme": "power_station",
+      "unlockAfter": "ps_kore",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 48
+      },
+      "featuredDrops": [
+        "85级疾战/四象/幽魂深渊池"
+      ],
+      "bossId": "boss_gt_spark",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_gt_spark:1",
+            "mob_power_sentinel:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ps_trombe",
+      "region": "power_station",
+      "regionCn": "熔湾电站群",
+      "name": "弧光发电站",
+      "recommendedLevel": [
+        82,
+        84
+      ],
+      "firstClearExp": 680000000,
+      "repeatExp": 210000000,
+      "goldReward": 250000,
+      "theme": "power_station",
+      "unlockAfter": "ps_furtz",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 50
+      },
+      "featuredDrops": [
+        "魔刹石搬砖圣地"
+      ],
+      "bossId": "boss_mecha_tau",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_mecha_tau:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ps_grandine",
+      "region": "power_station",
+      "regionCn": "熔湾电站群",
+      "name": "赤核发电站 (85级深渊)",
+      "recommendedLevel": [
+        83,
+        85
+      ],
+      "firstClearExp": 730000000,
+      "repeatExp": 240000000,
+      "goldReward": 320000,
+      "theme": "power_station",
+      "unlockAfter": "ps_trombe",
+      "milestoneTag": "grandine_cleared",
+      "clearMaterials": {
+        "hellInvitations": 60
+      },
+      "featuredDrops": [
+        "弧月/大空痕/疾战/四象85深渊",
+        "空镜守门人极品卡"
+      ],
+      "bossId": "boss_ferman_grandine",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2",
+            "mob_kartel_biker:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:1"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ferman_grandine:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ta_true_noire_ferra",
+      "region": "true_ancient",
+      "regionCn": "古迹深层",
+      "name": "古银槲地宫 (银槲套)",
+      "recommendedLevel": [
+        78,
+        85
+      ],
+      "firstClearExp": 180000000,
+      "repeatExp": 80000000,
+      "goldReward": 260000,
+      "theme": "ancient_ruin",
+      "unlockAfter": "tg_awakening_mystery",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "trueAncientStones": 15,
+        "powerfulEnergies": 30
+      },
+      "featuredDrops": [
+        "格拉西亚银槲套兑换"
+      ],
+      "bossId": "boss_true_noire_delezie",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "elite_guardian_milia:1"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_true_noire_delezie:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ta_ghost_train",
+      "region": "true_ancient",
+      "regionCn": "古迹深层",
+      "name": "雾中幽车深层 (沉钟巨灵)",
+      "recommendedLevel": [
+        80,
+        85
+      ],
+      "firstClearExp": 200000000,
+      "repeatExp": 90000000,
+      "goldReward": 280000,
+      "theme": "oceanic_train",
+      "unlockAfter": "ta_true_noire_ferra",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "trueAncientStones": 15,
+        "bossCatalysts": 3
+      },
+      "featuredDrops": [
+        "海神护腿传说材料"
+      ],
+      "bossId": "boss_ghost_train_floo",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_power_sentinel:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ghost_train_floo:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ta_reshpon_delezie",
+      "region": "true_ancient",
+      "regionCn": "古迹深层",
+      "name": "瘟风村 (芜疫的幻影)",
+      "recommendedLevel": [
+        82,
+        85
+      ],
+      "firstClearExp": 240000000,
+      "repeatExp": 110000000,
+      "goldReward": 320000,
+      "theme": "ancient_cavern",
+      "unlockAfter": "ta_ghost_train",
+      "milestoneTag": "delezie_defeated",
+      "clearMaterials": {
+        "trueAncientStones": 20
+      },
+      "featuredDrops": [
+        "释魂之真灵武器",
+        "芜疫全属强+20宝珠"
+      ],
+      "bossId": "boss_delezie_phantom",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_delezie_phantom:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov_goblin_kingdom",
+      "region": "otherverse",
+      "regionCn": "裂隙六境",
+      "name": "裂隙·绿巢王国 (单人机关)",
+      "recommendedLevel": [
+        70,
+        85
+      ],
+      "firstClearExp": 110000000,
+      "repeatExp": 55000000,
+      "goldReward": 180000,
+      "theme": "otherverse_rift",
+      "unlockAfter": "oc_kartel_hq",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "interdimensionalFragments": 30
+      },
+      "featuredDrops": [
+        "勇者9件套定向兑换"
+      ],
+      "bossId": "boss_ov_goblin_king",
+      "puzzleObjective": {
+        "name": "单人喂食哥布林爆破机器 (含次元复位手轮)",
+        "switches": [
+          {
+            "id": "sw_a",
+            "x": 420,
+            "y": 320,
+            "label": "东侧引爆开关"
+          },
+          {
+            "id": "sw_b",
+            "x": 860,
+            "y": 440,
+            "label": "西侧能源核心"
+          }
+        ],
+        "resetWheel": {
+          "x": 200,
+          "y": 390,
+          "label": "次元复位手轮 (F1)"
+        },
+        "windowSec": 12
+      },
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "elite_goblin_captain:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "elite_goblin_captain:2"
+          ],
+          "fairyType": "wind_speed"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ov_goblin_king:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov_rangellus_dogs",
+      "region": "otherverse",
+      "regionCn": "裂隙六境",
+      "name": "裂隙·督军的鹰犬",
+      "recommendedLevel": [
+        70,
+        85
+      ],
+      "firstClearExp": 115000000,
+      "repeatExp": 58000000,
+      "goldReward": 185000,
+      "theme": "otherverse_rift",
+      "unlockAfter": "ov_goblin_kingdom",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "interdimensionalFragments": 30
+      },
+      "featuredDrops": [
+        "厉鬼锁魂/神怒尼尔9"
+      ],
+      "bossId": "boss_ov_ranger_mikaela",
+      "puzzleObjective": {
+        "name": "单人拆解地雷引信双点 (含次元复位手轮)",
+        "switches": [
+          {
+            "id": "sw_a",
+            "x": 440,
+            "y": 310,
+            "label": "左雷区引信"
+          },
+          {
+            "id": "sw_b",
+            "x": 840,
+            "y": 430,
+            "label": "右雷区引信"
+          }
+        ],
+        "resetWheel": {
+          "x": 200,
+          "y": 390,
+          "label": "次元复位手轮 (F1)"
+        },
+        "windowSec": 12
+      },
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_trooper:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_kartel_biker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ov_ranger_mikaela:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov_castle_nebula",
+      "region": "otherverse",
+      "regionCn": "裂隙六境",
+      "name": "裂隙·游移城垣",
+      "recommendedLevel": [
+        72,
+        85
+      ],
+      "firstClearExp": 120000000,
+      "repeatExp": 60000000,
+      "goldReward": 190000,
+      "theme": "otherverse_rift",
+      "unlockAfter": "ov_rangellus_dogs",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "interdimensionalFragments": 32
+      },
+      "featuredDrops": [
+        "诱饵木偶破矛机制"
+      ],
+      "bossId": "boss_ov_lizard_king",
+      "puzzleObjective": {
+        "name": "单人诱饵木偶插矛双阵 (含次元复位手轮)",
+        "switches": [
+          {
+            "id": "sw_a",
+            "x": 460,
+            "y": 330,
+            "label": "诱饵木偶阵 A"
+          },
+          {
+            "id": "sw_b",
+            "x": 820,
+            "y": 420,
+            "label": "卡莫纳破盾阵 B"
+          }
+        ],
+        "resetWheel": {
+          "x": 200,
+          "y": 390,
+          "label": "次元复位手轮 (F1)"
+        },
+        "windowSec": 12
+      },
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:2",
+            "mob_stone_golem:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ov_lizard_king:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov_void_rift",
+      "region": "otherverse",
+      "regionCn": "裂隙六境",
+      "name": "裂隙·空镜之境 (记忆符文)",
+      "recommendedLevel": [
+        74,
+        85
+      ],
+      "firstClearExp": 130000000,
+      "repeatExp": 65000000,
+      "goldReward": 205000,
+      "theme": "otherverse_rift",
+      "unlockAfter": "ov_castle_nebula",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "interdimensionalFragments": 35
+      },
+      "featuredDrops": [
+        "七弦/寒影回响/无限元素9"
+      ],
+      "bossId": "boss_ov_nebula",
+      "puzzleObjective": {
+        "name": "空镜之境 · 8秒四色记忆序列踩格 (红→蓝→黄→紫 · 含次元复位手轮)",
+        "switches": [
+          {
+            "id": "sw_red",
+            "x": 270,
+            "y": 340,
+            "label": "①红记忆格"
+          },
+          {
+            "id": "sw_blue",
+            "x": 400,
+            "y": 390,
+            "label": "②蓝记忆格"
+          },
+          {
+            "id": "sw_yellow",
+            "x": 530,
+            "y": 340,
+            "label": "③黄记忆格"
+          },
+          {
+            "id": "sw_purple",
+            "x": 660,
+            "y": 390,
+            "label": "④紫记忆格"
+          }
+        ],
+        "resetWheel": {
+          "x": 200,
+          "y": 390,
+          "label": "次元复位手轮 (F1)"
+        },
+        "windowSec": 8
+      },
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:2"
+          ],
+          "fairyType": "ice_cd"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ov_nebula:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov_dark_side",
+      "region": "otherverse",
+      "regionCn": "裂隙六境",
+      "name": "裂隙·焦黑旷野 (混沌君墨萨)",
+      "recommendedLevel": [
+        76,
+        85
+      ],
+      "firstClearExp": 140000000,
+      "repeatExp": 70000000,
+      "goldReward": 220000,
+      "theme": "otherverse_rift",
+      "unlockAfter": "ov_void_rift",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "interdimensionalFragments": 38
+      },
+      "featuredDrops": [
+        "沸血旧梦/奔雷劲9"
+      ],
+      "bossId": "boss_ov_ozma",
+      "puzzleObjective": {
+        "name": "单人斩碎里世界心魔柱 (含次元复位手轮)",
+        "switches": [
+          {
+            "id": "sw_a",
+            "x": 460,
+            "y": 340,
+            "label": "左心魔柱"
+          },
+          {
+            "id": "sw_b",
+            "x": 840,
+            "y": 410,
+            "label": "右心魔柱"
+          }
+        ],
+        "resetWheel": {
+          "x": 200,
+          "y": 390,
+          "label": "次元复位手轮 (F1)"
+        },
+        "windowSec": 12
+      },
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_time_wraith:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "boss_nilvas_demon:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ov_ozma:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov_bakal_castle",
+      "region": "otherverse",
+      "regionCn": "裂隙六境",
+      "name": "裂隙·阿铎兰之城 (暴龙王)",
+      "recommendedLevel": [
+        78,
+        85
+      ],
+      "firstClearExp": 155000000,
+      "repeatExp": 78000000,
+      "goldReward": 245000,
+      "theme": "otherverse_rift",
+      "unlockAfter": "ov_dark_side",
+      "milestoneTag": "bakal_ov_cleared",
+      "clearMaterials": {
+        "interdimensionalFragments": 45
+      },
+      "featuredDrops": [
+        "全职业裂隙9件套毕业"
+      ],
+      "bossId": "boss_ov_bakal_dragon",
+      "puzzleObjective": {
+        "name": "单人击碎双色龙晶破盾 (含次元复位手轮)",
+        "switches": [
+          {
+            "id": "sw_a",
+            "x": 450,
+            "y": 310,
+            "label": "炎之龙晶"
+          },
+          {
+            "id": "sw_b",
+            "x": 850,
+            "y": 430,
+            "label": "冰之龙晶"
+          }
+        ],
+        "resetWheel": {
+          "x": 200,
+          "y": 390,
+          "label": "次元复位手轮 (F1)"
+        },
+        "windowSec": 12
+      },
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ov_bakal_dragon:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

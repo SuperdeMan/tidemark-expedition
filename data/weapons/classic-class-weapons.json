@@ -1,0 +1,1362 @@
+{
+  "weapons": [
+    {
+      "id": "epic_wpn_bates_glove_55",
+      "canonicalItemId": 248881851,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "枫伯爵的决斗拳套",
+      "weaponTypeCode": "100",
+      "weaponSubType": "boxing_glove",
+      "weaponSubTypeCn": "拳套",
+      "rarity": "epic",
+      "levelReq": 55,
+      "baseStats": {
+        "physAtk": 910,
+        "magAtk": 720,
+        "indepAtk": 620,
+        "str": 78,
+        "int": 25,
+        "physCritPct": 6,
+        "magCritPct": 0
+      },
+      "speedTierCn": "极快",
+      "attackSpeedPct": 12,
+      "castSpeedPct": 0,
+      "physCdPct": -10,
+      "physMpPct": -10,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 4,
+      "hitstunBonusPct": 5,
+      "poiseFactor": 1.12,
+      "yRangeBonusPct": 6,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 22,
+        "skillAttackMultipliers": [
+          0.18
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 18,
+            "element": "fire",
+            "label": "武魁炽炎拳劲 18% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "striker_glove",
+        "bladeColor": "#FF7A2F",
+        "hiltColor": "#401818",
+        "trailColor": "#FFB44C",
+        "lengthPx": 30
+      },
+      "summary": "破阵拳师专精拳套：物理技能冷却 -10%、高攻速高削韧，攻击附带 18% 火属性白字拳劲。"
+    },
+    {
+      "id": "epic_wpn_nen_knuckle_85",
+      "canonicalItemId": 120737156,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "灵息星群",
+      "weaponTypeCode": "70",
+      "weaponSubType": "knuckle",
+      "weaponSubTypeCn": "手套",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 820,
+        "magAtk": 1120,
+        "indepAtk": 640,
+        "str": 40,
+        "int": 95,
+        "physCritPct": 2,
+        "magCritPct": 10
+      },
+      "speedTierCn": "极快",
+      "attackSpeedPct": 10,
+      "castSpeedPct": 12,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": -8,
+      "magMpPct": -8,
+      "baseHitstopTicks": 3,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 1,
+      "yRangeBonusPct": 8,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "lightDamageBonus": 28,
+        "skillAttackMultipliers": [
+          0.22
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 20,
+            "element": "light",
+            "label": "灵息星河 20% 光白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "striker_glove",
+        "bladeColor": "#7DF9FF",
+        "hiltColor": "#2C4A66",
+        "trailColor": "#C4FAFF",
+        "lengthPx": 28
+      },
+      "summary": "御气师毕业手套：高魔攻光强 +28、魔法冷却 -8%，附带 20% 光属性白字。"
+    },
+    {
+      "id": "epic_wpn_brawler_claw_85",
+      "canonicalItemId": 15518155,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "千毒宗师暗影爪",
+      "weaponTypeCode": "90",
+      "weaponSubType": "claw",
+      "weaponSubTypeCn": "爪",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 980,
+        "magAtk": 980,
+        "indepAtk": 660,
+        "str": 76,
+        "int": 76,
+        "physCritPct": 8,
+        "magCritPct": 8
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 8,
+      "castSpeedPct": 6,
+      "physCdPct": -5,
+      "physMpPct": -5,
+      "magCdPct": -5,
+      "magMpPct": -5,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 6,
+      "poiseFactor": 1.08,
+      "yRangeBonusPct": 5,
+      "innateElement": "dark",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "darkDamageBonus": 24,
+        "bleedProcChance": 0.4,
+        "skillAttackMultipliers": [
+          0.24
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 18,
+            "element": "dark",
+            "label": "万毒噬心 18% 暗白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "striker_glove",
+        "bladeColor": "#B55CFF",
+        "hiltColor": "#2B1836",
+        "trailColor": "#7EFF70",
+        "lengthPx": 34
+      },
+      "summary": "毒拳客蚀心拳王专精爪：物魔双修高独立、暗强 +24，高概率触发出血中毒与 18% 暗白字。"
+    },
+    {
+      "id": "epic_wpn_grappler_gauntlet_85",
+      "canonicalItemId": 168721347,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "未完工的星轨臂铠",
+      "weaponTypeCode": "80",
+      "weaponSubType": "gauntlet",
+      "weaponSubTypeCn": "臂铠",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1140,
+        "magAtk": 740,
+        "indepAtk": 670,
+        "str": 98,
+        "int": 25,
+        "physCritPct": 6,
+        "magCritPct": 0
+      },
+      "speedTierCn": "缓慢",
+      "attackSpeedPct": -5,
+      "castSpeedPct": 0,
+      "physCdPct": 5,
+      "physMpPct": 5,
+      "magCdPct": 5,
+      "magMpPct": 5,
+      "baseHitstopTicks": 7,
+      "hitstunBonusPct": 12,
+      "poiseFactor": 1.25,
+      "yRangeBonusPct": 8,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 20,
+        "skillAttackMultipliers": [
+          0.26
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "inherit",
+            "label": "暴风抓轰炮 22% 白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "striker_glove",
+        "bladeColor": "#FFAE38",
+        "hiltColor": "#452C16",
+        "trailColor": "#FFE08A",
+        "lengthPx": 36
+      },
+      "summary": "摔技家极致削韧臂铠：极高物攻独立与 1.25× 削韧，技攻 +26% 并附加 22% 白字。"
+    },
+    {
+      "id": "epic_wpn_ranger_fate_55",
+      "canonicalItemId": 228664039,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "游枪客的宿命",
+      "weaponTypeCode": "130",
+      "weaponSubType": "revolver",
+      "weaponSubTypeCn": "左轮枪",
+      "rarity": "epic",
+      "levelReq": 55,
+      "baseStats": {
+        "physAtk": 945,
+        "magAtk": 780,
+        "indepAtk": 610,
+        "str": 72,
+        "int": 30,
+        "physCritPct": 12,
+        "magCritPct": 4
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 8,
+      "castSpeedPct": 4,
+      "physCdPct": -5,
+      "physMpPct": -5,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 4,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 1,
+      "yRangeBonusPct": 10,
+      "innateElement": null,
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "skillAttackMultipliers": [
+          0.22
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "inherit",
+            "label": "银芯弹贯通附加 22% 白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "ranger_revolver",
+        "bladeColor": "#DDE6F0",
+        "hiltColor": "#5E3A24",
+        "trailColor": "#FFE066",
+        "lengthPx": 38
+      },
+      "summary": "经典高暴左轮枪：物理暴击 +12%、技攻 +22%，射术命中附加 22% 贯通白字。"
+    },
+    {
+      "id": "epic_wpn_launcher_cannon_85",
+      "canonicalItemId": 215606690,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "雷台重装手炮",
+      "weaponTypeCode": "160",
+      "weaponSubType": "hand_cannon",
+      "weaponSubTypeCn": "手炮",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1180,
+        "magAtk": 760,
+        "indepAtk": 650,
+        "str": 96,
+        "int": 30,
+        "physCritPct": 7,
+        "magCritPct": 0
+      },
+      "speedTierCn": "极慢",
+      "attackSpeedPct": -8,
+      "castSpeedPct": 0,
+      "physCdPct": 5,
+      "physMpPct": 10,
+      "magCdPct": 5,
+      "magMpPct": 5,
+      "baseHitstopTicks": 7,
+      "hitstunBonusPct": 10,
+      "poiseFactor": 1.24,
+      "yRangeBonusPct": 18,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 26,
+        "lightDamageBonus": 26,
+        "skillAttackMultipliers": [
+          0.28
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 20,
+            "element": "fire",
+            "label": "量子核爆 20% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "ranger_revolver",
+        "bladeColor": "#FF6A2B",
+        "hiltColor": "#333A47",
+        "trailColor": "#FFB04D",
+        "lengthPx": 56
+      },
+      "summary": "重炮手重火器手炮：超高物攻与火光双强 +26，技攻 +28% 附加 20% 爆炸白字。"
+    },
+    {
+      "id": "epic_wpn_mechanic_autogun_85",
+      "canonicalItemId": 86471287,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "蜂群矩阵自动手枪",
+      "weaponTypeCode": "140",
+      "weaponSubType": "auto_gun",
+      "weaponSubTypeCn": "自动手枪",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 820,
+        "magAtk": 1110,
+        "indepAtk": 640,
+        "str": 30,
+        "int": 94,
+        "physCritPct": 4,
+        "magCritPct": 10
+      },
+      "speedTierCn": "极快",
+      "attackSpeedPct": 12,
+      "castSpeedPct": 10,
+      "physCdPct": -5,
+      "physMpPct": -5,
+      "magCdPct": -10,
+      "magMpPct": -8,
+      "baseHitstopTicks": 3,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 0.96,
+      "yRangeBonusPct": 12,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 24,
+        "skillAttackMultipliers": [
+          0.24
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "fire",
+            "label": "自爆机械群 22% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "ranger_revolver",
+        "bladeColor": "#66E0FF",
+        "hiltColor": "#283340",
+        "trailColor": "#FF8C42",
+        "lengthPx": 34
+      },
+      "summary": "机巧师极速自动手枪：魔法冷却 -10%、火强 +24，引爆机器人附加 22% 火属性白字。"
+    },
+    {
+      "id": "epic_wpn_spitfire_bowgun_85",
+      "canonicalItemId": 21069773,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "将军超负荷手弩",
+      "weaponTypeCode": "170",
+      "weaponSubType": "bowgun",
+      "weaponSubTypeCn": "手弩",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 990,
+        "magAtk": 990,
+        "indepAtk": 645,
+        "str": 80,
+        "int": 80,
+        "physCritPct": 10,
+        "magCritPct": 10
+      },
+      "speedTierCn": "极快",
+      "attackSpeedPct": 10,
+      "castSpeedPct": 8,
+      "physCdPct": -6,
+      "physMpPct": -5,
+      "magCdPct": -6,
+      "magMpPct": -5,
+      "baseHitstopTicks": 4,
+      "hitstunBonusPct": 4,
+      "poiseFactor": 1.04,
+      "yRangeBonusPct": 14,
+      "innateElement": "ice",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "iceDamageBonus": 24,
+        "electrocuteProcChance": 0.35,
+        "skillAttackMultipliers": [
+          0.25
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 20,
+            "element": "ice",
+            "label": "极冰爆弹 20% 冰白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "ranger_revolver",
+        "bladeColor": "#7CE8FF",
+        "hiltColor": "#2B384A",
+        "trailColor": "#99F2FF",
+        "lengthPx": 42
+      },
+      "summary": "爆弹手双修手弩：冰强 +24、冷却 -6%、高感电与 20% 冰属性附加伤害。"
+    },
+    {
+      "id": "epic_wpn_forbidden_staff_55",
+      "canonicalItemId": 200720622,
+      "canonicalMappingMode": "exact",
+      "name": "禁书库残卷",
+      "weaponTypeCode": "183",
+      "weaponSubType": "staff",
+      "weaponSubTypeCn": "法杖",
+      "rarity": "epic",
+      "levelReq": 55,
+      "baseStats": {
+        "physAtk": 710,
+        "magAtk": 1160,
+        "indepAtk": 640,
+        "str": 20,
+        "int": 108,
+        "physCritPct": 0,
+        "magCritPct": 10
+      },
+      "speedTierCn": "缓慢",
+      "attackSpeedPct": -4,
+      "castSpeedPct": 14,
+      "physCdPct": 5,
+      "physMpPct": 5,
+      "magCdPct": -8,
+      "magMpPct": -5,
+      "baseHitstopTicks": 4,
+      "hitstunBonusPct": 5,
+      "poiseFactor": 1.05,
+      "yRangeBonusPct": 14,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 18,
+        "iceDamageBonus": 18,
+        "lightDamageBonus": 18,
+        "darkDamageBonus": 18,
+        "skillAttackMultipliers": [
+          0.24
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 16,
+            "element": "light",
+            "label": "四元素共鸣附加 16% 光白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "elemental_staff",
+        "bladeColor": "#C47CFF",
+        "hiltColor": "#42275C",
+        "trailColor": "#94E2FF",
+        "lengthPx": 76
+      },
+      "summary": "四象术师毕业法杖：全属强 +18、魔法冷却 -8%、技攻 +24%，全元素共鸣追加 16% 光属性白字。"
+    },
+    {
+      "id": "epic_wpn_summoner_rod_85",
+      "canonicalItemId": 203950286,
+      "canonicalMappingMode": "type_reference",
+      "name": "月潮之环魔杖",
+      "weaponTypeCode": "182",
+      "weaponSubType": "rod",
+      "weaponSubTypeCn": "魔杖",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 740,
+        "magAtk": 1120,
+        "indepAtk": 640,
+        "str": 25,
+        "int": 102,
+        "physCritPct": 0,
+        "magCritPct": 11
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 6,
+      "castSpeedPct": 16,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": -8,
+      "magMpPct": -8,
+      "baseHitstopTicks": 4,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 1,
+      "yRangeBonusPct": 12,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 20,
+        "lightDamageBonus": 20,
+        "skillAttackMultipliers": [
+          0.25
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "inherit",
+            "label": "精灵王齐射 22% 白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "elemental_staff",
+        "bladeColor": "#FFE478",
+        "hiltColor": "#4A365C",
+        "trailColor": "#FFF0A8",
+        "lengthPx": 70
+      },
+      "summary": "唤灵师高速施放魔杖：施放 +16%、冷却 -8%，军团齐射附加 22% 白字。"
+    },
+    {
+      "id": "epic_wpn_bm_spear_85",
+      "canonicalItemId": 186642018,
+      "canonicalMappingMode": "type_reference",
+      "name": "星曜苍穹战矛",
+      "weaponTypeCode": "180",
+      "weaponSubType": "spear",
+      "weaponSubTypeCn": "矛",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1130,
+        "magAtk": 860,
+        "indepAtk": 645,
+        "str": 94,
+        "int": 62,
+        "physCritPct": 9,
+        "magCritPct": 6
+      },
+      "speedTierCn": "缓慢",
+      "attackSpeedPct": -4,
+      "castSpeedPct": 4,
+      "physCdPct": 4,
+      "physMpPct": 4,
+      "magCdPct": 4,
+      "magMpPct": 4,
+      "baseHitstopTicks": 6,
+      "hitstunBonusPct": 10,
+      "poiseFactor": 1.18,
+      "yRangeBonusPct": 10,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 22,
+        "skillAttackMultipliers": [
+          0.26
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "fire",
+            "label": "星纹破星击 22% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "massive_zanbato",
+        "bladeColor": "#FF8038",
+        "hiltColor": "#5E2A1E",
+        "trailColor": "#FFD466",
+        "lengthPx": 84
+      },
+      "summary": "纹战师破阵战矛：超高物攻与穿刺范围，星纹连击附加 22% 火属性白字。"
+    },
+    {
+      "id": "epic_wpn_witch_broom_85",
+      "canonicalItemId": 38883471,
+      "canonicalMappingMode": "type_reference",
+      "name": "星炉巧匠炼金扫把",
+      "weaponTypeCode": "184",
+      "weaponSubType": "broomstick",
+      "weaponSubTypeCn": "扫把",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 820,
+        "magAtk": 1050,
+        "indepAtk": 680,
+        "str": 30,
+        "int": 96,
+        "physCritPct": 4,
+        "magCritPct": 11
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 6,
+      "castSpeedPct": 14,
+      "physCdPct": -5,
+      "physMpPct": -5,
+      "magCdPct": -8,
+      "magMpPct": -8,
+      "baseHitstopTicks": 4,
+      "hitstunBonusPct": 4,
+      "poiseFactor": 1.04,
+      "yRangeBonusPct": 12,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 22,
+        "iceDamageBonus": 22,
+        "skillAttackMultipliers": [
+          0.26
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 20,
+            "element": "fire",
+            "label": "大成功炉灶 20% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "elemental_staff",
+        "bladeColor": "#FF94C2",
+        "hiltColor": "#5E3A24",
+        "trailColor": "#FFD470",
+        "lengthPx": 74
+      },
+      "summary": "炉术学者超高独立扫把：炉灶/钻孔车大成功技攻 +26% 并附加 20% 爆炎白字。"
+    },
+    {
+      "id": "epic_wpn_heavenly_totem_55",
+      "canonicalItemId": 254265957,
+      "canonicalMappingMode": "exact",
+      "name": "苍穹悲悯",
+      "weaponTypeCode": "192",
+      "weaponSubType": "totem",
+      "weaponSubTypeCn": "图腾",
+      "rarity": "epic",
+      "levelReq": 55,
+      "baseStats": {
+        "physAtk": 1015,
+        "magAtk": 820,
+        "indepAtk": 630,
+        "str": 88,
+        "int": 45,
+        "physCritPct": 7,
+        "magCritPct": 2
+      },
+      "speedTierCn": "普通",
+      "attackSpeedPct": 6,
+      "castSpeedPct": 0,
+      "physCdPct": -5,
+      "physMpPct": 0,
+      "magCdPct": 5,
+      "magMpPct": 5,
+      "baseHitstopTicks": 6,
+      "hitstunBonusPct": 10,
+      "poiseFactor": 1.18,
+      "yRangeBonusPct": 4,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "lightDamageBonus": 24,
+        "electrocuteProcChance": 0.25,
+        "skillAttackMultipliers": [
+          0.2
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 20,
+            "element": "light",
+            "label": "神圣拳意驱动 20% 光白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "monk_totem",
+        "bladeColor": "#FFE078",
+        "hiltColor": "#594126",
+        "trailColor": "#FFF0A8",
+        "lengthPx": 68
+      },
+      "summary": "圣拳插地专精图腾：极高削韧与光属强 +24，幻影连打附加 20% 神圣光属性白字。"
+    },
+    {
+      "id": "epic_wpn_crusader_cross_85",
+      "canonicalItemId": 88784945,
+      "canonicalMappingMode": "type_reference",
+      "name": "圣坛先知天启十字架",
+      "weaponTypeCode": "190",
+      "weaponSubType": "cross",
+      "weaponSubTypeCn": "十字架",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 880,
+        "magAtk": 1040,
+        "indepAtk": 685,
+        "str": 65,
+        "int": 96,
+        "physCritPct": 4,
+        "magCritPct": 10
+      },
+      "speedTierCn": "普通",
+      "attackSpeedPct": 2,
+      "castSpeedPct": 12,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": -8,
+      "magMpPct": -6,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 6,
+      "poiseFactor": 1.12,
+      "yRangeBonusPct": 10,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "lightDamageBonus": 30,
+        "skillAttackMultipliers": [
+          0.26
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 20,
+            "element": "light",
+            "label": "圣光审判 20% 光白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "monk_totem",
+        "bladeColor": "#FFF0A8",
+        "hiltColor": "#755829",
+        "trailColor": "#FFE45E",
+        "lengthPx": 72
+      },
+      "summary": "晨辉骑士审判/祝福双修十字架：超高独立与光强 +30，附带 20% 神圣光白字。"
+    },
+    {
+      "id": "epic_wpn_exorcist_axe_85",
+      "canonicalItemId": 62827907,
+      "canonicalMappingMode": "type_reference",
+      "name": "烛龙焚空斧",
+      "weaponTypeCode": "194",
+      "weaponSubType": "battle_axe",
+      "weaponSubTypeCn": "战斧",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1220,
+        "magAtk": 780,
+        "indepAtk": 650,
+        "str": 105,
+        "int": 45,
+        "physCritPct": 6,
+        "magCritPct": 2
+      },
+      "speedTierCn": "极慢",
+      "attackSpeedPct": -10,
+      "castSpeedPct": 0,
+      "physCdPct": 10,
+      "physMpPct": 10,
+      "magCdPct": 10,
+      "magMpPct": 10,
+      "baseHitstopTicks": 9,
+      "hitstunBonusPct": 15,
+      "poiseFactor": 1.3,
+      "yRangeBonusPct": 12,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 28,
+        "skillAttackMultipliers": [
+          0.28
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "fire",
+            "label": "炽轮 22% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "massive_zanbato",
+        "bladeColor": "#FF5A24",
+        "hiltColor": "#452418",
+        "trailColor": "#FFAE42",
+        "lengthPx": 82
+      },
+      "summary": "符斧师全游戏最高单发物攻与 1.30× 削韧战斧：火强 +28，技攻 +28% 附加 22% 火白字。"
+    },
+    {
+      "id": "epic_wpn_avenger_scythe_85",
+      "canonicalItemId": 243758488,
+      "canonicalMappingMode": "type_reference",
+      "name": "长夜不朽者混沌镰刀",
+      "weaponTypeCode": "193",
+      "weaponSubType": "scythe",
+      "weaponSubTypeCn": "镰刀",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 940,
+        "magAtk": 1120,
+        "indepAtk": 645,
+        "str": 55,
+        "int": 96,
+        "physCritPct": 8,
+        "magCritPct": 11
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 8,
+      "castSpeedPct": 8,
+      "physCdPct": -5,
+      "physMpPct": -5,
+      "magCdPct": -5,
+      "magMpPct": -5,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 4,
+      "poiseFactor": 1.06,
+      "yRangeBonusPct": 10,
+      "innateElement": "dark",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "darkDamageBonus": 32,
+        "skillAttackMultipliers": [
+          0.26
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "dark",
+            "label": "恶魔弑神 22% 暗白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "meteor_katana",
+        "bladeColor": "#A84CFF",
+        "hiltColor": "#24132E",
+        "trailColor": "#D48CFF",
+        "lengthPx": 78
+      },
+      "summary": "逐罪者魔化高速镰刀：暗强 +32、双暴 +11%，魔化连击附加 22% 暗属性白字。"
+    },
+    {
+      "id": "epic_wpn_rogue_dagger_85",
+      "canonicalItemId": 51492231,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 匕首",
+      "weaponTypeCode": "200",
+      "weaponSubType": "dagger",
+      "weaponSubTypeCn": "匕首",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 985,
+        "magAtk": 890,
+        "indepAtk": 640,
+        "str": 84,
+        "int": 45,
+        "physCritPct": 14,
+        "magCritPct": 6
+      },
+      "speedTierCn": "极快",
+      "attackSpeedPct": 16,
+      "castSpeedPct": 8,
+      "physCdPct": -10,
+      "physMpPct": -10,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 3,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 0.92,
+      "yRangeBonusPct": 2,
+      "innateElement": "dark",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "darkDamageBonus": 28,
+        "skillAttackMultipliers": [
+          0.28
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 24,
+            "element": "dark",
+            "label": "影袭匕首 24% 暗白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "balmung_light",
+        "bladeColor": "#C47AFF",
+        "hiltColor": "#1E122B",
+        "trailColor": "#E3B8FF",
+        "lengthPx": 56
+      },
+      "summary": "夜行者极速匕首：物理冷却 -10%、3刻超低顿帧、攻速 +16%，暴击附加 24% 暗白字。"
+    },
+    {
+      "id": "epic_wpn_rogue_twin_blade_85",
+      "canonicalItemId": 234082463,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 双剑",
+      "weaponTypeCode": "201",
+      "weaponSubType": "twin_blade",
+      "weaponSubTypeCn": "双剑",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1095,
+        "magAtk": 910,
+        "indepAtk": 655,
+        "str": 94,
+        "int": 40,
+        "physCritPct": 12,
+        "magCritPct": 6
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 10,
+      "castSpeedPct": 4,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 6,
+      "poiseFactor": 1.05,
+      "yRangeBonusPct": 8,
+      "innateElement": "dark",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "darkDamageBonus": 26,
+        "skillAttackMultipliers": [
+          0.3
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 26,
+            "element": "dark",
+            "label": "双剑旋舞 26% 暗白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "meteor_katana",
+        "bladeColor": "#9C66FF",
+        "hiltColor": "#261738",
+        "trailColor": "#C89EFF",
+        "lengthPx": 70
+      },
+      "summary": "暗星爆发双剑：高物攻面板与技攻 +30%，连击附加 26% 暗属性白字。"
+    },
+    {
+      "id": "epic_wpn_kunoichi_chakra_85",
+      "canonicalItemId": 202121408,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 苦无",
+      "weaponTypeCode": "205",
+      "weaponSubType": "chakra_weapon",
+      "weaponSubTypeCn": "苦无",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 890,
+        "magAtk": 1170,
+        "indepAtk": 665,
+        "str": 42,
+        "int": 106,
+        "physCritPct": 6,
+        "magCritPct": 13
+      },
+      "speedTierCn": "极快",
+      "attackSpeedPct": 10,
+      "castSpeedPct": 16,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": -8,
+      "magMpPct": -8,
+      "baseHitstopTicks": 4,
+      "hitstunBonusPct": 2,
+      "poiseFactor": 0.96,
+      "yRangeBonusPct": 12,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 42,
+        "skillAttackMultipliers": [
+          0.28
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 28,
+            "element": "fire",
+            "label": "焰术苦无 28% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "balmung_light",
+        "bladeColor": "#FF6A2B",
+        "hiltColor": "#2B110E",
+        "trailColor": "#FFD24C",
+        "lengthPx": 60
+      },
+      "summary": "炽鸦夜主专属苦无：火强 +42、施放速度 +16%、魔法冷却 -8%，焰术附加 28% 火白字。"
+    },
+    {
+      "id": "epic_wpn_lancer_lance_85",
+      "canonicalItemId": 188662835,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 长枪",
+      "weaponTypeCode": "260",
+      "weaponSubType": "long_lance",
+      "weaponSubTypeCn": "长枪",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1085,
+        "magAtk": 920,
+        "indepAtk": 655,
+        "str": 98,
+        "int": 40,
+        "physCritPct": 10,
+        "magCritPct": 6
+      },
+      "speedTierCn": "普通",
+      "attackSpeedPct": 4,
+      "castSpeedPct": 0,
+      "physCdPct": -4,
+      "physMpPct": 0,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 6,
+      "hitstunBonusPct": 8,
+      "poiseFactor": 1.16,
+      "yRangeBonusPct": 14,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "lightDamageBonus": 24,
+        "skillAttackMultipliers": [
+          0.28
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 24,
+            "element": "light",
+            "label": "穿云长枪 24% 光白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "massive_zanbato",
+        "bladeColor": "#FFE066",
+        "hiltColor": "#3B2E1E",
+        "trailColor": "#FFF3B0",
+        "lengthPx": 86
+      },
+      "summary": "长兵使超远刺击长枪：X/Y 范围强化 +14%、1.16× 削韧并附加 24% 光属性白字。"
+    },
+    {
+      "id": "epic_wpn_vanguard_halberd_85",
+      "canonicalItemId": 110110492,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 战戟",
+      "weaponTypeCode": "261",
+      "weaponSubType": "halberd",
+      "weaponSubTypeCn": "战戟",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1225,
+        "magAtk": 880,
+        "indepAtk": 685,
+        "str": 116,
+        "int": 35,
+        "physCritPct": 9,
+        "magCritPct": 5
+      },
+      "speedTierCn": "缓慢",
+      "attackSpeedPct": -8,
+      "castSpeedPct": -4,
+      "physCdPct": 8,
+      "physMpPct": 8,
+      "magCdPct": 8,
+      "magMpPct": 8,
+      "baseHitstopTicks": 9,
+      "hitstunBonusPct": 16,
+      "poiseFactor": 1.32,
+      "yRangeBonusPct": 16,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 30,
+        "skillAttackMultipliers": [
+          0.32
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 28,
+            "element": "fire",
+            "label": "镇关战戟 28% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "massive_zanbato",
+        "bladeColor": "#FF4530",
+        "hiltColor": "#2B1816",
+        "trailColor": "#FF9A42",
+        "lengthPx": 90
+      },
+      "summary": "陷阵戟士终极镇关战戟：9 刻厚重卡肉、全游顶峰 1.32× 削韧，技攻 +32% 附加 28% 火白字。"
+    },
+    {
+      "id": "epic_wpn_fighter_tonfa_85",
+      "canonicalItemId": 167559732,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 东方棍",
+      "weaponTypeCode": "120",
+      "weaponSubType": "tonfa",
+      "weaponSubTypeCn": "东方棍",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 940,
+        "magAtk": 1040,
+        "indepAtk": 653,
+        "str": 70,
+        "int": 82,
+        "physCritPct": 6,
+        "magCritPct": 8
+      },
+      "speedTierCn": "普通",
+      "attackSpeedPct": 2,
+      "castSpeedPct": 6,
+      "physCdPct": -5,
+      "physMpPct": -5,
+      "magCdPct": -5,
+      "magMpPct": -5,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 6,
+      "poiseFactor": 1.1,
+      "yRangeBonusPct": 8,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "lightDamageBonus": 22,
+        "skillAttackMultipliers": [
+          0.24
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 20,
+            "element": "light",
+            "label": "旋棍破邪 20% 光白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "striker_glove",
+        "bladeColor": "#7DF9FF",
+        "hiltColor": "#46311F",
+        "trailColor": "#C4FAFF",
+        "lengthPx": 42
+      },
+      "summary": "攻防均衡、双系 CD -5%、1.10× 削韧并附加 20% 光白字。"
+    },
+    {
+      "id": "epic_wpn_gunner_musket_85",
+      "canonicalItemId": 166504801,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 步枪",
+      "weaponTypeCode": "150",
+      "weaponSubType": "musket",
+      "weaponSubTypeCn": "步枪",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1100,
+        "magAtk": 1020,
+        "indepAtk": 640,
+        "str": 92,
+        "int": 76,
+        "physCritPct": 9,
+        "magCritPct": 6
+      },
+      "speedTierCn": "缓慢",
+      "attackSpeedPct": -5,
+      "castSpeedPct": 4,
+      "physCdPct": 5,
+      "physMpPct": 5,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 6,
+      "hitstunBonusPct": 8,
+      "poiseFactor": 1.1,
+      "yRangeBonusPct": 16,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 24,
+        "skillAttackMultipliers": [
+          0.26
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "fire",
+            "label": "穿甲狙击 22% 火白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "ranger_revolver",
+        "bladeColor": "#C7D2DE",
+        "hiltColor": "#4B3524",
+        "trailColor": "#FF9A42",
+        "lengthPx": 68
+      },
+      "summary": "超远贯穿射程 +16% Y 轴范围，技攻 +26% 附加 22% 火白字。"
+    },
+    {
+      "id": "epic_wpn_mage_pole_85",
+      "canonicalItemId": 37997268,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 棍棒",
+      "weaponTypeCode": "181",
+      "weaponSubType": "pole",
+      "weaponSubTypeCn": "棍棒",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1020,
+        "magAtk": 1020,
+        "indepAtk": 640,
+        "str": 84,
+        "int": 84,
+        "physCritPct": 8,
+        "magCritPct": 8
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 6,
+      "castSpeedPct": 6,
+      "physCdPct": -5,
+      "physMpPct": -5,
+      "magCdPct": -5,
+      "magMpPct": -5,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 5,
+      "poiseFactor": 1.05,
+      "yRangeBonusPct": 10,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "lightDamageBonus": 22,
+        "skillAttackMultipliers": [
+          0.25
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 20,
+            "element": "inherit",
+            "label": "星纹连棍 20% 白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "elemental_staff",
+        "bladeColor": "#FFE066",
+        "hiltColor": "#4C331D",
+        "trailColor": "#94E2FF",
+        "lengthPx": 72
+      },
+      "summary": "力智物魔全均衡、双系 CD -5%，星纹战技极速连段核心。"
+    },
+    {
+      "id": "epic_wpn_priest_rosary_85",
+      "canonicalItemId": 88480615,
+      "canonicalMappingMode": "exact",
+      "name": "远征长诗 - 念珠",
+      "weaponTypeCode": "191",
+      "weaponSubType": "rosary",
+      "weaponSubTypeCn": "念珠",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 840,
+        "magAtk": 1160,
+        "indepAtk": 640,
+        "str": 36,
+        "int": 108,
+        "physCritPct": 2,
+        "magCritPct": 10
+      },
+      "speedTierCn": "缓慢",
+      "attackSpeedPct": -5,
+      "castSpeedPct": 12,
+      "physCdPct": 10,
+      "physMpPct": 10,
+      "magCdPct": 5,
+      "magMpPct": 5,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 4,
+      "poiseFactor": 1.05,
+      "yRangeBonusPct": 14,
+      "innateElement": "light",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "lightDamageBonus": 30,
+        "skillAttackMultipliers": [
+          0.26
+        ],
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 22,
+            "element": "light",
+            "label": "式神落雷 22% 光白字"
+          }
+        ]
+      },
+      "visual": {
+        "style": "elemental_staff",
+        "bladeColor": "#FFE88A",
+        "hiltColor": "#5C3C22",
+        "trailColor": "#FFF6B8",
+        "lengthPx": 58
+      },
+      "summary": "法驱布阵极高魔攻、光强 +30、施放 +12%，附加 22% 光白字。"
+    }
+  ]
+}

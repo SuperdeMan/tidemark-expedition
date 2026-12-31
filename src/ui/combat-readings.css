@@ -1,0 +1,52 @@
+/* Reserve one row for changing battle effects. A new buff, hitstun or cooldown
+   must not rescale the playfield while the player is aiming. */
+.dungeon-view .combat-readings {display:flex;align-items:center;gap:6px;height:24px;min-width:0}
+.dungeon-view .battle-status-open,.dungeon-view .weapon-swap-readout {
+  display:flex;align-items:center;gap:6px;color:#e2d8c7;font:12px var(--font-ui);background:#15131bb3;
+  padding:1px 5px;height:24px;cursor:pointer;border:1px solid #554839;border-radius:2px;
+}
+.dungeon-view .battle-status-open {min-width:0;flex:1;justify-content:space-between}
+.dungeon-view .battle-status-open:hover,.dungeon-view .weapon-swap-readout:hover {border-color:#ba996a}
+.dungeon-view .battle-status-open small {font:11px var(--font-ui);white-space:nowrap;color:#d3b781}
+.dungeon-view .battle-status-open .dungeon-status-strip {display:flex;flex-wrap:nowrap;overflow:hidden;white-space:nowrap}
+.dungeon-view .battle-status-open .dungeon-status-chip {flex-shrink:0;font:11px/1.35 var(--font-ui)}
+.dungeon-view:has(.dungeon-hud-dock) [data-testid=toy-immunity-pill] {display:none}
+.dungeon-view .weapon-swap-readout kbd {color:#ffdda7;font-weight:bold}
+.dungeon-view .weapon-swap-readout:disabled {color:#bbb2a8;cursor:default}
+.dungeon-view .offbar-cooldown-strip {display:flex;align-items:center;gap:4px;min-width:0;overflow:hidden;height:24px;max-width:55%}
+.dungeon-view .offbar-cooldown-strip .world-skill-icon {position:static;height:18px;width:18px}
+.status-clear {display:inline-flex;align-items:center;gap:6px;color:#b8d8ce;font-size:12px}
+.status-clear::before {content:"";display:inline-block;height:6px;width:6px;background:#8cd7b8;transform:rotate(45deg)}
+.dungeon-view .dungeon-skills-wrap {flex-direction:row;gap:6px}
+.dungeon-view .dungeon-slot-rows {flex:1;min-width:0}
+.dungeon-view .dungeon-skills-wrap .page-switch {
+  width:66px;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:3px;gap:6px;
+  background:linear-gradient(#4b3c30,#241f23);border:1px solid #a9824b;color:#ffdf9c;
+}
+.dungeon-view .dungeon-skills-wrap .page-switch.active {color:#c0f6f3;border-color:#6fd5cd;background:linear-gradient(#264747,#17202b)}
+.dungeon-view .dungeon-skills-wrap .page-switch b {font-size:14px}
+.dungeon-view .dungeon-skills-wrap .page-switch kbd {font:bold 12px var(--font-mono);padding:2px 6px;min-width:25px;border:1px solid currentColor;border-radius:3px}
+.dungeon-view .dungeon-skills-wrap .page-switch small {font-size:10px}
+.dungeon-view .dungeon-skills-wrap .page-switch:has(small+small) {gap:2px;padding-block:1px}
+.dungeon-view .dungeon-center-col>.basic-bar {justify-content:flex-start}
+.dungeon-view .dungeon-center-col>.basic-bar button {font-size:11px;padding:2px 5px}
+.dungeon-view .dungeon-supplies-row .tide-btn[data-urgent=true] {border-color:#ff704f;color:#fff6bb;box-shadow:0 0 7px #ff301063;background:#692124}
+.dungeon-view .run-clock {color:#ffd688;font-weight:600}
+.dungeon-view .hud-top-bar .style-telemetry {max-width:47%;min-width:0}
+.dungeon-view .style-telemetry .perf-pill {max-width:100%;flex-wrap:wrap;justify-content:flex-end;gap:4px 8px}
+.dungeon-view .perf-pill span {white-space:normal}
+.dungeon-view[data-compact=true] :is(.dungeon-center-col>.basic-bar,.lorien-basics,.slot-cmd) {display:none}
+.dungeon-view[data-compact=true] .dungeon-slot-row .skill-slot {height:36px}
+.dungeon-view[data-compact=true] .dungeon-slot-row .skill-slot .world-skill-icon {width:30px;height:30px}
+.dungeon-view[data-compact=true] .dungeon-slot-row .skill-slot:not(.slot-locked,.slot-unused) {padding-left:40px}
+.dungeon-view[data-compact=true] .dungeon-slot-row .skill-slot .slot-cd-mask {width:30px;font-size:12px}
+.dungeon-view[data-compact=true] .dungeon-center-col {gap:2px}
+.dungeon-view[data-compact=true] .dungeon-slot-row .slot-name {padding-right:12px}
+.dungeon-view[data-compact=true] .dungeon-skills-wrap .page-switch {gap:3px}
+.dungeon-view[data-compact=true] .dungeon-orb-col .orb-wrap {width:76px;height:76px}
+@media (max-width:1150px) {
+  .dungeon-view .dungeon-skills-wrap .page-switch {width:56px}
+  .dungeon-view .dungeon-status-strip {gap:3px}
+  .dungeon-view .dungeon-hud-dock {padding-inline:8px}
+  .dungeon-view .dungeon-supplies-row .tide-btn {padding:2px 4px}
+}

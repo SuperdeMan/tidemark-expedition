@@ -1,0 +1,542 @@
+{
+  "classId": "slayer_novice",
+  "classNameCn": "缚刃者 (未转职)",
+  "armorMastery": "light",
+  "baseStats": {
+    "maxHp": 680,
+    "maxMp": 460,
+    "str": 42,
+    "int": 32,
+    "physAtkBase": 46,
+    "magAtkBase": 36,
+    "indepAtkBase": 220,
+    "physCritPct": 12,
+    "magCritPct": 6,
+    "elemStats": {
+      "fire": 0,
+      "ice": 0,
+      "light": 0,
+      "dark": 0
+    },
+    "weaponMasteryBonusPct": 5
+  },
+  "skills": [
+    {
+      "id": "nv_basic_slash",
+      "canonicalRefId": "local:nv_basic_slash",
+      "name": "普通攻击",
+      "slotKey": "X",
+      "unlockLevel": 1,
+      "spCost": 0,
+      "cubeCost": 0,
+      "mpCostBase": 0,
+      "cooldownSec": 0,
+      "command": [],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": true,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": [
+        2,
+        10
+      ],
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 23,
+        "superArmorTicks": null,
+        "invulnTicks": null,
+        "dashVelocityX": 40,
+        "hits": [
+          {
+            "activeTicks": [
+              5,
+              8
+            ],
+            "hitbox": {
+              "x": [
+                8,
+                106
+              ],
+              "y": [
+                -28,
+                28
+              ],
+              "z": [
+                8,
+                92
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 175,
+            "fixedValue": 0,
+            "basePoiseDamage": 5,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 18,
+            "launch": {
+              "vx": 50,
+              "vy": 0,
+              "vz": 0
+            },
+            "statusInflict": null,
+            "vfxType": "slash_arc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nv_upper_slash",
+      "canonicalRefId": "local:nv_upper_slash",
+      "name": "上挑",
+      "slotKey": "Z",
+      "unlockLevel": 1,
+      "spCost": 15,
+      "cubeCost": 0,
+      "mpCostBase": 12,
+      "cooldownSec": 2,
+      "command": [
+        "Up",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 25,
+        "superArmorTicks": [
+          2,
+          11
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 55,
+        "hits": [
+          {
+            "activeTicks": [
+              6,
+              11
+            ],
+            "hitbox": {
+              "x": [
+                4,
+                114
+              ],
+              "y": [
+                -32,
+                32
+              ],
+              "z": [
+                0,
+                118
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 320,
+            "fixedValue": 0,
+            "basePoiseDamage": 12,
+            "hitstopMult": 1,
+            "hitstunTicks": 22,
+            "launch": {
+              "vx": 55,
+              "vy": 0,
+              "vz": 510
+            },
+            "statusInflict": null,
+            "vfxType": "upper_arc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nv_ghost_slash",
+      "canonicalRefId": "local:nv_ghost_slash",
+      "name": "幽火斩",
+      "slotKey": "A",
+      "unlockLevel": 1,
+      "spCost": 15,
+      "cubeCost": 0,
+      "mpCostBase": 18,
+      "cooldownSec": 4,
+      "command": [
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 28,
+        "superArmorTicks": null,
+        "invulnTicks": null,
+        "dashVelocityX": 35,
+        "hits": [
+          {
+            "activeTicks": [
+              8,
+              13
+            ],
+            "hitbox": {
+              "x": [
+                4,
+                150
+              ],
+              "y": [
+                -46,
+                46
+              ],
+              "z": [
+                0,
+                110
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 480,
+            "fixedValue": 0,
+            "basePoiseDamage": 14,
+            "hitstopMult": 1.1,
+            "hitstunTicks": 24,
+            "launch": {
+              "vx": 130,
+              "vy": 0,
+              "vz": 120
+            },
+            "statusInflict": {
+              "type": "curse",
+              "chance": 0.25,
+              "basePower": 0
+            },
+            "vfxType": "ghost_slash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nv_wave_wheel",
+      "canonicalRefId": "local:nv_wave_wheel",
+      "name": "裂潮斩",
+      "slotKey": "S",
+      "unlockLevel": 5,
+      "spCost": 20,
+      "cubeCost": 0,
+      "mpCostBase": 28,
+      "cooldownSec": 6.5,
+      "command": [
+        "Down",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": true,
+      "warpGrabRangePx": 110,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 36,
+        "superArmorTicks": [
+          1,
+          10
+        ],
+        "invulnTicks": [
+          6,
+          28
+        ],
+        "dashVelocityX": 30,
+        "hits": [
+          {
+            "activeTicks": [
+              6,
+              10
+            ],
+            "hitbox": {
+              "x": [
+                0,
+                110
+              ],
+              "y": [
+                -36,
+                36
+              ],
+              "z": [
+                0,
+                96
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 340,
+            "fixedValue": 0,
+            "basePoiseDamage": 20,
+            "hitstopMult": 1,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 200
+            },
+            "statusInflict": null,
+            "vfxType": "wave_wheel"
+          },
+          {
+            "activeTicks": [
+              20,
+              25
+            ],
+            "hitbox": {
+              "x": [
+                -40,
+                160
+              ],
+              "y": [
+                -64,
+                64
+              ],
+              "z": [
+                0,
+                125
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 580,
+            "fixedValue": 0,
+            "basePoiseDamage": 24,
+            "hitstopMult": 1.2,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 210,
+              "vy": 0,
+              "vz": 310
+            },
+            "statusInflict": null,
+            "vfxType": "wave_burst"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nv_triple_slash",
+      "canonicalRefId": "local:nv_triple_slash",
+      "name": "三步斩",
+      "slotKey": "D",
+      "unlockLevel": 8,
+      "spCost": 25,
+      "cubeCost": 0,
+      "mpCostBase": 26,
+      "cooldownSec": 5.5,
+      "command": [
+        "Forward",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 34,
+        "superArmorTicks": [
+          2,
+          22
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 340,
+        "hits": [
+          {
+            "activeTicks": [
+              4,
+              7
+            ],
+            "hitbox": {
+              "x": [
+                0,
+                125
+              ],
+              "y": [
+                -34,
+                34
+              ],
+              "z": [
+                0,
+                96
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 290,
+            "fixedValue": 0,
+            "basePoiseDamage": 8,
+            "hitstopMult": 0.85,
+            "hitstunTicks": 20,
+            "launch": {
+              "vx": 120,
+              "vy": 0,
+              "vz": 0
+            },
+            "statusInflict": null,
+            "vfxType": "dash_slash"
+          },
+          {
+            "activeTicks": [
+              14,
+              18
+            ],
+            "hitbox": {
+              "x": [
+                0,
+                138
+              ],
+              "y": [
+                -38,
+                38
+              ],
+              "z": [
+                0,
+                110
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 380,
+            "fixedValue": 0,
+            "basePoiseDamage": 12,
+            "hitstopMult": 1,
+            "hitstunTicks": 22,
+            "launch": {
+              "vx": 140,
+              "vy": 0,
+              "vz": 290
+            },
+            "statusInflict": null,
+            "vfxType": "upper_arc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nv_mountain_wheel",
+      "canonicalRefId": "local:nv_mountain_wheel",
+      "name": "撼岳击",
+      "slotKey": "F",
+      "unlockLevel": 10,
+      "spCost": 25,
+      "cubeCost": 0,
+      "mpCostBase": 32,
+      "cooldownSec": 6,
+      "command": [
+        "Down",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 34,
+        "superArmorTicks": [
+          2,
+          24
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 240,
+        "hits": [
+          {
+            "activeTicks": [
+              14,
+              21
+            ],
+            "hitbox": {
+              "x": [
+                -55,
+                200
+              ],
+              "y": [
+                -78,
+                78
+              ],
+              "z": [
+                0,
+                95
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 640,
+            "fixedValue": 0,
+            "basePoiseDamage": 22,
+            "hitstopMult": 1.2,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 90,
+              "vy": 0,
+              "vz": 310
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.6,
+              "basePower": 420
+            },
+            "vfxType": "blood_shockwave"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nv_kazan_circle",
+      "canonicalRefId": "local:nv_kazan_circle",
+      "name": "烬魇刀阵",
+      "slotKey": "Q",
+      "unlockLevel": 5,
+      "spCost": 20,
+      "cubeCost": 0,
+      "mpCostBase": 36,
+      "cooldownSec": 12,
+      "command": [
+        "Forward",
+        "Forward",
+        "Space"
+      ],
+      "scalingMode": "cast_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": {
+        "id": "buff_kazan",
+        "name": "烬魇之力",
+        "durationSec": 45,
+        "strBonus": 120,
+        "skillAttackPct": 12
+      },
+      "timeline": {
+        "totalTicks": 22,
+        "superArmorTicks": [
+          1,
+          16
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": []
+      }
+    }
+  ]
+}

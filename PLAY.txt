@@ -1,0 +1,25 @@
+潮痕远征 1.0.28    Windows x64 / Web    V36
+
+下载
+  项目地址 https://github.com/SuperdeMan/tidemark-expedition
+  Windows 运行 tidemark-expedition.exe，或使用离线安装包。
+  网页版在解压目录运行 node serve.mjs，然后打开 http://127.0.0.1:1423/。
+  下载和初次安装完成后，游戏无需登录或联网。
+
+第一次出发
+  选人时输入“拔刀式”可查找百兵剑士。选重炮手可以远距离攻击。
+  在城镇打开出征地图，选择松灯林。用上下键让角色和敌人的影子对齐。
+  按住 X 普攻，Z 起手，C 跳跃，方向键移动，同方向连按两次前冲。
+  空格交互。ASDFGH、QWERTY 施放技能。Esc 暂停或返回。
+  回城后按 / 搜索功能，I 看行囊，K 看技能，P 看状态。
+
+进度
+  Windows 数据目录 %APPDATA%\io.github.superdeman.tidemarkexpedition\saves
+  退出游戏后备份整个目录。便携和安装版共用进度，卸载游戏保留存档。
+  网页版使用本机浏览器存储，保持同一个浏览器、主机名和端口。
+  安装版默认目录 %LOCALAPPDATA%\Games\TidemarkExpedition
+  退出游戏后运行安装目录里的 Uninstall.exe 可卸载。
+
+许可
+  原创程序代码的许可见 LICENSE。美术、音乐与游戏内容见 CONTENT.md。
+  依赖声明见 THIRD-PARTY-NOTICES.txt。

@@ -1,0 +1,9049 @@
+{
+  "version": 1,
+  "cellWidth": 192,
+  "cellHeight": 136,
+  "cols": 4,
+  "rows": 5,
+  "sheets": {
+    "weapon_master": {
+      "job": "weapon_master",
+      "sheet": "art/world/locomotion/weapon_master.webp",
+      "coatSheet": "art/world/locomotion/weapon_master-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -60
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            41,
+            18,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -59
+          ],
+          "weaponAngle": 0.01,
+          "coat": true,
+          "bounds": [
+            53,
+            19,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            19,
+            -56
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            47,
+            19,
+            119,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -57
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            45,
+            19,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -59
+          ],
+          "weaponAngle": -0.03,
+          "coat": true,
+          "bounds": [
+            47,
+            19,
+            123,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -67
+          ],
+          "weaponAngle": -0.09,
+          "coat": true,
+          "bounds": [
+            51,
+            20,
+            125,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -42
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            35,
+            48,
+            153,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -44
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            48,
+            49,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -38
+          ],
+          "weaponAngle": 0.01,
+          "coat": true,
+          "bounds": [
+            59,
+            50,
+            125,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -40
+          ],
+          "weaponAngle": -0.04,
+          "coat": true,
+          "bounds": [
+            48,
+            52,
+            146,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -42
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            54,
+            48,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            18,
+            -37
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            44,
+            56,
+            118,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -76
+          ],
+          "weaponAngle": -0.06,
+          "coat": true,
+          "bounds": [
+            59,
+            18,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -37
+          ],
+          "weaponAngle": -0.18,
+          "coat": true,
+          "bounds": [
+            54,
+            47,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -57
+          ],
+          "weaponAngle": 0.14,
+          "coat": true,
+          "bounds": [
+            50,
+            27,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -36
+          ],
+          "weaponAngle": 0.13,
+          "coat": true,
+          "bounds": [
+            51,
+            55,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            49,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            46,
+            97,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            19,
+            -29
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            42,
+            64,
+            143,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            39,
+            -36
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            59,
+            60,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -48
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            53,
+            42,
+            135,
+            127
+          ]
+        }
+      ]
+    },
+    "berserker": {
+      "job": "berserker",
+      "sheet": "art/world/locomotion/berserker.webp",
+      "coatSheet": "art/world/locomotion/berserker-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -57
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            48,
+            17,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -60
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            59,
+            16,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -62
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            61,
+            17,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -59
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            51,
+            17,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -59
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            51,
+            17,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -64
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            56,
+            17,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            43,
+            -53
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            37,
+            39,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -48
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            53,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -44
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            58,
+            48,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -45
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            37,
+            49,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -48
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            53,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -52
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            58,
+            48,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -77
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            54,
+            16,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -44
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            52,
+            48,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -58
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            48,
+            31,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -36
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            60,
+            52,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            50,
+            89,
+            143,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            16,
+            -30
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            52,
+            64,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -35
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            59,
+            55,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            44,
+            -52
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            49,
+            34,
+            145,
+            127
+          ]
+        }
+      ]
+    },
+    "asura": {
+      "job": "asura",
+      "sheet": "art/world/locomotion/asura.webp",
+      "coatSheet": "art/world/locomotion/asura-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -59
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            52,
+            16,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            24,
+            -56
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            50,
+            18,
+            126,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -64
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            63,
+            16,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -59
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            44,
+            17,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -64
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            54,
+            18,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            39,
+            -71
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            63,
+            17,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            50,
+            -56
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            35,
+            44,
+            152,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            40,
+            -50
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            45,
+            42,
+            143,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -49
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            51,
+            48,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            48,
+            -46
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            37,
+            44,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            41,
+            -44
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            45,
+            42,
+            143,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -54
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            56,
+            48,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -74
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            56,
+            15,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -51
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            54,
+            46,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -71
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            47,
+            29,
+            141,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            45,
+            -41
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            57,
+            52,
+            146,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            57,
+            -7
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            34,
+            89,
+            160,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            20,
+            -33
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            50,
+            64,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -43
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            54,
+            55,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -52
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            50,
+            33,
+            136,
+            127
+          ]
+        }
+      ]
+    },
+    "soul_bender": {
+      "job": "soul_bender",
+      "sheet": "art/world/locomotion/soul_bender.webp",
+      "coatSheet": "art/world/locomotion/soul_bender-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -55
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            44,
+            18,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -56
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            56,
+            17,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -58
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            54,
+            17,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -54
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            48,
+            19,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            23,
+            -58
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            48,
+            16,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -63
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            57,
+            15,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -47
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            38,
+            39,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -43
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            54,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -39
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            57,
+            48,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            47,
+            -41
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            37,
+            47,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            38,
+            -43
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            49,
+            42,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -45
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            55,
+            48,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -69
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            55,
+            15,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -40
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            54,
+            43,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -51
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            44,
+            30,
+            144,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -32
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            54,
+            52,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            47,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            42,
+            89,
+            151,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            14,
+            -29
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            51,
+            64,
+            141,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -32
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            57,
+            55,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -46
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            52,
+            35,
+            139,
+            127
+          ]
+        }
+      ]
+    },
+    "striker": {
+      "job": "striker",
+      "sheet": "art/world/locomotion/striker.webp",
+      "coatSheet": "art/world/locomotion/striker-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -59
+          ],
+          "offHand": [
+            -18,
+            -54
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            47,
+            16,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            24,
+            -60
+          ],
+          "offHand": [
+            -13,
+            -55
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            53,
+            15,
+            124,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -64
+          ],
+          "offHand": [
+            6,
+            -61
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            58,
+            15,
+            125,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            20,
+            -65
+          ],
+          "offHand": [
+            -19,
+            -52
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            45,
+            17,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            24,
+            -53
+          ],
+          "offHand": [
+            -15,
+            -47
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            52,
+            20,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -63
+          ],
+          "offHand": [
+            2,
+            -61
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            64,
+            19,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            41,
+            -48
+          ],
+          "offHand": [
+            -18,
+            -48
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            42,
+            47,
+            146,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -51
+          ],
+          "offHand": [
+            -8,
+            -48
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            54,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -37
+          ],
+          "offHand": [
+            -5,
+            -36
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            58,
+            48,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -37
+          ],
+          "offHand": [
+            -8,
+            -36
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            38,
+            52,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -52
+          ],
+          "offHand": [
+            -11,
+            -49
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            51,
+            42,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -49
+          ],
+          "offHand": [
+            -2,
+            -48
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            58,
+            48,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -72
+          ],
+          "offHand": [
+            0,
+            -58
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            56,
+            22,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -39
+          ],
+          "offHand": [
+            -11,
+            -31
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            55,
+            48,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            23,
+            -53
+          ],
+          "offHand": [
+            -22,
+            -41
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            48,
+            37,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -39
+          ],
+          "offHand": [
+            -8,
+            -38
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            57,
+            52,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            55,
+            -4
+          ],
+          "offHand": [
+            40,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            35,
+            92,
+            157,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            3,
+            -31
+          ],
+          "offHand": [
+            -33,
+            -3
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            46,
+            64,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -36
+          ],
+          "offHand": [
+            4,
+            -5
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            60,
+            55,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -42
+          ],
+          "offHand": [
+            -4,
+            -40
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            59,
+            44,
+            136,
+            127
+          ]
+        }
+      ]
+    },
+    "nen_master": {
+      "job": "nen_master",
+      "sheet": "art/world/locomotion/nen_master.webp",
+      "coatSheet": "art/world/locomotion/nen_master-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            20,
+            -58
+          ],
+          "offHand": [
+            -19,
+            -50
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            49,
+            15,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -57
+          ],
+          "offHand": [
+            -11,
+            -52
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            58,
+            17,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            19,
+            -60
+          ],
+          "offHand": [
+            -14,
+            -54
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            57,
+            17,
+            120,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -55
+          ],
+          "offHand": [
+            -17,
+            -51
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            50,
+            19,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            19,
+            -58
+          ],
+          "offHand": [
+            -20,
+            -52
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            44,
+            17,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -68
+          ],
+          "offHand": [
+            -4,
+            -53
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            60,
+            17,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            48,
+            -47
+          ],
+          "offHand": [
+            -3,
+            -37
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            37,
+            51,
+            151,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            38,
+            -43
+          ],
+          "offHand": [
+            -9,
+            -46
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            50,
+            42,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -40
+          ],
+          "offHand": [
+            -2,
+            -42
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            60,
+            48,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            45,
+            -41
+          ],
+          "offHand": [
+            -6,
+            -37
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            37,
+            51,
+            151,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -44
+          ],
+          "offHand": [
+            -1,
+            -48
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            55,
+            42,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -50
+          ],
+          "offHand": [
+            -6,
+            -49
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            63,
+            48,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -74
+          ],
+          "offHand": [
+            -7,
+            -58
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            56,
+            18,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -38
+          ],
+          "offHand": [
+            -3,
+            -38
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            55,
+            53,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -46
+          ],
+          "offHand": [
+            -10,
+            -44
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            48,
+            45,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -34
+          ],
+          "offHand": [
+            1,
+            -36
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            59,
+            52,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            56,
+            -3
+          ],
+          "offHand": [
+            44,
+            -3
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            33,
+            90,
+            159,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            5,
+            -30
+          ],
+          "offHand": [
+            -27,
+            -3
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            48,
+            64,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -36
+          ],
+          "offHand": [
+            5,
+            -3
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            60,
+            55,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            40,
+            -40
+          ],
+          "offHand": [
+            5,
+            -37
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            62,
+            41,
+            140,
+            127
+          ]
+        }
+      ]
+    },
+    "brawler": {
+      "job": "brawler",
+      "sheet": "art/world/locomotion/brawler.webp",
+      "coatSheet": "art/world/locomotion/brawler-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            16,
+            -58
+          ],
+          "offHand": [
+            -20,
+            -47
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            54,
+            16,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -54
+          ],
+          "offHand": [
+            -10,
+            -50
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            64,
+            17,
+            124,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            21,
+            -62
+          ],
+          "offHand": [
+            -10,
+            -53
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            66,
+            16,
+            122,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -57
+          ],
+          "offHand": [
+            -27,
+            -47
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            52,
+            18,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -55
+          ],
+          "offHand": [
+            -14,
+            -48
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            66,
+            19,
+            126,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -67
+          ],
+          "offHand": [
+            -10,
+            -52
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            71,
+            17,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            40,
+            -57
+          ],
+          "offHand": [
+            -19,
+            -46
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            38,
+            39,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -47
+          ],
+          "offHand": [
+            -15,
+            -40
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            52,
+            42,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -44
+          ],
+          "offHand": [
+            -7,
+            -38
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            63,
+            48,
+            126,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -47
+          ],
+          "offHand": [
+            -15,
+            -48
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            36,
+            48,
+            152,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -52
+          ],
+          "offHand": [
+            -20,
+            -41
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            56,
+            42,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -49
+          ],
+          "offHand": [
+            -18,
+            -51
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            62,
+            48,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -76
+          ],
+          "offHand": [
+            -19,
+            -55
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            61,
+            15,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -41
+          ],
+          "offHand": [
+            -20,
+            -30
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            63,
+            45,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            14,
+            -59
+          ],
+          "offHand": [
+            -32,
+            -40
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            52,
+            29,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -36
+          ],
+          "offHand": [
+            -13,
+            -23
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            63,
+            52,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            51,
+            -3
+          ],
+          "offHand": [
+            36,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            38,
+            89,
+            154,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            16,
+            -30
+          ],
+          "offHand": [
+            -28,
+            -2
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            59,
+            64,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -32
+          ],
+          "offHand": [
+            -1,
+            -2
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            64,
+            55,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -45
+          ],
+          "offHand": [
+            -16,
+            -37
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            58,
+            33,
+            133,
+            127
+          ]
+        }
+      ]
+    },
+    "grappler": {
+      "job": "grappler",
+      "sheet": "art/world/locomotion/grappler.webp",
+      "coatSheet": "art/world/locomotion/grappler-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            21,
+            -51
+          ],
+          "offHand": [
+            -19,
+            -46
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            50,
+            16,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -52
+          ],
+          "offHand": [
+            -11,
+            -44
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            60,
+            19,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -59
+          ],
+          "offHand": [
+            -11,
+            -50
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            60,
+            17,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -51
+          ],
+          "offHand": [
+            -13,
+            -48
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            54,
+            21,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            23,
+            -59
+          ],
+          "offHand": [
+            -11,
+            -52
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            55,
+            14,
+            124,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -72
+          ],
+          "offHand": [
+            -10,
+            -53
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            65,
+            15,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            43,
+            -55
+          ],
+          "offHand": [
+            -12,
+            -42
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            37,
+            38,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -47
+          ],
+          "offHand": [
+            -5,
+            -42
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            51,
+            42,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            20,
+            -38
+          ],
+          "offHand": [
+            -4,
+            -38
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            62,
+            48,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -48
+          ],
+          "offHand": [
+            -14,
+            -42
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            33,
+            44,
+            154,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -38
+          ],
+          "offHand": [
+            -4,
+            -40
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            59,
+            42,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -52
+          ],
+          "offHand": [
+            -17,
+            -38
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            64,
+            48,
+            126,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -69
+          ],
+          "offHand": [
+            -6,
+            -59
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            57,
+            15,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -43
+          ],
+          "offHand": [
+            -9,
+            -36
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            58,
+            43,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -55
+          ],
+          "offHand": [
+            -22,
+            -51
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            49,
+            29,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -37
+          ],
+          "offHand": [
+            -20,
+            -31
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            61,
+            52,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -4
+          ],
+          "offHand": [
+            34,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            49,
+            89,
+            144,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            12,
+            -31
+          ],
+          "offHand": [
+            -31,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            49,
+            64,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -36
+          ],
+          "offHand": [
+            1,
+            -5
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            60,
+            55,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -36
+          ],
+          "offHand": [
+            -13,
+            -44
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            55,
+            35,
+            143,
+            127
+          ]
+        }
+      ]
+    },
+    "ranger": {
+      "job": "ranger",
+      "sheet": "art/world/locomotion/ranger.webp",
+      "coatSheet": "art/world/locomotion/ranger-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -53
+          ],
+          "offHand": [
+            -15,
+            -47
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            48,
+            16,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -52
+          ],
+          "offHand": [
+            -13,
+            -52
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            53,
+            15,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -53
+          ],
+          "offHand": [
+            -1,
+            -53
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            66,
+            17,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -57
+          ],
+          "offHand": [
+            0,
+            -46
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            49,
+            18,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -58
+          ],
+          "offHand": [
+            -5,
+            -44
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            66,
+            17,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -60
+          ],
+          "offHand": [
+            -10,
+            -49
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            70,
+            18,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            43,
+            -60
+          ],
+          "offHand": [
+            -14,
+            -53
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            43,
+            37,
+            145,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -48
+          ],
+          "offHand": [
+            -19,
+            -51
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            55,
+            42,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -39
+          ],
+          "offHand": [
+            -11,
+            -43
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            56,
+            48,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            48,
+            -55
+          ],
+          "offHand": [
+            -14,
+            -52
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            36,
+            39,
+            151,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -37
+          ],
+          "offHand": [
+            -22,
+            -43
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            53,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -44
+          ],
+          "offHand": [
+            -13,
+            -45
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            58,
+            48,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -72
+          ],
+          "offHand": [
+            -19,
+            -54
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            58,
+            15,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -44
+          ],
+          "offHand": [
+            -4,
+            -36
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            55,
+            47,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            22,
+            -55
+          ],
+          "offHand": [
+            -13,
+            -42
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            50,
+            29,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -36
+          ],
+          "offHand": [
+            -9,
+            -40
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            57,
+            52,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            54,
+            -5
+          ],
+          "offHand": [
+            43,
+            -6
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            36,
+            89,
+            157,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            17,
+            -30
+          ],
+          "offHand": [
+            -22,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            54,
+            64,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -32
+          ],
+          "offHand": [
+            1,
+            -3
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            62,
+            55,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -46
+          ],
+          "offHand": [
+            -16,
+            -40
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            55,
+            33,
+            138,
+            127
+          ]
+        }
+      ]
+    },
+    "launcher": {
+      "job": "launcher",
+      "sheet": "art/world/locomotion/launcher.webp",
+      "coatSheet": "art/world/locomotion/launcher-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -63
+          ],
+          "offHand": [
+            -22,
+            -52
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            49,
+            17,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -66
+          ],
+          "offHand": [
+            -22,
+            -53
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            57,
+            18,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -69
+          ],
+          "offHand": [
+            -2,
+            -58
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            66,
+            17,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -62
+          ],
+          "offHand": [
+            -14,
+            -49
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            45,
+            21,
+            147,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -62
+          ],
+          "offHand": [
+            -17,
+            -52
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            61,
+            16,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -73
+          ],
+          "offHand": [
+            -15,
+            -54
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            66,
+            14,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            48,
+            -57
+          ],
+          "offHand": [
+            -18,
+            -49
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            36,
+            40,
+            152,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -46
+          ],
+          "offHand": [
+            -25,
+            -46
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            48,
+            42,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -45
+          ],
+          "offHand": [
+            -11,
+            -45
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            54,
+            48,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            45,
+            -49
+          ],
+          "offHand": [
+            -21,
+            -46
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            34,
+            42,
+            153,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -51
+          ],
+          "offHand": [
+            -15,
+            -45
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            51,
+            42,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -57
+          ],
+          "offHand": [
+            -17,
+            -52
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            58,
+            48,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -77
+          ],
+          "offHand": [
+            -21,
+            -55
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            55,
+            15,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -50
+          ],
+          "offHand": [
+            -25,
+            -42
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            53,
+            43,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -51
+          ],
+          "offHand": [
+            -26,
+            -42
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            44,
+            41,
+            144,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            38,
+            -27
+          ],
+          "offHand": [
+            -22,
+            -40
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            48,
+            52,
+            142,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            52,
+            -6
+          ],
+          "offHand": [
+            28,
+            -6
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            35,
+            90,
+            158,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            21,
+            -35
+          ],
+          "offHand": [
+            -33,
+            -2
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            51,
+            64,
+            145,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            40,
+            -39
+          ],
+          "offHand": [
+            -14,
+            -7
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            61,
+            55,
+            142,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            40,
+            -50
+          ],
+          "offHand": [
+            -18,
+            -50
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            53,
+            33,
+            144,
+            127
+          ]
+        }
+      ]
+    },
+    "mechanic": {
+      "job": "mechanic",
+      "sheet": "art/world/locomotion/mechanic.webp",
+      "coatSheet": "art/world/locomotion/mechanic-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -57
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            52,
+            18,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -55
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            62,
+            19,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            21,
+            -56
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            64,
+            17,
+            123,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            19,
+            -55
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            55,
+            17,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -57
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            63,
+            17,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -65
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            71,
+            15,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -58
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            39,
+            40,
+            148,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -45
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            50,
+            42,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -41
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            52,
+            51,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            46,
+            -47
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            35,
+            52,
+            153,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -48
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            45,
+            43,
+            144,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -54
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            55,
+            48,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -71
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            61,
+            15,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -43
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            60,
+            44,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -64
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            46,
+            33,
+            142,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            39,
+            -35
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            54,
+            52,
+            141,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            53,
+            -6
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            37,
+            90,
+            155,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            16,
+            -33
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            49,
+            64,
+            143,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -36
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            64,
+            55,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            38,
+            -38
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            55,
+            41,
+            140,
+            127
+          ]
+        }
+      ]
+    },
+    "spitfire": {
+      "job": "spitfire",
+      "sheet": "art/world/locomotion/spitfire.webp",
+      "coatSheet": "art/world/locomotion/spitfire-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            24,
+            -58
+          ],
+          "offHand": [
+            -15,
+            -50
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            48,
+            16,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -55
+          ],
+          "offHand": [
+            -6,
+            -49
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            52,
+            17,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -58
+          ],
+          "offHand": [
+            1,
+            -50
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            60,
+            18,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -55
+          ],
+          "offHand": [
+            -14,
+            -49
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            49,
+            19,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -58
+          ],
+          "offHand": [
+            -15,
+            -50
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            50,
+            16,
+            126,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -64
+          ],
+          "offHand": [
+            -11,
+            -48
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            51,
+            17,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -46
+          ],
+          "offHand": [
+            3,
+            -46
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            37,
+            38,
+            151,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -47
+          ],
+          "offHand": [
+            -9,
+            -42
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            52,
+            42,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -41
+          ],
+          "offHand": [
+            -5,
+            -38
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            56,
+            48,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -44
+          ],
+          "offHand": [
+            -3,
+            -36
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            35,
+            49,
+            152,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            39,
+            -48
+          ],
+          "offHand": [
+            -4,
+            -41
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            49,
+            42,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            23,
+            -51
+          ],
+          "offHand": [
+            2,
+            -45
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            62,
+            48,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -76
+          ],
+          "offHand": [
+            -6,
+            -56
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            56,
+            15,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -43
+          ],
+          "offHand": [
+            -2,
+            -39
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            55,
+            45,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -61
+          ],
+          "offHand": [
+            -3,
+            -49
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            47,
+            29,
+            142,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -33
+          ],
+          "offHand": [
+            -4,
+            -39
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            50,
+            52,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            57,
+            -5
+          ],
+          "offHand": [
+            46,
+            -5
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            34,
+            89,
+            159,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            15,
+            -29
+          ],
+          "offHand": [
+            -33,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            48,
+            64,
+            142,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -37
+          ],
+          "offHand": [
+            -6,
+            -4
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            57,
+            55,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -46
+          ],
+          "offHand": [
+            -4,
+            -45
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            54,
+            33,
+            136,
+            127
+          ]
+        }
+      ]
+    },
+    "elementalist": {
+      "job": "elementalist",
+      "sheet": "art/world/locomotion/elementalist.webp",
+      "coatSheet": "art/world/locomotion/elementalist-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -60
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            58,
+            16,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -53
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            67,
+            18,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -59
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            70,
+            14,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -55
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            54,
+            20,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -60
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            61,
+            17,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -66
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            70,
+            17,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            46,
+            -55
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            38,
+            44,
+            149,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -52
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            54,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -41
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            62,
+            48,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -43
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            41,
+            50,
+            146,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -46
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            54,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -46
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            58,
+            48,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -65
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            61,
+            19,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -44
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            58,
+            43,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            17,
+            -50
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            54,
+            29,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -38
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            63,
+            52,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            48,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            42,
+            89,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            21,
+            -30
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            57,
+            64,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -36
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            68,
+            55,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -47
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            62,
+            33,
+            138,
+            127
+          ]
+        }
+      ]
+    },
+    "summoner": {
+      "job": "summoner",
+      "sheet": "art/world/locomotion/summoner.webp",
+      "coatSheet": "art/world/locomotion/summoner-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -57
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            50,
+            16,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -58
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            64,
+            15,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -61
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            67,
+            18,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -57
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            50,
+            19,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -58
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            55,
+            17,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -61
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            64,
+            17,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            40,
+            -50
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            37,
+            42,
+            151,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -42
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            57,
+            42,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -38
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            55,
+            48,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            46,
+            -44
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            35,
+            44,
+            152,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -45
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            56,
+            42,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -47
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            56,
+            48,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -72
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            60,
+            15,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -42
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            56,
+            47,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            21,
+            -55
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            48,
+            29,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            43,
+            -37
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            62,
+            52,
+            144,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            52,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            38,
+            89,
+            155,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            -18,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            57,
+            64,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -38
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            60,
+            55,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            38,
+            -53
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            59,
+            33,
+            139,
+            127
+          ]
+        }
+      ]
+    },
+    "battle_mage": {
+      "job": "battle_mage",
+      "sheet": "art/world/locomotion/battle_mage.webp",
+      "coatSheet": "art/world/locomotion/battle_mage-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            24,
+            -61
+          ],
+          "offHand": [
+            -16,
+            -47
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            50,
+            14,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            23,
+            -58
+          ],
+          "offHand": [
+            -8,
+            -48
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            56,
+            16,
+            125,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            21,
+            -57
+          ],
+          "offHand": [
+            3,
+            -50
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            62,
+            18,
+            121,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            18,
+            -51
+          ],
+          "offHand": [
+            -4,
+            -48
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            52,
+            20,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            24,
+            -58
+          ],
+          "offHand": [
+            -9,
+            -48
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            54,
+            17,
+            126,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -66
+          ],
+          "offHand": [
+            2,
+            -51
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            67,
+            16,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            44,
+            -56
+          ],
+          "offHand": [
+            -15,
+            -43
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            37,
+            37,
+            151,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -49
+          ],
+          "offHand": [
+            -12,
+            -43
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            60,
+            42,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -44
+          ],
+          "offHand": [
+            1,
+            -44
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            61,
+            48,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -49
+          ],
+          "offHand": [
+            -21,
+            -46
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            35,
+            41,
+            152,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -46
+          ],
+          "offHand": [
+            -11,
+            -41
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            61,
+            42,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -45
+          ],
+          "offHand": [
+            -16,
+            -43
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            63,
+            48,
+            127,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -75
+          ],
+          "offHand": [
+            -8,
+            -51
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            60,
+            15,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -45
+          ],
+          "offHand": [
+            1,
+            -34
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            60,
+            43,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            21,
+            -51
+          ],
+          "offHand": [
+            -21,
+            -39
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            48,
+            29,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            39,
+            -29
+          ],
+          "offHand": [
+            -9,
+            -24
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            66,
+            52,
+            141,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            44,
+            -5
+          ],
+          "offHand": [
+            34,
+            -5
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            46,
+            89,
+            147,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            10,
+            -31
+          ],
+          "offHand": [
+            -27,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            51,
+            64,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -31
+          ],
+          "offHand": [
+            -9,
+            -18
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            66,
+            55,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -45
+          ],
+          "offHand": [
+            -2,
+            -40
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            58,
+            36,
+            137,
+            127
+          ]
+        }
+      ]
+    },
+    "witch": {
+      "job": "witch",
+      "sheet": "art/world/locomotion/witch.webp",
+      "coatSheet": "art/world/locomotion/witch-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            23,
+            -58
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            52,
+            16,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -56
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            65,
+            16,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -58
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            60,
+            16,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            20,
+            -53
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            54,
+            20,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -58
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            57,
+            17,
+            128,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -60
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            63,
+            17,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -44
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            38,
+            38,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -43
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            52,
+            42,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -39
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            53,
+            48,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -39
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            39,
+            43,
+            148,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -43
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            49,
+            42,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -49
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            60,
+            48,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -73
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            59,
+            15,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -41
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            55,
+            47,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            24,
+            -54
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            49,
+            29,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            45,
+            -32
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            64,
+            52,
+            145,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            48,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            42,
+            89,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            9,
+            -28
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            54,
+            64,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -36
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            65,
+            55,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            20,
+            -49
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            55,
+            33,
+            125,
+            127
+          ]
+        }
+      ]
+    },
+    "crusader": {
+      "job": "crusader",
+      "sheet": "art/world/locomotion/crusader.webp",
+      "coatSheet": "art/world/locomotion/crusader-coat.webp",
+      "twoHanded": false,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -65
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            45,
+            16,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -64
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            57,
+            16,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -68
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            61,
+            16,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -64
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            50,
+            19,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -63
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            53,
+            17,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -69
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            69,
+            18,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            47,
+            -54
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            35,
+            45,
+            153,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            38,
+            -60
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            49,
+            42,
+            140,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -53
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            52,
+            48,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -49
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            36,
+            50,
+            152,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -56
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            54,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -58
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            56,
+            48,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -80
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            56,
+            16,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -48
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            50,
+            50,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -62
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            43,
+            33,
+            144,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            44,
+            -44
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            56,
+            52,
+            145,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            57,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            32,
+            92,
+            160,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            11,
+            -35
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            51,
+            64,
+            141,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            44,
+            -38
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            54,
+            55,
+            147,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            38,
+            -53
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            50,
+            37,
+            141,
+            127
+          ]
+        }
+      ]
+    },
+    "monk": {
+      "job": "monk",
+      "sheet": "art/world/locomotion/monk.webp",
+      "coatSheet": "art/world/locomotion/monk-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -66
+          ],
+          "offHand": [
+            -16,
+            -53
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            47,
+            17,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -57
+          ],
+          "offHand": [
+            -3,
+            -51
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            60,
+            16,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -61
+          ],
+          "offHand": [
+            2,
+            -57
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            68,
+            15,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -60
+          ],
+          "offHand": [
+            -7,
+            -58
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            51,
+            21,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -64
+          ],
+          "offHand": [
+            -9,
+            -54
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            58,
+            17,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -77
+          ],
+          "offHand": [
+            -5,
+            -63
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            68,
+            16,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            47,
+            -62
+          ],
+          "offHand": [
+            -22,
+            -55
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            38,
+            45,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -64
+          ],
+          "offHand": [
+            -27,
+            -57
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            50,
+            42,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -49
+          ],
+          "offHand": [
+            -19,
+            -54
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            52,
+            48,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            50,
+            -55
+          ],
+          "offHand": [
+            -15,
+            -55
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            35,
+            48,
+            152,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            38,
+            -55
+          ],
+          "offHand": [
+            -20,
+            -57
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            50,
+            45,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -58
+          ],
+          "offHand": [
+            -25,
+            -54
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            55,
+            48,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            28,
+            -79
+          ],
+          "offHand": [
+            -13,
+            -55
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            59,
+            17,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -50
+          ],
+          "offHand": [
+            -13,
+            -43
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            57,
+            46,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -55
+          ],
+          "offHand": [
+            -13,
+            -49
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            47,
+            35,
+            141,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            47,
+            -42
+          ],
+          "offHand": [
+            -12,
+            -42
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            61,
+            52,
+            149,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            56,
+            -5
+          ],
+          "offHand": [
+            42,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            36,
+            96,
+            157,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            16,
+            -35
+          ],
+          "offHand": [
+            -32,
+            -3
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            52,
+            64,
+            143,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            40,
+            -43
+          ],
+          "offHand": [
+            6,
+            -3
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            54,
+            61,
+            143,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            45,
+            -45
+          ],
+          "offHand": [
+            -9,
+            -42
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            59,
+            48,
+            147,
+            127
+          ]
+        }
+      ]
+    },
+    "exorcist": {
+      "job": "exorcist",
+      "sheet": "art/world/locomotion/exorcist.webp",
+      "coatSheet": "art/world/locomotion/exorcist-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            25,
+            -57
+          ],
+          "offHand": [
+            -14,
+            -49
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            52,
+            18,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -59
+          ],
+          "offHand": [
+            -10,
+            -51
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            63,
+            16,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -60
+          ],
+          "offHand": [
+            -3,
+            -52
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            68,
+            16,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -57
+          ],
+          "offHand": [
+            -24,
+            -50
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            50,
+            22,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -60
+          ],
+          "offHand": [
+            -11,
+            -52
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            61,
+            16,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -66
+          ],
+          "offHand": [
+            -14,
+            -55
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            68,
+            15,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            46,
+            -47
+          ],
+          "offHand": [
+            -26,
+            -50
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            36,
+            47,
+            151,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            40,
+            -56
+          ],
+          "offHand": [
+            -23,
+            -54
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            48,
+            42,
+            141,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -44
+          ],
+          "offHand": [
+            -14,
+            -47
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            58,
+            48,
+            131,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -45
+          ],
+          "offHand": [
+            -15,
+            -44
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            37,
+            49,
+            150,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -49
+          ],
+          "offHand": [
+            -9,
+            -47
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            53,
+            42,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            27,
+            -54
+          ],
+          "offHand": [
+            -14,
+            -46
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            61,
+            48,
+            129,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -73
+          ],
+          "offHand": [
+            -15,
+            -58
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            55,
+            15,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -46
+          ],
+          "offHand": [
+            -20,
+            -38
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            57,
+            45,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            26,
+            -59
+          ],
+          "offHand": [
+            -19,
+            -51
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            49,
+            29,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -41
+          ],
+          "offHand": [
+            -14,
+            -36
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            53,
+            52,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            53,
+            -5
+          ],
+          "offHand": [
+            37,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            35,
+            90,
+            157,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            13,
+            -33
+          ],
+          "offHand": [
+            -33,
+            -3
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            56,
+            64,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -36
+          ],
+          "offHand": [
+            -4,
+            -17
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            64,
+            55,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -49
+          ],
+          "offHand": [
+            -16,
+            -44
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            52,
+            33,
+            135,
+            127
+          ]
+        }
+      ]
+    },
+    "avenger": {
+      "job": "avenger",
+      "sheet": "art/world/locomotion/avenger.webp",
+      "coatSheet": "art/world/locomotion/avenger-coat.webp",
+      "twoHanded": true,
+      "frames": [
+        {
+          "index": 0,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -57
+          ],
+          "offHand": [
+            -7,
+            -51
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            47,
+            17,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 1,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -57
+          ],
+          "offHand": [
+            -3,
+            -49
+          ],
+          "weaponAngle": 0.05,
+          "coat": true,
+          "bounds": [
+            54,
+            17,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 2,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            33,
+            -60
+          ],
+          "offHand": [
+            -2,
+            -50
+          ],
+          "weaponAngle": 0.09,
+          "coat": true,
+          "bounds": [
+            58,
+            17,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 3,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            23,
+            -54
+          ],
+          "offHand": [
+            -3,
+            -49
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            50,
+            18,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 4,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -56
+          ],
+          "offHand": [
+            3,
+            -48
+          ],
+          "weaponAngle": -0.05,
+          "coat": true,
+          "bounds": [
+            63,
+            17,
+            134,
+            127
+          ]
+        },
+        {
+          "index": 5,
+          "phase": "walk",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            37,
+            -62
+          ],
+          "offHand": [
+            6,
+            -51
+          ],
+          "weaponAngle": -0.07,
+          "coat": true,
+          "bounds": [
+            64,
+            16,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 6,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            35,
+            -54
+          ],
+          "offHand": [
+            -25,
+            -52
+          ],
+          "weaponAngle": 0.22,
+          "coat": true,
+          "bounds": [
+            40,
+            38,
+            147,
+            127
+          ]
+        },
+        {
+          "index": 7,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -45
+          ],
+          "offHand": [
+            -3,
+            -40
+          ],
+          "weaponAngle": 0.26,
+          "coat": true,
+          "bounds": [
+            50,
+            42,
+            138,
+            127
+          ]
+        },
+        {
+          "index": 8,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -39
+          ],
+          "offHand": [
+            -4,
+            -38
+          ],
+          "weaponAngle": 0.3,
+          "coat": true,
+          "bounds": [
+            56,
+            48,
+            133,
+            127
+          ]
+        },
+        {
+          "index": 9,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            42,
+            -45
+          ],
+          "offHand": [
+            -16,
+            -48
+          ],
+          "weaponAngle": 0.34,
+          "coat": true,
+          "bounds": [
+            39,
+            46,
+            148,
+            127
+          ]
+        },
+        {
+          "index": 10,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            34,
+            -42
+          ],
+          "offHand": [
+            -6,
+            -38
+          ],
+          "weaponAngle": 0.38,
+          "coat": true,
+          "bounds": [
+            54,
+            42,
+            135,
+            127
+          ]
+        },
+        {
+          "index": 11,
+          "phase": "run",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -53
+          ],
+          "offHand": [
+            -22,
+            -52
+          ],
+          "weaponAngle": 0.42,
+          "coat": true,
+          "bounds": [
+            56,
+            48,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 12,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            30,
+            -72
+          ],
+          "offHand": [
+            -6,
+            -62
+          ],
+          "weaponAngle": -0.13,
+          "coat": true,
+          "bounds": [
+            58,
+            15,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 13,
+          "phase": "jump",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            31,
+            -44
+          ],
+          "offHand": [
+            -9,
+            -38
+          ],
+          "weaponAngle": -0.02,
+          "coat": true,
+          "bounds": [
+            58,
+            43,
+            132,
+            127
+          ]
+        },
+        {
+          "index": 14,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -52
+          ],
+          "offHand": [
+            -7,
+            -47
+          ],
+          "weaponAngle": 0.06,
+          "coat": true,
+          "bounds": [
+            50,
+            30,
+            139,
+            127
+          ]
+        },
+        {
+          "index": 15,
+          "phase": "fall",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            36,
+            -35
+          ],
+          "offHand": [
+            -4,
+            -37
+          ],
+          "weaponAngle": 0.12,
+          "coat": true,
+          "bounds": [
+            57,
+            52,
+            137,
+            127
+          ]
+        },
+        {
+          "index": 16,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            52,
+            -6
+          ],
+          "offHand": [
+            33,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            38,
+            89,
+            155,
+            127
+          ]
+        },
+        {
+          "index": 17,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            18,
+            -30
+          ],
+          "offHand": [
+            -24,
+            -4
+          ],
+          "weaponAngle": 0,
+          "coat": true,
+          "bounds": [
+            56,
+            64,
+            136,
+            127
+          ]
+        },
+        {
+          "index": 18,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            29,
+            -34
+          ],
+          "offHand": [
+            1,
+            -8
+          ],
+          "weaponAngle": 0.04,
+          "coat": true,
+          "bounds": [
+            62,
+            55,
+            130,
+            127
+          ]
+        },
+        {
+          "index": 19,
+          "phase": "getup",
+          "foot": [
+            96,
+            126
+          ],
+          "grip": [
+            32,
+            -48
+          ],
+          "offHand": [
+            -8,
+            -47
+          ],
+          "weaponAngle": -0.1,
+          "coat": true,
+          "bounds": [
+            56,
+            33,
+            134,
+            127
+          ]
+        }
+      ]
+    }
+  }
+}

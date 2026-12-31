@@ -1,0 +1,2209 @@
+{
+  "dungeons": [
+    {
+      "id": "sky_dragonoid_tower",
+      "region": "sky_tower",
+      "regionCn": "云阶之城",
+      "name": "鳞卫高塔",
+      "recommendedLevel": [
+        18,
+        21
+      ],
+      "firstClearExp": 1800000,
+      "repeatExp": 620000,
+      "goldReward": 9500,
+      "theme": "sky_tower",
+      "unlockAfter": "gf_shadow_thunderland",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 16
+      },
+      "featuredDrops": [
+        "龙人精钢武器",
+        "无色晶屑"
+      ],
+      "bossId": "mob_stone_golem",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3",
+            "elite_goblin_captain:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_stone_golem:1",
+            "mob_dragonoid_lancer:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sky_puppet_museum",
+      "region": "sky_tower",
+      "regionCn": "云阶之城",
+      "name": "提线长廊",
+      "recommendedLevel": [
+        20,
+        23
+      ],
+      "firstClearExp": 2200000,
+      "repeatExp": 760000,
+      "goldReward": 11000,
+      "theme": "sky_tower",
+      "unlockAfter": "sky_dragonoid_tower",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 18
+      },
+      "featuredDrops": [
+        "石巨人破岩拳套"
+      ],
+      "bossId": "mob_stone_golem",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "south"
+          ],
+          "spawns": [
+            "mob_stone_golem:1",
+            "mob_dragonoid_lancer:2"
+          ]
+        },
+        {
+          "coord": "1_1",
+          "type": "fairy_shrine",
+          "doors": [
+            "north",
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ],
+          "fairyType": "wind_speed"
+        },
+        {
+          "coord": "2_1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_stone_golem:1",
+            "mob_dragonoid_lancer:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sky_golem_tower",
+      "region": "sky_tower",
+      "regionCn": "云阶之城",
+      "name": "石傀塔",
+      "recommendedLevel": [
+        22,
+        25
+      ],
+      "firstClearExp": 2600000,
+      "repeatExp": 920000,
+      "goldReward": 12500,
+      "theme": "sky_tower",
+      "unlockAfter": "sky_puppet_museum",
+      "milestoneTag": null,
+      "featuredDrops": [
+        "石巨人破岩拳套",
+        "黄金石巨人核心"
+      ],
+      "bossId": "mob_stone_golem",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_stone_golem:1",
+            "mob_dragonoid_lancer:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3",
+            "mob_stone_golem:1"
+          ]
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_stone_golem:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sky_dark_corridor",
+      "region": "sky_tower",
+      "regionCn": "云阶之城",
+      "name": "无灯回廊",
+      "recommendedLevel": [
+        24,
+        27
+      ],
+      "firstClearExp": 2900000,
+      "repeatExp": 1050000,
+      "goldReward": 14000,
+      "theme": "sky_dark",
+      "unlockAfter": "sky_golem_tower",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 20
+      },
+      "featuredDrops": [
+        "暗夜驱逐者战靴"
+      ],
+      "bossId": "boss_evil_eye",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "north"
+          ],
+          "spawns": [
+            "mob_stone_golem:1",
+            "mob_dragonoid_lancer:2"
+          ]
+        },
+        {
+          "coord": "1_-1",
+          "type": "fairy_shrine",
+          "doors": [
+            "south",
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ],
+          "fairyType": "ice_cd"
+        },
+        {
+          "coord": "2_-1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_evil_eye:1",
+            "mob_dragonoid_lancer:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sky_castellan_chamber",
+      "region": "sky_tower",
+      "regionCn": "云阶之城",
+      "name": "光庭王座",
+      "recommendedLevel": [
+        26,
+        29
+      ],
+      "firstClearExp": 3500000,
+      "repeatExp": 1250000,
+      "goldReward": 17500,
+      "theme": "sky_palace",
+      "unlockAfter": "sky_dark_corridor",
+      "milestoneTag": "sieghart_defeated",
+      "clearMaterials": {
+        "hellInvitations": 6
+      },
+      "featuredDrops": [
+        "炫光城主的光刃",
+        "炫光城主卡片 (光属性)"
+      ],
+      "bossId": "boss_sieghart",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_stone_golem:1",
+            "mob_dragonoid_lancer:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_sieghart:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sky_floating_castle",
+      "region": "sky_tower",
+      "regionCn": "云阶之城",
+      "name": "浮空城垒",
+      "recommendedLevel": [
+        27,
+        30
+      ],
+      "firstClearExp": 3300000,
+      "repeatExp": 1200000,
+      "goldReward": 16800,
+      "theme": "sky_palace",
+      "unlockAfter": "sky_castellan_chamber",
+      "milestoneTag": null,
+      "featuredDrops": [
+        "悬空浮石戒指",
+        "炫光城主卡片"
+      ],
+      "bossId": "boss_evil_eye",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_dragonoid_lancer:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_stone_golem:1",
+            "mob_dragonoid_lancer:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_evil_eye:1",
+            "mob_stone_golem:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beh_outer_temple",
+      "region": "behemoth",
+      "regionCn": "云海巨鲸",
+      "name": "鲸背神殿外庭",
+      "recommendedLevel": [
+        29,
+        32
+      ],
+      "firstClearExp": 5800000,
+      "repeatExp": 2100000,
+      "goldReward": 19500,
+      "theme": "behemoth_deck",
+      "unlockAfter": "sky_floating_castle",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 6
+      },
+      "featuredDrops": [
+        "蓝卷会圣袍"
+      ],
+      "bossId": "mob_tentacle_fiend",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3",
+            "mob_tentacle_fiend:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_tentacle_fiend:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beh_dendroid_jungle",
+      "region": "behemoth",
+      "regionCn": "云海巨鲸",
+      "name": "纠根林地",
+      "recommendedLevel": [
+        31,
+        34
+      ],
+      "firstClearExp": 6800000,
+      "repeatExp": 2400000,
+      "goldReward": 21000,
+      "theme": "behemoth_deck",
+      "unlockAfter": "beh_outer_temple",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 22
+      },
+      "featuredDrops": [
+        "云鲸猎手左轮"
+      ],
+      "bossId": "mob_tentacle_fiend",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "south"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3",
+            "mob_tentacle_fiend:1"
+          ]
+        },
+        {
+          "coord": "1_1",
+          "type": "normal",
+          "doors": [
+            "north",
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ]
+        },
+        {
+          "coord": "2_1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_tentacle_fiend:1",
+            "mob_gbl_zealot:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beh_purgatory",
+      "region": "behemoth",
+      "regionCn": "云海巨鲸",
+      "name": "熔狱",
+      "recommendedLevel": [
+        33,
+        36
+      ],
+      "firstClearExp": 7600000,
+      "repeatExp": 2700000,
+      "goldReward": 23000,
+      "theme": "behemoth_spine",
+      "unlockAfter": "beh_dendroid_jungle",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 8
+      },
+      "featuredDrops": [
+        "云鲸猎手左轮"
+      ],
+      "bossId": "boss_behemoth_wyvern",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tentacle_fiend:1",
+            "mob_gbl_zealot:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ],
+          "fairyType": "ice_cd"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_behemoth_wyvern:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beh_silver_night",
+      "region": "behemoth",
+      "regionCn": "云海巨鲸",
+      "name": "白昼台",
+      "recommendedLevel": [
+        35,
+        38
+      ],
+      "firstClearExp": 8400000,
+      "repeatExp": 2900000,
+      "goldReward": 25000,
+      "theme": "behemoth_deck",
+      "unlockAfter": "beh_purgatory",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "powerfulEnergies": 10
+      },
+      "featuredDrops": [
+        "白昼台飞艇臂章"
+      ],
+      "bossId": "boss_behemoth_wyvern",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tentacle_fiend:1",
+            "mob_gbl_zealot:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_behemoth_wyvern:1",
+            "mob_gbl_zealot:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beh_first_spine",
+      "region": "behemoth",
+      "regionCn": "云海巨鲸",
+      "name": "巨脊前哨",
+      "recommendedLevel": [
+        37,
+        40
+      ],
+      "firstClearExp": 9200000,
+      "repeatExp": 3200000,
+      "goldReward": 27000,
+      "theme": "behemoth_spine",
+      "unlockAfter": "beh_silver_night",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 10
+      },
+      "featuredDrops": [
+        "潮汐引航杖"
+      ],
+      "bossId": "mob_tentacle_fiend",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tentacle_fiend:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_tentacle_fiend:2",
+            "mob_gbl_zealot:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beh_second_spine",
+      "region": "behemoth",
+      "regionCn": "云海巨鲸",
+      "name": "失灯航道",
+      "recommendedLevel": [
+        39,
+        42
+      ],
+      "firstClearExp": 10600000,
+      "repeatExp": 3600000,
+      "goldReward": 32000,
+      "theme": "behemoth_spine",
+      "unlockAfter": "beh_first_spine",
+      "milestoneTag": "lotus_defeated",
+      "clearMaterials": {
+        "hellInvitations": 15
+      },
+      "featuredDrops": [
+        "潮汐引航杖",
+        "潮壳守卫卡片"
+      ],
+      "bossId": "boss_lotus_apostle",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tentacle_fiend:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_gbl_zealot:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_lotus_apostle:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "und_shallow_keep",
+      "region": "underfoot",
+      "regionCn": "幽石城",
+      "name": "浅眠石窟",
+      "recommendedLevel": [
+        41,
+        44
+      ],
+      "firstClearExp": 7400000,
+      "repeatExp": 2800000,
+      "goldReward": 29000,
+      "theme": "underfoot_crypt",
+      "unlockAfter": "beh_second_spine",
+      "milestoneTag": null,
+      "featuredDrops": [
+        "裂牙骨环 (深渊/粉)",
+        "幽裔圣光图腾"
+      ],
+      "bossId": "mob_lava_titan",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:2",
+            "mob_lava_titan:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_lava_titan:1",
+            "mob_spider_stalker:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "und_spider_kingdom",
+      "region": "underfoot",
+      "regionCn": "幽石城",
+      "name": "蛛巢洞窟",
+      "recommendedLevel": [
+        42,
+        45
+      ],
+      "firstClearExp": 8000000,
+      "repeatExp": 3000000,
+      "goldReward": 31000,
+      "theme": "underfoot_crypt",
+      "unlockAfter": "und_shallow_keep",
+      "milestoneTag": null,
+      "featuredDrops": [
+        "裂牙骨环",
+        "毒蛛丝轻甲"
+      ],
+      "bossId": "mob_spider_stalker",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "south"
+          ],
+          "spawns": [
+            "mob_spider_stalker:3",
+            "mob_lava_titan:1"
+          ]
+        },
+        {
+          "coord": "1_1",
+          "type": "fairy_shrine",
+          "doors": [
+            "north",
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "2_1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_lava_titan:1",
+            "mob_spider_stalker:3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "und_dark_elf_cemetery",
+      "region": "underfoot",
+      "regionCn": "幽石城",
+      "name": "幽裔陵园 (无头骑士)",
+      "recommendedLevel": [
+        44,
+        47
+      ],
+      "firstClearExp": 9200000,
+      "repeatExp": 3400000,
+      "goldReward": 35000,
+      "theme": "underfoot_crypt",
+      "unlockAfter": "und_spider_kingdom",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 14
+      },
+      "featuredDrops": [
+        "幽裔圣光图腾",
+        "裂牙骨环 (粉)"
+      ],
+      "bossId": "boss_headless_knight",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_lava_titan:1",
+            "mob_spider_stalker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_headless_knight:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "und_molten_cavern",
+      "region": "underfoot",
+      "regionCn": "幽石城",
+      "name": "赤流洞窟",
+      "recommendedLevel": [
+        45,
+        48
+      ],
+      "firstClearExp": 9200000,
+      "repeatExp": 3500000,
+      "goldReward": 36000,
+      "theme": "underfoot_lava",
+      "unlockAfter": "und_dark_elf_cemetery",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 28
+      },
+      "featuredDrops": [
+        "流萤陨星刀"
+      ],
+      "bossId": "mob_lava_titan",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_lava_titan:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_lava_titan:2",
+            "mob_spider_stalker:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "und_shadow_labyrinth",
+      "region": "underfoot",
+      "regionCn": "幽石城",
+      "name": "回声迷宫 (断影卫)",
+      "recommendedLevel": [
+        47,
+        50
+      ],
+      "firstClearExp": 10200000,
+      "repeatExp": 3800000,
+      "goldReward": 40000,
+      "theme": "underfoot_crypt",
+      "unlockAfter": "und_molten_cavern",
+      "milestoneTag": "kage_defeated",
+      "clearMaterials": {
+        "hellInvitations": 18
+      },
+      "featuredDrops": [
+        "双蛟夜影剑",
+        "50~60深渊入场资格"
+      ],
+      "bossId": "boss_shadow_kage",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_lava_titan:1",
+            "mob_spider_stalker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:2"
+          ],
+          "fairyType": "wind_speed"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_shadow_kage:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "und_underfoot_entrance",
+      "region": "underfoot",
+      "regionCn": "幽石城",
+      "name": "幽石城入口",
+      "recommendedLevel": [
+        48,
+        51
+      ],
+      "firstClearExp": 9800000,
+      "repeatExp": 3800000,
+      "goldReward": 41000,
+      "theme": "underfoot_crypt",
+      "unlockAfter": "und_shadow_labyrinth",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 18
+      },
+      "featuredDrops": [
+        "双蛟夜影剑"
+      ],
+      "bossId": "boss_headless_knight",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_lava_titan:1",
+            "mob_spider_stalker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_headless_knight:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow_frozenheart",
+      "region": "mount_thunderime",
+      "regionCn": "长冬雪岭",
+      "name": "冰封少年",
+      "recommendedLevel": [
+        49,
+        51
+      ],
+      "firstClearExp": 26000000,
+      "repeatExp": 8500000,
+      "goldReward": 42000,
+      "theme": "snow_mountain",
+      "unlockAfter": "und_underfoot_entrance",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "powerfulEnergies": 14
+      },
+      "featuredDrops": [
+        "寒川断层剑 (粉)"
+      ],
+      "bossId": "mob_bantu_warrior",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:1",
+            "mob_frost_tiger:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow_mountain_ridge",
+      "region": "mount_thunderime",
+      "regionCn": "长冬雪岭",
+      "name": "风刃山脊",
+      "recommendedLevel": [
+        50,
+        52
+      ],
+      "firstClearExp": 28000000,
+      "repeatExp": 9000000,
+      "goldReward": 44000,
+      "theme": "snow_mountain",
+      "unlockAfter": "snow_frozenheart",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 30
+      },
+      "featuredDrops": [
+        "空痕剑深渊池开启"
+      ],
+      "bossId": "mob_bantu_warrior",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "north"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:1",
+            "mob_frost_tiger:2"
+          ]
+        },
+        {
+          "coord": "1_-1",
+          "type": "fairy_shrine",
+          "doors": [
+            "south",
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "2_-1",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2",
+            "mob_frost_tiger:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow_ryku_point",
+      "region": "mount_thunderime",
+      "regionCn": "长冬雪岭",
+      "name": "冻泉天井",
+      "recommendedLevel": [
+        50,
+        52
+      ],
+      "firstClearExp": 30000000,
+      "repeatExp": 9500000,
+      "goldReward": 46000,
+      "theme": "snow_mountain",
+      "unlockAfter": "snow_mountain_ridge",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 16
+      },
+      "featuredDrops": [
+        "流萤陨星刀"
+      ],
+      "bossId": "mob_bantu_warrior",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2",
+            "mob_frost_tiger:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow_white_wasteland",
+      "region": "mount_thunderime",
+      "regionCn": "长冬雪岭",
+      "name": "雪埋旧垒",
+      "recommendedLevel": [
+        51,
+        53
+      ],
+      "firstClearExp": 32000000,
+      "repeatExp": 10000000,
+      "goldReward": 48000,
+      "theme": "snow_mountain",
+      "unlockAfter": "snow_ryku_point",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "powerfulEnergies": 16
+      },
+      "featuredDrops": [
+        "寒川断层剑 (粉)"
+      ],
+      "bossId": "boss_ice_queen_rossi",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:1",
+            "mob_frost_tiger:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ice_queen_rossi:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow_ice_palace",
+      "region": "mount_thunderime",
+      "regionCn": "长冬雪岭",
+      "name": "霜镜王庭",
+      "recommendedLevel": [
+        52,
+        54
+      ],
+      "firstClearExp": 34000000,
+      "repeatExp": 10800000,
+      "goldReward": 50000,
+      "theme": "snow_palace",
+      "unlockAfter": "snow_white_wasteland",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 18
+      },
+      "featuredDrops": [
+        "冰雪女王的冰晶杖"
+      ],
+      "bossId": "boss_ice_queen_rossi",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:1",
+            "mob_frost_tiger:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_ice_queen_rossi:1",
+            "mob_bantu_warrior:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow_skasa_lair",
+      "region": "mount_thunderime",
+      "regionCn": "长冬雪岭",
+      "name": "皑牙之巢 (冰龙皑牙)",
+      "recommendedLevel": [
+        53,
+        55
+      ],
+      "firstClearExp": 42000000,
+      "repeatExp": 13500000,
+      "goldReward": 62000,
+      "theme": "snow_palace",
+      "unlockAfter": "snow_ice_palace",
+      "milestoneTag": "skasa_defeated",
+      "clearMaterials": {
+        "hellInvitations": 24
+      },
+      "featuredDrops": [
+        "寒川断层剑 (粉)",
+        "冰龙皑牙卡片 (冰强+15)"
+      ],
+      "bossId": "boss_skasa_dragon",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_frost_tiger:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_skasa_dragon:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snow_bwanga_camp",
+      "region": "mount_thunderime",
+      "regionCn": "长冬雪岭",
+      "name": "凛峦的修炼场",
+      "recommendedLevel": [
+        54,
+        56
+      ],
+      "firstClearExp": 38000000,
+      "repeatExp": 12200000,
+      "goldReward": 56000,
+      "theme": "snow_mountain",
+      "unlockAfter": "snow_skasa_lair",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 20
+      },
+      "featuredDrops": [
+        "白锋四剑客传承战甲"
+      ],
+      "bossId": "boss_bwanga",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2",
+            "mob_frost_tiger:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_bwanga:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "myre_moonlight_tavern",
+      "region": "north_myre",
+      "regionCn": "北沼旧城",
+      "name": "弯月酒馆",
+      "recommendedLevel": [
+        54,
+        56
+      ],
+      "firstClearExp": 32000000,
+      "repeatExp": 11000000,
+      "goldReward": 55000,
+      "theme": "north_myre",
+      "unlockAfter": "snow_bwanga_camp",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "furnaceCoals": 34
+      },
+      "featuredDrops": [
+        "55级经典史诗深渊池"
+      ],
+      "bossId": "mob_scar_rat",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2",
+            "elite_goblin_captain:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_scar_rat:3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "myre_corrupt_thieves",
+      "region": "north_myre",
+      "regionCn": "北沼旧城",
+      "name": "流亡盗团",
+      "recommendedLevel": [
+        55,
+        57
+      ],
+      "firstClearExp": 34000000,
+      "repeatExp": 11500000,
+      "goldReward": 58000,
+      "theme": "north_myre",
+      "unlockAfter": "myre_moonlight_tavern",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 20
+      },
+      "featuredDrops": [
+        "空痕剑-黯星"
+      ],
+      "bossId": "mob_scar_rat",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2",
+            "mob_spider_stalker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "mob_scar_rat:2",
+            "mob_bantu_warrior:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "myre_hamelin",
+      "region": "north_myre",
+      "regionCn": "北沼旧城",
+      "name": "迷笛村",
+      "recommendedLevel": [
+        56,
+        58
+      ],
+      "firstClearExp": 36000000,
+      "repeatExp": 12200000,
+      "goldReward": 62000,
+      "theme": "north_myre",
+      "unlockAfter": "myre_corrupt_thieves",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 22
+      },
+      "featuredDrops": [
+        "魔笛使者列欧秘宝"
+      ],
+      "bossId": "boss_piper_pete",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:3"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2"
+          ],
+          "fairyType": "ice_cd"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_piper_pete:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "myre_grozny",
+      "region": "north_myre",
+      "regionCn": "北沼旧城",
+      "name": "藤冠绿都",
+      "recommendedLevel": [
+        57,
+        59
+      ],
+      "firstClearExp": 38000000,
+      "repeatExp": 13000000,
+      "goldReward": 65000,
+      "theme": "north_myre",
+      "unlockAfter": "myre_hamelin",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "powerfulEnergies": 18
+      },
+      "featuredDrops": [
+        "55级全职业史诗深渊池"
+      ],
+      "bossId": "boss_piper_pete",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2",
+            "mob_spider_stalker:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:3"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_piper_pete:1",
+            "mob_scar_rat:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "myre_blood_butterfly",
+      "region": "north_myre",
+      "regionCn": "北沼旧城",
+      "name": "赤蝶乱舞",
+      "recommendedLevel": [
+        58,
+        60
+      ],
+      "firstClearExp": 40000000,
+      "repeatExp": 13800000,
+      "goldReward": 68000,
+      "theme": "north_myre",
+      "unlockAfter": "myre_grozny",
+      "milestoneTag": null,
+      "clearMaterials": {
+        "hellInvitations": 24
+      },
+      "featuredDrops": [
+        "流萤陨星刀"
+      ],
+      "bossId": "boss_witch_agaro",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2",
+            "mob_spider_stalker:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2",
+            "mob_lava_titan:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_witch_agaro:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "myre_village_of_confusion",
+      "region": "north_myre",
+      "regionCn": "北沼旧城",
+      "name": "疑云村 (第一纪元终章)",
+      "recommendedLevel": [
+        59,
+        60
+      ],
+      "firstClearExp": 44000000,
+      "repeatExp": 15000000,
+      "goldReward": 76000,
+      "theme": "north_myre",
+      "unlockAfter": "myre_blood_butterfly",
+      "milestoneTag": "act1_classic_arad_clear",
+      "clearMaterials": {
+        "hellInvitations": 30,
+        "bossCatalysts": 3
+      },
+      "featuredDrops": [
+        "55级毕业史诗深渊池"
+      ],
+      "bossId": "boss_witch_agaro",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2",
+            "mob_lava_titan:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_witch_agaro:1",
+            "mob_scar_rat:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancient_kings_ruin",
+      "region": "ancient_arad",
+      "regionCn": "远古地下城",
+      "name": "铸王遗迹 (铸王赫锤)",
+      "recommendedLevel": [
+        50,
+        60
+      ],
+      "firstClearExp": 22000000,
+      "repeatExp": 11000000,
+      "goldReward": 88000,
+      "theme": "ancient_ruin",
+      "unlockAfter": "und_shadow_labyrinth",
+      "milestoneTag": "borodin_defeated",
+      "clearMaterials": {
+        "borodinSeals": 12,
+        "powerfulEnergies": 24
+      },
+      "featuredDrops": [
+        "铸王的永燃战铠",
+        "铸王卡片"
+      ],
+      "bossId": "boss_borodin",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_bantu_warrior:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "elite_guardian_milia:1"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_lava_titan:1"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_borodin:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancient_vilmark",
+      "region": "ancient_arad",
+      "regionCn": "远古地下城",
+      "name": "灰铆帝国试验场 (铁角机王)",
+      "recommendedLevel": [
+        52,
+        60
+      ],
+      "firstClearExp": 24000000,
+      "repeatExp": 12000000,
+      "goldReward": 95000,
+      "theme": "ancient_vilmark",
+      "unlockAfter": "ancient_kings_ruin",
+      "milestoneTag": "mechatau_defeated",
+      "clearMaterials": {
+        "terraniteOres": 12,
+        "bossCatalysts": 2
+      },
+      "featuredDrops": [
+        "陨晶武器保底兑换",
+        "铁角机王火强卡"
+      ],
+      "bossId": "boss_mecha_tau",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_tau_guard:2",
+            "elite_goblin_captain:2"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_lava_titan:1",
+            "mob_tau_guard:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_tau_guard:2"
+          ],
+          "fairyType": "fire_atk"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_mecha_tau:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancient_screaming_cavern",
+      "region": "ancient_arad",
+      "regionCn": "远古地下城",
+      "name": "哀钟洞窟 (裂喉虫王)",
+      "recommendedLevel": [
+        55,
+        60
+      ],
+      "firstClearExp": 26000000,
+      "repeatExp": 13500000,
+      "goldReward": 108000,
+      "theme": "ancient_cavern",
+      "unlockAfter": "ancient_vilmark",
+      "milestoneTag": "nugol_defeated",
+      "clearMaterials": {
+        "screamingEyes": 12,
+        "bossCatalysts": 3
+      },
+      "featuredDrops": [
+        "悲鸣项链/魔剑乌岚",
+        "裂喉虫王物攻卡"
+      ],
+      "bossId": "boss_nugol",
+      "rooms": [
+        {
+          "coord": "0_0",
+          "type": "entry",
+          "doors": [
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:3"
+          ]
+        },
+        {
+          "coord": "1_0",
+          "type": "normal",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_scar_rat:2",
+            "mob_spider_stalker:2"
+          ]
+        },
+        {
+          "coord": "2_0",
+          "type": "fairy_shrine",
+          "doors": [
+            "west",
+            "east"
+          ],
+          "spawns": [
+            "mob_spider_stalker:2"
+          ],
+          "fairyType": "heal_holy"
+        },
+        {
+          "coord": "3_0",
+          "type": "boss",
+          "doors": [
+            "west"
+          ],
+          "spawns": [
+            "boss_nugol:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

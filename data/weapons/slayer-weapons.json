@@ -1,0 +1,283 @@
+{
+  "weapons": [
+    {
+      "id": "epic_wpn_elenoire_50",
+      "canonicalItemId": 124755384,
+      "canonicalMappingMode": "type_reference",
+      "name": "空痕剑 - 黯星",
+      "weaponTypeCode": "10",
+      "weaponSubType": "short_sword",
+      "weaponSubTypeCn": "短剑",
+      "rarity": "epic",
+      "levelReq": 50,
+      "baseStats": {
+        "physAtk": 920,
+        "magAtk": 1120,
+        "indepAtk": 640,
+        "str": 55,
+        "int": 75,
+        "physCritPct": 5,
+        "magCritPct": 8
+      },
+      "speedTierCn": "普通",
+      "attackSpeedPct": -2,
+      "castSpeedPct": 8,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": -5,
+      "magMpPct": -5,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 1,
+      "yRangeBonusPct": 0,
+      "innateElement": null,
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 30,
+            "element": "inherit",
+            "label": "空痕剑附加 30% 白字伤害"
+          }
+        ]
+      },
+      "visual": {
+        "style": "invisible_hilt",
+        "bladeColor": "#80F2FF",
+        "hiltColor": "#C9A55A",
+        "trailColor": "#7CE8FF",
+        "lengthPx": 52
+      },
+      "summary": "透明无剑身传奇短剑；全攻击附加 30% 白字伤害并双倍触发连击。"
+    },
+    {
+      "id": "unique_wpn_meteor_50",
+      "canonicalItemId": 136471078,
+      "canonicalMappingMode": "archetype_prototype",
+      "name": "流萤陨星刀",
+      "weaponTypeCode": "20",
+      "weaponSubType": "katana",
+      "weaponSubTypeCn": "太刀",
+      "rarity": "unique",
+      "levelReq": 50,
+      "baseStats": {
+        "physAtk": 960,
+        "magAtk": 1040,
+        "indepAtk": 640,
+        "str": 62,
+        "int": 68,
+        "physCritPct": 4,
+        "magCritPct": 4
+      },
+      "speedTierCn": "快速",
+      "attackSpeedPct": 6,
+      "castSpeedPct": 10,
+      "physCdPct": -5,
+      "physMpPct": -5,
+      "magCdPct": -5,
+      "magMpPct": -5,
+      "baseHitstopTicks": 5,
+      "hitstunBonusPct": 0,
+      "poiseFactor": 0.95,
+      "yRangeBonusPct": 4,
+      "innateElement": "fire",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "fireDamageBonus": 18,
+        "bleedProcChance": 0.25,
+        "meteorProcChance": 0.08,
+        "bonusWhiteDamage": [
+          {
+            "valuePct": 12,
+            "element": "fire",
+            "label": "炽炎流光火属性附加 12%"
+          }
+        ]
+      },
+      "visual": {
+        "style": "meteor_katana",
+        "bladeColor": "#FF6A2B",
+        "hiltColor": "#2A1E24",
+        "trailColor": "#FF8C42",
+        "lengthPx": 74
+      },
+      "summary": "火属性太刀。命中时有 8% 概率引落一簇陨星，对落点内的目标造成伤害并尝试灼烧。"
+    },
+    {
+      "id": "epic_wpn_yang_bludgeon_85",
+      "canonicalItemId": 232051815,
+      "canonicalMappingMode": "rarity_variant",
+      "name": "凌岳钝刃 : 神",
+      "weaponTypeCode": "30",
+      "weaponSubType": "bludgeon",
+      "weaponSubTypeCn": "钝器",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 1060,
+        "magAtk": 920,
+        "indepAtk": 640,
+        "str": 85,
+        "int": 40,
+        "physCritPct": 3,
+        "magCritPct": 0
+      },
+      "speedTierCn": "缓慢",
+      "attackSpeedPct": -4,
+      "castSpeedPct": 0,
+      "physCdPct": 0,
+      "physMpPct": 0,
+      "magCdPct": 5,
+      "magMpPct": 5,
+      "baseHitstopTicks": 7,
+      "hitstunBonusPct": 25,
+      "poiseFactor": 1.25,
+      "yRangeBonusPct": 6,
+      "innateElement": null,
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "skillAttackMultipliers": [
+          0.22
+        ],
+        "stunProcChance": 0.22
+      },
+      "visual": {
+        "style": "heavy_bludgeon",
+        "bladeColor": "#C4B59B",
+        "hiltColor": "#5E3A26",
+        "trailColor": "#E8D3A2",
+        "lengthPx": 66
+      },
+      "summary": "1.25× 顶级削韧与 +25% 超长硬直；重击附带砸地眩晕冲击波。"
+    },
+    {
+      "id": "unique_wpn_glacier_55",
+      "canonicalItemId": 117465509,
+      "canonicalMappingMode": "type_reference",
+      "name": "寒川断层剑",
+      "weaponTypeCode": "40",
+      "weaponSubType": "zanbato",
+      "weaponSubTypeCn": "巨剑",
+      "rarity": "unique",
+      "levelReq": 50,
+      "baseStats": {
+        "physAtk": 1180,
+        "magAtk": 860,
+        "indepAtk": 650,
+        "str": 98,
+        "int": 35,
+        "physCritPct": 3,
+        "magCritPct": 0
+      },
+      "speedTierCn": "极慢",
+      "attackSpeedPct": -9,
+      "castSpeedPct": -4,
+      "physCdPct": 10,
+      "physMpPct": 10,
+      "magCdPct": 10,
+      "magMpPct": 15,
+      "baseHitstopTicks": 9,
+      "hitstunBonusPct": 15,
+      "poiseFactor": 1.2,
+      "yRangeBonusPct": 12,
+      "innateElement": "ice",
+      "requiresLightsabreMastery": false,
+      "modifiers": {
+        "iceDamageBonus": 24,
+        "freezeProcChance": 0.18,
+        "finalDamagePct": 18
+      },
+      "visual": {
+        "style": "massive_zanbato",
+        "bladeColor": "#63C5FF",
+        "hiltColor": "#1E3A5F",
+        "trailColor": "#9AE6FF",
+        "lengthPx": 86
+      },
+      "summary": "冰属性巨剑。命中有 18% 概率使三枚寒刺合击，追加本段主伤害的 18%，并尝试冰冻目标 2.5 秒。"
+    },
+    {
+      "id": "epic_wpn_balmung_85",
+      "canonicalItemId": 54274859,
+      "canonicalMappingMode": "type_reference",
+      "name": "弧月留白",
+      "weaponTypeCode": "60",
+      "weaponSubType": "lightsabre",
+      "weaponSubTypeCn": "光剑",
+      "rarity": "epic",
+      "levelReq": 85,
+      "baseStats": {
+        "physAtk": 900,
+        "magAtk": 880,
+        "indepAtk": 640,
+        "str": 72,
+        "int": 45,
+        "physCritPct": 5,
+        "magCritPct": 2
+      },
+      "speedTierCn": "极快",
+      "attackSpeedPct": 12,
+      "castSpeedPct": 5,
+      "physCdPct": -10,
+      "physMpPct": -10,
+      "magCdPct": 0,
+      "magMpPct": 0,
+      "baseHitstopTicks": 3,
+      "hitstunBonusPct": -5,
+      "poiseFactor": 0.9,
+      "yRangeBonusPct": 0,
+      "innateElement": "light",
+      "requiresLightsabreMastery": true,
+      "modifiers": {
+        "lightDamageBonus": 16,
+        "electrocuteProcChance": 0.28,
+        "dynamicPrimaryYellowPerEmptySlotPct": 5,
+        "dynamicPrimaryYellowMaxPct": 60
+      },
+      "visual": {
+        "style": "plasma_lightsabre",
+        "bladeColor": "#3BF0FF",
+        "hiltColor": "#E8EEF5",
+        "trailColor": "#7DF9FF",
+        "lengthPx": 70
+      },
+      "summary": "百兵剑士专属光剑，物理技能冷却时间减少 10%。每个有效空槽增加 5% 主黄字，最多 60%，同类取最高值。"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "unique_ring_halgi_bone",
+      "name": "裂牙骨环",
+      "slot": "ring",
+      "rarity": "unique",
+      "counterBaseAtkBonusPct": 40,
+      "summary": "破招命中时，该次攻击基础物理/魔法/独立面板额外提升 40%。"
+    },
+    {
+      "id": "epic_shoulder_magic_cataclysm",
+      "name": "疾战回路之肩",
+      "slot": "shoulder",
+      "rarity": "epic",
+      "basicTrainingMultiplier": 2.5,
+      "cooldownReductionPct": 10,
+      "summary": "基础精通（普攻/里剑式/双刀平砍）攻击力乘算 ×2.5 倍，冷却 -10%。"
+    },
+    {
+      "id": "legendary_neck_vilmark_scream",
+      "name": "哀钟洞窟项链",
+      "slot": "necklace",
+      "rarity": "legendary",
+      "primaryYellowPct": 10,
+      "summary": "经典主黄字 +10%（与弧月留白主黄字冲突取最高值，用于校验冲突规则）。"
+    },
+    {
+      "id": "epic_set_elemental_dropper",
+      "name": "四象天灾 (元素特效模块)",
+      "slot": "armor_set",
+      "rarity": "epic",
+      "extraYellowPct": 12,
+      "elementalWhitePct": 15,
+      "summary": "额外黄字 +12%（不冲突加算）+ 属性白字 +15%（随当前最高属强二次放大）。"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "animated": {
+    "wm_true_awakening": {
+      "sheet": "art/world/apparitions-anim/wm_true_awakening.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 6
+    },
+    "bsk_true_awakening": {
+      "sheet": "art/world/apparitions-anim/bsk_true_awakening.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 6
+    },
+    "asura_true_awakening": {
+      "sheet": "art/world/apparitions-anim/asura_true_awakening.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 6
+    },
+    "dk_y": {
+      "sheet": "art/world/apparitions-anim/dk_y.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 6
+    },
+    "kun_y": {
+      "sheet": "art/world/apparitions-anim/kun_y.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 6
+    },
+    "rog_y": {
+      "sheet": "art/world/apparitions-anim/rog_y.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 6
+    }
+  },
+  "voyageTier1": {
+    "voy_red_ferry_y": {
+      "sheet": "art/world/apparitions/voy_red_ferry_y.webp",
+      "cols": 1,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 1
+    },
+    "voy_ink_walker_y": {
+      "sheet": "art/world/apparitions/voy_ink_walker_y.webp",
+      "cols": 1,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 1
+    },
+    "voy_glass_warden_y": {
+      "sheet": "art/world/apparitions/voy_glass_warden_y.webp",
+      "cols": 1,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 1
+    },
+    "voy_dusk_scepter_y": {
+      "sheet": "art/world/apparitions/voy_dusk_scepter_y.webp",
+      "cols": 1,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 1
+    },
+    "voy_shell_saint_y": {
+      "sheet": "art/world/apparitions/voy_shell_saint_y.webp",
+      "cols": 1,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 1
+    },
+    "voy_blue_runner_y": {
+      "sheet": "art/world/apparitions/voy_blue_runner_y.webp",
+      "cols": 1,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 1
+    },
+    "voy_letter_runner_y": {
+      "sheet": "art/world/apparitions/voy_letter_runner_y.webp",
+      "cols": 1,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 1
+    },
+    "voy_rose_turn_y": {
+      "sheet": "art/world/apparitions/voy_rose_turn_y.webp",
+      "cols": 1,
+      "rows": 1,
+      "cellWidth": 320,
+      "cellHeight": 320,
+      "frameCount": 1
+    }
+  }
+}

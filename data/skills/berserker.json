@@ -1,0 +1,1377 @@
+{
+  "classId": "berserker",
+  "classNameCn": "赤刃狂徒",
+  "awakeningTitles": [
+    "绯狱战鬼",
+    "沸血君王",
+    "极境·赤刃狂徒"
+  ],
+  "armorMastery": "heavy",
+  "canUseLightsabre": false,
+  "baseStats": {
+    "maxHp": 58000,
+    "maxMp": 22000,
+    "str": 2500,
+    "int": 750,
+    "physAtkBase": 230,
+    "magAtkBase": 140,
+    "indepAtkBase": 1360,
+    "physCritPct": 44,
+    "magCritPct": 12,
+    "elemStats": {
+      "fire": 110,
+      "ice": 44,
+      "light": 44,
+      "dark": 66
+    },
+    "weaponMasteryBonusPct": 15
+  },
+  "skills": [
+    {
+      "id": "bz_basic_frenzy",
+      "canonicalRefId": "local:bz_basic_frenzy",
+      "referenceUse": "passive_basis",
+      "name": "双刃狂潮",
+      "slotKey": "X",
+      "unlockLevel": 15,
+      "spCost": 0,
+      "cubeCost": 0,
+      "mpCostBase": 0,
+      "cooldownSec": 0,
+      "command": [],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": true,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": [
+        2,
+        10
+      ],
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 22,
+        "superArmorTicks": null,
+        "invulnTicks": null,
+        "dashVelocityX": 65,
+        "hits": [
+          {
+            "activeTicks": [
+              4,
+              7
+            ],
+            "hitbox": {
+              "x": [
+                8,
+                126
+              ],
+              "y": [
+                -34,
+                34
+              ],
+              "z": [
+                4,
+                98
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 2400,
+            "basePoiseDamage": 6,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 19,
+            "launch": {
+              "vx": 55,
+              "vy": 0,
+              "vz": 0
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.45,
+              "basePower": 1400
+            },
+            "vfxType": "blood_slash"
+          },
+          {
+            "activeTicks": [
+              11,
+              14
+            ],
+            "hitbox": {
+              "x": [
+                12,
+                134
+              ],
+              "y": [
+                -36,
+                36
+              ],
+              "z": [
+                4,
+                100
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 2800,
+            "basePoiseDamage": 7,
+            "hitstopMult": 0.95,
+            "hitstunTicks": 20,
+            "launch": {
+              "vx": 70,
+              "vy": 0,
+              "vz": 0
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.55,
+              "basePower": 1400
+            },
+            "vfxType": "blood_slash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_upper_slash",
+      "canonicalRefId": "local:bz_upper_slash",
+      "name": "上挑",
+      "slotKey": "Z",
+      "unlockLevel": 1,
+      "spCost": 15,
+      "cubeCost": 0,
+      "mpCostBase": 20,
+      "cooldownSec": 2,
+      "command": [
+        "Up",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 26,
+        "superArmorTicks": [
+          2,
+          12
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 55,
+        "hits": [
+          {
+            "activeTicks": [
+              6,
+              11
+            ],
+            "hitbox": {
+              "x": [
+                4,
+                116
+              ],
+              "y": [
+                -32,
+                32
+              ],
+              "z": [
+                0,
+                120
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 4800,
+            "basePoiseDamage": 12,
+            "hitstopMult": 1.05,
+            "hitstunTicks": 24,
+            "launch": {
+              "vx": 50,
+              "vy": 0,
+              "vz": 530
+            },
+            "statusInflict": null,
+            "vfxType": "blood_slash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_gore_cross",
+      "canonicalRefId": "local:bz_gore_cross",
+      "name": "交叉血斩",
+      "slotKey": "A",
+      "unlockLevel": 15,
+      "spCost": 20,
+      "cubeCost": 0,
+      "mpCostBase": 26,
+      "cooldownSec": 3.5,
+      "command": [
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 28,
+        "superArmorTicks": null,
+        "invulnTicks": null,
+        "dashVelocityX": 40,
+        "hits": [
+          {
+            "activeTicks": [
+              5,
+              9
+            ],
+            "hitbox": {
+              "x": [
+                8,
+                155
+              ],
+              "y": [
+                -42,
+                42
+              ],
+              "z": [
+                0,
+                105
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 5400,
+            "basePoiseDamage": 10,
+            "hitstopMult": 1,
+            "hitstunTicks": 22,
+            "launch": {
+              "vx": 60,
+              "vy": 0,
+              "vz": 0
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.75,
+              "basePower": 1900
+            },
+            "vfxType": "gore_cross"
+          },
+          {
+            "activeTicks": [
+              13,
+              18
+            ],
+            "hitbox": {
+              "x": [
+                24,
+                240
+              ],
+              "y": [
+                -56,
+                56
+              ],
+              "z": [
+                0,
+                120
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 7200,
+            "basePoiseDamage": 14,
+            "hitstopMult": 1.1,
+            "hitstunTicks": 24,
+            "launch": {
+              "vx": 120,
+              "vy": 0,
+              "vz": 120
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.85,
+              "basePower": 2100
+            },
+            "vfxType": "gore_cross"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_mountain_wheel",
+      "canonicalRefId": "local:bz_mountain_wheel",
+      "name": "撼岳击",
+      "slotKey": "S",
+      "unlockLevel": 10,
+      "spCost": 25,
+      "cubeCost": 0,
+      "mpCostBase": 45,
+      "cooldownSec": 5,
+      "command": [
+        "Down",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 34,
+        "superArmorTicks": [
+          2,
+          24
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 260,
+        "hits": [
+          {
+            "activeTicks": [
+              14,
+              21
+            ],
+            "hitbox": {
+              "x": [
+                -60,
+                210
+              ],
+              "y": [
+                -82,
+                82
+              ],
+              "z": [
+                0,
+                95
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 11500,
+            "basePoiseDamage": 22,
+            "hitstopMult": 1.25,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 90,
+              "vy": 0,
+              "vz": 310
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.9,
+              "basePower": 2400
+            },
+            "vfxType": "blood_shockwave"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_bloodlust_grab",
+      "canonicalRefId": "local:bz_bloodlust_grab",
+      "name": "摄魂擒拿",
+      "slotKey": "D",
+      "unlockLevel": 25,
+      "spCost": 30,
+      "cubeCost": 0,
+      "mpCostBase": 65,
+      "cooldownSec": 6.5,
+      "command": [
+        "Down",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": true,
+      "warpGrabRangePx": 110,
+      "buffEffect": {
+        "id": "buff_bloodlust_str",
+        "name": "嗜魂力量增幅",
+        "durationSec": 20,
+        "strBonus": 320
+      },
+      "timeline": {
+        "totalTicks": 36,
+        "superArmorTicks": [
+          1,
+          10
+        ],
+        "invulnTicks": [
+          6,
+          28
+        ],
+        "dashVelocityX": 45,
+        "hits": [
+          {
+            "activeTicks": [
+              6,
+              10
+            ],
+            "hitbox": {
+              "x": [
+                0,
+                110
+              ],
+              "y": [
+                -36,
+                36
+              ],
+              "z": [
+                0,
+                96
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 5200,
+            "basePoiseDamage": 24,
+            "hitstopMult": 1,
+            "hitstunTicks": 28,
+            "launch": {
+              "vx": 20,
+              "vy": 0,
+              "vz": 120
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.8,
+              "basePower": 2200
+            },
+            "vfxType": "blood_grab"
+          },
+          {
+            "activeTicks": [
+              20,
+              26
+            ],
+            "hitbox": {
+              "x": [
+                -40,
+                185
+              ],
+              "y": [
+                -74,
+                74
+              ],
+              "z": [
+                0,
+                125
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 12600,
+            "basePoiseDamage": 28,
+            "hitstopMult": 1.3,
+            "hitstunTicks": 28,
+            "launch": {
+              "vx": 220,
+              "vy": 0,
+              "vz": 340
+            },
+            "statusInflict": null,
+            "vfxType": "blood_eruption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_derange",
+      "canonicalRefId": "local:bz_derange",
+      "name": "狂热",
+      "slotKey": "Q",
+      "unlockLevel": 25,
+      "spCost": 30,
+      "cubeCost": 0,
+      "mpCostBase": 90,
+      "cooldownSec": 10,
+      "command": [
+        "Forward",
+        "Forward",
+        "Space"
+      ],
+      "scalingMode": "cast_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": {
+        "id": "buff_derange",
+        "name": "狂热",
+        "durationSec": 60,
+        "strBonus": 650,
+        "attackSpeedPct": 18,
+        "moveSpeedPct": 18,
+        "skillAttackPct": 18
+      },
+      "timeline": {
+        "totalTicks": 20,
+        "superArmorTicks": [
+          1,
+          16
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": []
+      }
+    },
+    {
+      "id": "bz_thirst",
+      "canonicalRefId": "local:bz_thirst",
+      "name": "血誓唤醒",
+      "slotKey": "W",
+      "unlockLevel": 35,
+      "spCost": 35,
+      "cubeCost": 0,
+      "mpCostBase": 75,
+      "cooldownSec": 8,
+      "command": [
+        "Up",
+        "Up",
+        "Space"
+      ],
+      "scalingMode": "cast_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "hpCostPct": 12,
+      "buffEffect": {
+        "id": "buff_thirst",
+        "name": "血誓狂热",
+        "durationSec": 45,
+        "bleedingTargetBonusPct": 25
+      },
+      "timeline": {
+        "totalTicks": 22,
+        "superArmorTicks": [
+          1,
+          18
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              10,
+              15
+            ],
+            "hitbox": {
+              "x": [
+                -180,
+                180
+              ],
+              "y": [
+                -120,
+                120
+              ],
+              "z": [
+                0,
+                120
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 3600,
+            "basePoiseDamage": 8,
+            "hitstopMult": 0.6,
+            "hitstunTicks": 16,
+            "launch": {
+              "vx": 20,
+              "vy": 0,
+              "vz": 0
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 1,
+              "basePower": 2600
+            },
+            "vfxType": "blood_aura_pulse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_raging_fury",
+      "canonicalRefId": "local:bz_raging_fury",
+      "name": "赤怒爆发",
+      "slotKey": "F",
+      "unlockLevel": 30,
+      "spCost": 35,
+      "cubeCost": 1,
+      "mpCostBase": 140,
+      "cooldownSec": 10,
+      "command": [
+        "Up",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "talismanOverride": {
+        "id": "cp_bz_fury_instant",
+        "name": "狂暴怒气",
+        "rangeMult": 1.25,
+        "extraEchoRatio": 0.24,
+        "echoDelayTicks": 8
+      },
+      "timeline": {
+        "totalTicks": 30,
+        "superArmorTicks": [
+          1,
+          22
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              6,
+              12
+            ],
+            "hitbox": {
+              "x": [
+                -150,
+                175
+              ],
+              "y": [
+                -96,
+                96
+              ],
+              "z": [
+                0,
+                155
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 14800,
+            "basePoiseDamage": 20,
+            "hitstopMult": 1.1,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 420
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.7,
+              "basePower": 2400
+            },
+            "vfxType": "blood_eruption"
+          },
+          {
+            "activeTicks": [
+              15,
+              22
+            ],
+            "hitbox": {
+              "x": [
+                -170,
+                195
+              ],
+              "y": [
+                -105,
+                105
+              ],
+              "z": [
+                0,
+                170
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 16200,
+            "basePoiseDamage": 24,
+            "hitstopMult": 1.2,
+            "hitstunTicks": 28,
+            "launch": {
+              "vx": 70,
+              "vy": 0,
+              "vz": 450
+            },
+            "statusInflict": null,
+            "vfxType": "blood_eruption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_bloody_twister",
+      "canonicalRefId": "local:bz_bloody_twister",
+      "name": "缚魂涡斩",
+      "slotKey": "G",
+      "unlockLevel": 35,
+      "spCost": 40,
+      "cubeCost": 1,
+      "mpCostBase": 195,
+      "cooldownSec": 14,
+      "command": [
+        "Back",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 46,
+        "superArmorTicks": [
+          1,
+          40
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              8,
+              22
+            ],
+            "hitbox": {
+              "x": [
+                0,
+                320
+              ],
+              "y": [
+                -120,
+                120
+              ],
+              "z": [
+                0,
+                130
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 9200,
+            "basePoiseDamage": 18,
+            "hitstopMult": 0.75,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": -180,
+              "vy": 0,
+              "vz": 0
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.8,
+              "basePower": 2600
+            },
+            "vfxType": "blood_vortex"
+          },
+          {
+            "activeTicks": [
+              28,
+              35
+            ],
+            "hitbox": {
+              "x": [
+                -40,
+                260
+              ],
+              "y": [
+                -115,
+                115
+              ],
+              "z": [
+                0,
+                145
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 24500,
+            "basePoiseDamage": 34,
+            "hitstopMult": 1.4,
+            "hitstunTicks": 30,
+            "launch": {
+              "vx": 260,
+              "vy": 0,
+              "vz": 300
+            },
+            "statusInflict": null,
+            "vfxType": "blood_slash_mega"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_blood_sword",
+      "canonicalRefId": "local:bz_blood_sword",
+      "name": "赤潮血剑",
+      "slotKey": "H",
+      "unlockLevel": 40,
+      "spCost": 45,
+      "cubeCost": 2,
+      "mpCostBase": 230,
+      "cooldownSec": 15,
+      "command": [
+        "Down",
+        "Forward",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "talismanOverride": {
+        "id": "cp_bz_blood_sword_boil",
+        "name": "血气沸腾",
+        "rangeMult": 1.3,
+        "extraEchoRatio": 0.28,
+        "echoDelayTicks": 4
+      },
+      "timeline": {
+        "totalTicks": 38,
+        "superArmorTicks": [
+          1,
+          24
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 140,
+        "hits": [
+          {
+            "activeTicks": [
+              11,
+              16
+            ],
+            "hitbox": {
+              "x": [
+                10,
+                290
+              ],
+              "y": [
+                -90,
+                90
+              ],
+              "z": [
+                0,
+                130
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 31500,
+            "basePoiseDamage": 36,
+            "hitstopMult": 1.45,
+            "hitstunTicks": 30,
+            "launch": {
+              "vx": 240,
+              "vy": 0,
+              "vz": 260
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.9,
+              "basePower": 3000
+            },
+            "vfxType": "blood_sword_detonate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_outrage_break",
+      "canonicalRefId": "local:bz_outrage_break",
+      "name": "震地崩裂",
+      "slotKey": "E",
+      "unlockLevel": 45,
+      "spCost": 50,
+      "cubeCost": 2,
+      "mpCostBase": 340,
+      "cooldownSec": 26,
+      "command": [
+        "Back",
+        "Down",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 58,
+        "superArmorTicks": [
+          1,
+          48
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 160,
+        "hits": [
+          {
+            "activeTicks": [
+              18,
+              24
+            ],
+            "hitbox": {
+              "x": [
+                -120,
+                280
+              ],
+              "y": [
+                -125,
+                125
+              ],
+              "z": [
+                0,
+                130
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 21000,
+            "basePoiseDamage": 28,
+            "hitstopMult": 1.3,
+            "hitstunTicks": 28,
+            "launch": {
+              "vx": 80,
+              "vy": 0,
+              "vz": 360
+            },
+            "statusInflict": {
+              "type": "burn",
+              "chance": 0.75,
+              "basePower": 2600
+            },
+            "vfxType": "lava_outrage"
+          },
+          {
+            "activeTicks": [
+              30,
+              42
+            ],
+            "hitbox": {
+              "x": [
+                -180,
+                360
+              ],
+              "y": [
+                -150,
+                150
+              ],
+              "z": [
+                0,
+                190
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 38500,
+            "basePoiseDamage": 42,
+            "hitstopMult": 1.5,
+            "hitstunTicks": 34,
+            "launch": {
+              "vx": 220,
+              "vy": 0,
+              "vz": 440
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 1,
+              "basePower": 3500
+            },
+            "vfxType": "lava_outrage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_extreme_overkill",
+      "canonicalRefId": "local:bz_extreme_overkill",
+      "name": "绯狱血刃",
+      "slotKey": "R",
+      "unlockLevel": 50,
+      "spCost": 0,
+      "cubeCost": 5,
+      "mpCostBase": 680,
+      "cooldownSec": 65,
+      "command": [
+        "Up",
+        "Up",
+        "Down",
+        "Down",
+        "Z"
+      ],
+      "scalingMode": "fixed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 74,
+        "superArmorTicks": [
+          1,
+          70
+        ],
+        "invulnTicks": [
+          1,
+          60
+        ],
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              26,
+              34
+            ],
+            "hitbox": {
+              "x": [
+                -240,
+                440
+              ],
+              "y": [
+                -185,
+                185
+              ],
+              "z": [
+                0,
+                230
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 34000,
+            "basePoiseDamage": 36,
+            "hitstopMult": 1.35,
+            "hitstunTicks": 34,
+            "launch": {
+              "vx": 100,
+              "vy": 0,
+              "vz": 360
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 1,
+              "basePower": 4200
+            },
+            "vfxType": "awakening_blood_sword"
+          },
+          {
+            "activeTicks": [
+              46,
+              56
+            ],
+            "hitbox": {
+              "x": [
+                -300,
+                480
+              ],
+              "y": [
+                -200,
+                200
+              ],
+              "z": [
+                0,
+                250
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 62000,
+            "basePoiseDamage": 56,
+            "hitstopMult": 1.65,
+            "hitstunTicks": 38,
+            "launch": {
+              "vx": 320,
+              "vy": 0,
+              "vz": 480
+            },
+            "statusInflict": null,
+            "vfxType": "awakening_blood_finale"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bz_awakening2_blood_rive",
+      "canonicalRefId": "local:bz_awakening2_blood_rive",
+      "name": "赤狱倾天 (二觉)",
+      "slotKey": "T",
+      "unlockLevel": 75,
+      "spCost": 0,
+      "cubeCost": 10,
+      "mpCostBase": 720,
+      "cooldownSec": 95,
+      "command": [
+        "Down",
+        "Down",
+        "Up",
+        "Up",
+        "Z"
+      ],
+      "scalingMode": "fixed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 80,
+        "superArmorTicks": [
+          1,
+          78
+        ],
+        "invulnTicks": [
+          1,
+          70
+        ],
+        "dashVelocityX": 80,
+        "hits": [
+          {
+            "activeTicks": [
+              16,
+              24
+            ],
+            "hitbox": {
+              "x": [
+                -360,
+                520
+              ],
+              "y": [
+                -190,
+                190
+              ],
+              "z": [
+                0,
+                210
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 44640,
+            "basePoiseDamage": 32,
+            "hitstopMult": 1.2,
+            "hitstunTicks": 36,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 180
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.85,
+              "basePower": 260
+            },
+            "vfxType": "awakening_tempest"
+          },
+          {
+            "activeTicks": [
+              46,
+              58
+            ],
+            "hitbox": {
+              "x": [
+                -400,
+                580
+              ],
+              "y": [
+                -200,
+                200
+              ],
+              "z": [
+                0,
+                220
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 79360,
+            "basePoiseDamage": 52,
+            "hitstopMult": 1.7,
+            "hitstunTicks": 48,
+            "launch": {
+              "vx": 320,
+              "vy": 0,
+              "vz": 320
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.95,
+              "basePower": 320
+            },
+            "vfxType": "awakening_tempest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bsk_true_awakening",
+      "canonicalRefId": "local:bsk_true_awakening",
+      "name": "血潮尽灭 (真觉)",
+      "slotKey": "Y",
+      "unlockLevel": 85,
+      "spCost": 0,
+      "cubeCost": 15,
+      "mpCostBase": 1400,
+      "cooldownSec": 180,
+      "command": [
+        "Up",
+        "Down",
+        "Forward",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "fixed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 92,
+        "superArmorTicks": [
+          1,
+          88
+        ],
+        "invulnTicks": [
+          1,
+          84
+        ],
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              18,
+              25
+            ],
+            "hitbox": {
+              "x": [
+                -360,
+                520
+              ],
+              "y": [
+                -240,
+                240
+              ],
+              "z": [
+                0,
+                280
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 14700,
+            "basePoiseDamage": 32,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 34,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 180
+            },
+            "statusInflict": null,
+            "vfxType": "true_awaken_blood"
+          },
+          {
+            "activeTicks": [
+              40,
+              48
+            ],
+            "hitbox": {
+              "x": [
+                -380,
+                540
+              ],
+              "y": [
+                -240,
+                240
+              ],
+              "z": [
+                0,
+                280
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 18900,
+            "basePoiseDamage": 38,
+            "hitstopMult": 1,
+            "hitstunTicks": 36,
+            "launch": {
+              "vx": 60,
+              "vy": 0,
+              "vz": 220
+            },
+            "statusInflict": null,
+            "vfxType": "true_awaken_blood"
+          },
+          {
+            "activeTicks": [
+              66,
+              76
+            ],
+            "hitbox": {
+              "x": [
+                -420,
+                580
+              ],
+              "y": [
+                -260,
+                260
+              ],
+              "z": [
+                0,
+                300
+              ]
+            },
+            "damageMode": "physical_fixed",
+            "percentValue": 0,
+            "fixedValue": 42000,
+            "basePoiseDamage": 55,
+            "hitstopMult": 1.6,
+            "hitstunTicks": 42,
+            "launch": {
+              "vx": 220,
+              "vy": 0,
+              "vz": 420
+            },
+            "statusInflict": null,
+            "vfxType": "true_awaken_blood"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "zOrder": [
+    "backWing",
+    "setBack",
+    "bodyCoat",
+    "frontWeapon",
+    "foreground",
+    "nameTitle"
+  ],
+  "wingSpec": {
+    "grid": [
+      4,
+      1
+    ],
+    "cellWidth": 128,
+    "cellHeight": 128,
+    "backAnchor": [
+      64,
+      74
+    ],
+    "framePeriodTicks": 8
+  },
+  "optionalVfxSpec": {
+    "grid": [
+      4,
+      2
+    ],
+    "cellWidth": 128,
+    "cellHeight": 128,
+    "groundAnchor": [
+      64,
+      112
+    ]
+  },
+  "epicSets": {
+    "clock": {
+      "setKey": "clock",
+      "name": "疾战回路",
+      "motif": "clockwork_gears",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#6fd3ff",
+      "accentColor": "#ffe28a",
+      "layer": "setBack",
+      "image": "set-clock"
+    },
+    "storm": {
+      "setKey": "storm",
+      "name": "四象天灾",
+      "motif": "elemental_runes",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#7ce8ff",
+      "accentColor": "#ff9e52",
+      "layer": "setBack",
+      "image": "set-storm"
+    },
+    "moon": {
+      "setKey": "moon",
+      "name": "夜幕长歌",
+      "motif": "dark_flames",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#8c62ff",
+      "accentColor": "#d7b3ff",
+      "layer": "setBack",
+      "image": "set-moon"
+    },
+    "banner": {
+      "setKey": "banner",
+      "name": "哨阵统领",
+      "motif": "command_banner",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#ffcf66",
+      "accentColor": "#ff7a45",
+      "layer": "setBack",
+      "image": "set-banner"
+    },
+    "forge": {
+      "setKey": "forge",
+      "name": "熔炉铁卫",
+      "motif": "tempered_shield",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#ff853b",
+      "accentColor": "#ffe1a4",
+      "layer": "setBack",
+      "image": "set-forge"
+    },
+    "blood": {
+      "setKey": "blood",
+      "name": "赤誓同袍",
+      "motif": "ruby_fangs",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#fb4157",
+      "accentColor": "#ffe395",
+      "layer": "setBack",
+      "image": "set-blood"
+    },
+    "web": {
+      "setKey": "web",
+      "name": "织毒者",
+      "motif": "silk_web",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#78ffd7",
+      "accentColor": "#cdff6d",
+      "layer": "setBack",
+      "image": "set-web"
+    },
+    "astral": {
+      "setKey": "astral",
+      "name": "碎星秘仪",
+      "motif": "astral_ring",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#689cff",
+      "accentColor": "#ffe083",
+      "layer": "setBack",
+      "image": "set-astral"
+    },
+    "tempest": {
+      "setKey": "tempest",
+      "name": "雷劫",
+      "motif": "wind_current",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#35dcc7",
+      "accentColor": "#ecfff6",
+      "layer": "setBack",
+      "image": "set-tempest"
+    },
+    "shade": {
+      "setKey": "shade",
+      "name": "伏影诀",
+      "motif": "shadow_blades",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#b274f2",
+      "accentColor": "#fad8ff",
+      "layer": "setBack",
+      "image": "set-shade"
+    },
+    "stride": {
+      "setKey": "stride",
+      "name": "凌空射手",
+      "motif": "winged_wheel",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#ff893d",
+      "accentColor": "#b3fffe",
+      "layer": "setBack",
+      "image": "set-stride"
+    },
+    "crown": {
+      "setKey": "crown",
+      "name": "狮旗近卫",
+      "motif": "golden_crown",
+      "requiredSlots": [
+        "top",
+        "bottom",
+        "shoulder",
+        "belt",
+        "shoes"
+      ],
+      "primaryColor": "#ffca4c",
+      "accentColor": "#71aaff",
+      "layer": "setBack",
+      "image": "set-crown"
+    }
+  }
+}

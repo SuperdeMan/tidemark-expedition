@@ -1,0 +1,96 @@
+{
+  "unique_wpn_glacier_55": [
+    {
+      "name": "寒川断层剑",
+      "editions": "75级 领主神器"
+    }
+  ],
+  "m2_wpn_twin_dragon_50": [
+    {
+      "name": "双蛟夜影剑",
+      "editions": "50级 神器"
+    }
+  ],
+  "m3_epic_balmung_85": [
+    {
+      "name": "弧月留白",
+      "editions": "85级 史诗"
+    }
+  ],
+  "m3_epic_great_elenoire_85": [
+    {
+      "name": "空痕剑 - 晨星",
+      "editions": "75级 史诗"
+    }
+  ],
+  "m2_epic_elenoire_50": [
+    {
+      "name": "空痕剑 - 黯星",
+      "editions": "50级 史诗"
+    }
+  ],
+  "m2_wpn_terranite_zanbato_55": [
+    {
+      "name": "陨晶大剑",
+      "editions": "50级 神器"
+    },
+    {
+      "name": "陨晶巨剑",
+      "editions": "55级 神器"
+    }
+  ],
+  "m2_wpn_meteor_katana_50": [
+    {
+      "name": "流萤陨星刀",
+      "editions": "50级 神器"
+    }
+  ],
+  "m2_epic_apophis_55": [
+    {
+      "name": "鸣渊剑·乌岚",
+      "editions": "55级 神器"
+    }
+  ],
+  "m4_savior_lightsabre_85": [
+    {
+      "name": "初烬光剑",
+      "editions": "85级 史诗"
+    }
+  ],
+  "m4_savior_cross_85": [
+    {
+      "name": "初烬十字架",
+      "editions": "85级 史诗"
+    }
+  ],
+  "m4_savior_katana_85": [
+    {
+      "name": "初烬太刀",
+      "editions": "85级 史诗"
+    }
+  ],
+  "m4_savior_revolver_85": [
+    {
+      "name": "初烬左轮枪",
+      "editions": "85级 史诗"
+    }
+  ],
+  "m4_savior_glove_85": [
+    {
+      "name": "初烬拳套",
+      "editions": "85级 史诗"
+    }
+  ],
+  "m4_savior_staff_85": [
+    {
+      "name": "初烬法杖",
+      "editions": "85级 史诗"
+    }
+  ],
+  "m3_leg_liberation_katana_85": [
+    {
+      "name": "渡灵太刀",
+      "editions": "85级 传说"
+    }
+  ]
+}

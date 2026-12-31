@@ -1,0 +1,8946 @@
+{
+  "current85_anchor": [
+    0.21811,
+    0.5155
+  ],
+  "current85_auto_gun": [
+    0.12148,
+    0.76943,
+    0.38601
+  ],
+  "current85_battle_axe": [
+    0.15944,
+    0.55594
+  ],
+  "current85_bludgeon": [
+    0.16709,
+    0.52536
+  ],
+  "current85_boxing_glove": [
+    0.33644,
+    0.55682
+  ],
+  "current85_cane": [
+    0.13903,
+    0.5813
+  ],
+  "current85_chakra_weapon": [
+    0.21811,
+    0.53448
+  ],
+  "current85_court_blade": [
+    0.14413,
+    0.49138
+  ],
+  "current85_flux_blade": [
+    0.14413,
+    0.51449
+  ],
+  "current85_gauntlet": [
+    0.3459,
+    0.50253
+  ],
+  "current85_halberd": [
+    0.26148,
+    0.48182
+  ],
+  "current85_hand_cannon": [
+    0.22066,
+    0.50813,
+    0.50813
+  ],
+  "current85_harp_bow": [
+    0.50383,
+    0.76667
+  ],
+  "current85_heavy_bow": [
+    0.18495,
+    0.53358
+  ],
+  "current85_lattice_bow": [
+    0.50128,
+    0.53361
+  ],
+  "current85_long_sabre": [
+    0.09566,
+    0.4661
+  ],
+  "current85_maul_blade": [
+    0.14413,
+    0.52532
+  ],
+  "current85_pulley_bow": [
+    0.50128,
+    0.87712
+  ],
+  "current85_revolver": [
+    0.11349,
+    0.7684,
+    0.45455
+  ],
+  "current85_shade_lance": [
+    0.23597,
+    0.51818
+  ],
+  "current85_spirit_bow": [
+    0.50128,
+    0.84021
+  ],
+  "current85_staff": [
+    0.22577,
+    0.5463
+  ],
+  "current85_sun_lance": [
+    0.23597,
+    0.50806
+  ],
+  "current85_totem": [
+    0.10332,
+    0.52841
+  ],
+  "current85_twin_blade": [
+    0.14413,
+    0.53614
+  ],
+  "current85_zanbato": [
+    0.14413,
+    0.50935
+  ],
+  "dawn85_anchor": [
+    0.21811,
+    0.51154
+  ],
+  "dawn85_bowgun": [
+    0.1416,
+    0.55143,
+    0.54857
+  ],
+  "dawn85_boxing_glove": [
+    0.33377,
+    0.52344
+  ],
+  "dawn85_broomstick": [
+    0.16454,
+    0.58333
+  ],
+  "dawn85_cane": [
+    0.13903,
+    0.60744
+  ],
+  "dawn85_claw": [
+    0.23852,
+    0.52049
+  ],
+  "dawn85_court_blade": [
+    0.14413,
+    0.57692
+  ],
+  "dawn85_cross": [
+    0.21811,
+    0.52516
+  ],
+  "dawn85_dagger": [
+    0.1977,
+    0.54505
+  ],
+  "dawn85_flux_blade": [
+    0.14413,
+    0.50694
+  ],
+  "dawn85_harp_bow": [
+    0.50638,
+    0.81604
+  ],
+  "dawn85_heavy_bow": [
+    0.18495,
+    0.50752
+  ],
+  "dawn85_knuckle": [
+    0.35788,
+    0.54372
+  ],
+  "dawn85_lattice_bow": [
+    0.50128,
+    0.52083
+  ],
+  "dawn85_long_lance": [
+    0.12628,
+    0.54478
+  ],
+  "dawn85_long_sabre": [
+    0.09311,
+    0.47414
+  ],
+  "dawn85_maul_blade": [
+    0.14413,
+    0.51705
+  ],
+  "dawn85_musket": [
+    0.3125,
+    0.67157,
+    0.64706
+  ],
+  "dawn85_pole": [
+    0.1773,
+    0.53636
+  ],
+  "dawn85_pulley_bow": [
+    0.50128,
+    0.85294
+  ],
+  "dawn85_revolver": [
+    0.14933,
+    0.76875,
+    0.48958
+  ],
+  "dawn85_rod": [
+    0.15434,
+    0.59402
+  ],
+  "dawn85_rosary": [
+    0.40763,
+    0.13682
+  ],
+  "dawn85_scythe": [
+    0.25638,
+    0.4115
+  ],
+  "dawn85_shade_lance": [
+    0.23597,
+    0.53279
+  ],
+  "dawn85_spear": [
+    0.26658,
+    0.41912
+  ],
+  "dawn85_spirit_bow": [
+    0.51403,
+    0.61275
+  ],
+  "dawn85_staff": [
+    0.22577,
+    0.55263
+  ],
+  "dawn85_sun_lance": [
+    0.24617,
+    0.52985
+  ],
+  "dawn85_tonfa": [
+    0.24617,
+    0.6903
+  ],
+  "dawn85_totem": [
+    0.11352,
+    0.53226
+  ],
+  "epic_wpn_avenger_scythe_85": [
+    0.12883,
+    0.42083
+  ],
+  "epic_wpn_bm_spear_85": [
+    0.16964,
+    0.52128
+  ],
+  "epic_wpn_brawler_claw_85": [
+    0.23597,
+    0.48729
+  ],
+  "epic_wpn_crusader_cross_85": [
+    0.21811,
+    0.54027
+  ],
+  "epic_wpn_daychord_85": [
+    0.14413,
+    0.53614
+  ],
+  "epic_wpn_fighter_tonfa_85": [
+    0.24617,
+    0.69192
+  ],
+  "epic_wpn_grappler_gauntlet_85": [
+    0.34291,
+    0.52956
+  ],
+  "epic_wpn_gunner_musket_85": [
+    0.3125,
+    0.70354,
+    0.68142
+  ],
+  "epic_wpn_lancer_lance_85": [
+    0.17474,
+    0.52128
+  ],
+  "epic_wpn_mage_pole_85": [
+    0.23852,
+    0.36111
+  ],
+  "epic_wpn_mechanic_autogun_85": [
+    0.12284,
+    0.76866,
+    0.31095
+  ],
+  "epic_wpn_nen_knuckle_85": [
+    0.35714,
+    0.54167
+  ],
+  "epic_wpn_priest_rosary_85": [
+    0.40588,
+    0.1323
+  ],
+  "epic_wpn_rogue_dagger_85": [
+    0.1926,
+    0.4734
+  ],
+  "epic_wpn_spitfire_bowgun_85": [
+    0.14158,
+    0.51714,
+    0.50857
+  ],
+  "epic_wpn_summoner_rod_85": [
+    0.15434,
+    0.56818
+  ],
+  "epic_wpn_tidescript_85": [
+    0.14413,
+    0.5
+  ],
+  "epic_wpn_witch_broom_85": [
+    0.16454,
+    0.55729
+  ],
+  "epic_wpn_yang_bludgeon_85": [
+    0.16709,
+    0.52717
+  ],
+  "lorien_kiln_cleaver": [
+    0.14923,
+    0.545
+  ],
+  "m1_wpn_blazing_sun_katana": [
+    0.14413,
+    0.53571
+  ],
+  "m1_wpn_guis_blood_katana": [
+    0.14413,
+    0.52222
+  ],
+  "m1_wpn_guis_frost_lightsabre": [
+    0.14158,
+    0.54688
+  ],
+  "m1_wpn_iron_katana": [
+    0.11352,
+    0.5
+  ],
+  "m1_wpn_kinol_shortsword": [
+    0.14413,
+    0.5
+  ],
+  "m1_wpn_lorien_rare_katana": [
+    0.14413,
+    0.44565
+  ],
+  "m1_wpn_mirkwood_blade": [
+    0.14413,
+    0.45745
+  ],
+  "m1_wpn_shauta_zanbato": [
+    0.13903,
+    0.6375
+  ],
+  "m1_wpn_steel_katana": [
+    0.11607,
+    0.52128
+  ],
+  "m2_epic_apophis_55": [
+    0.14158,
+    0.50763
+  ],
+  "m2_epic_bates_glove_55": [
+    0.33475,
+    0.56091
+  ],
+  "m2_epic_elenoire_50": [
+    0.14413,
+    0.51299
+  ],
+  "m2_epic_forbidden_staff_55": [
+    0.23087,
+    0.51408
+  ],
+  "m2_epic_heavenly_totem_55": [
+    0.10332,
+    0.51149
+  ],
+  "m2_epic_ranger_fate_55": [
+    0.10743,
+    0.77053,
+    0.52899
+  ],
+  "m2_wpn_behemoth_revolver": [
+    0.10829,
+    0.76633,
+    0.51005
+  ],
+  "m2_wpn_behemoth_staff": [
+    0.22832,
+    0.51538
+  ],
+  "m2_wpn_meteor_katana_50": [
+    0.14413,
+    0.34932
+  ],
+  "m2_wpn_sky_glove": [
+    0.33862,
+    0.54847
+  ],
+  "m2_wpn_sky_lightsabre": [
+    0.12883,
+    0.50556
+  ],
+  "m2_wpn_terranite_zanbato_55": [
+    0.14158,
+    0.58257
+  ],
+  "m2_wpn_twin_dragon_50": [
+    0.13138,
+    0.51124
+  ],
+  "m2_wpn_underfoot_totem": [
+    0.10332,
+    0.51667
+  ],
+  "m3_epic_balmung_85": [
+    0.13903,
+    0.51053
+  ],
+  "m3_epic_battle_axe_85": [
+    0.15944,
+    0.59643
+  ],
+  "m3_epic_great_elenoire_85": [
+    0.14413,
+    0.50758
+  ],
+  "m3_epic_hand_cannon_85": [
+    0.22577,
+    0.52652,
+    0.50758
+  ],
+  "m3_leg_liberation_katana_85": [
+    0.15179,
+    0.5
+  ],
+  "m4_savior_anchor_85": [
+    0.21811,
+    0.52362
+  ],
+  "m4_savior_auto_gun_85": [
+    0.13591,
+    0.76716,
+    0.32843
+  ],
+  "m4_savior_battle_axe_85": [
+    0.15944,
+    0.50962
+  ],
+  "m4_savior_bludgeon_85": [
+    0.16709,
+    0.54435
+  ],
+  "m4_savior_bowgun_85": [
+    0.14413,
+    0.52548,
+    0.52229
+  ],
+  "m4_savior_broomstick_85": [
+    0.16454,
+    0.58081
+  ],
+  "m4_savior_cane_85": [
+    0.13903,
+    0.53241
+  ],
+  "m4_savior_chakra_weapon_85": [
+    0.21811,
+    0.53049
+  ],
+  "m4_savior_claw_85": [
+    0.24107,
+    0.54661
+  ],
+  "m4_savior_court_blade_85": [
+    0.14413,
+    0.48413
+  ],
+  "m4_savior_cross_85": [
+    0.21811,
+    0.5069
+  ],
+  "m4_savior_dagger_85": [
+    0.1977,
+    0.49419
+  ],
+  "m4_savior_flux_blade_85": [
+    0.14413,
+    0.54268
+  ],
+  "m4_savior_gauntlet_85": [
+    0.34158,
+    0.50263
+  ],
+  "m4_savior_glove_85": [
+    0.33757,
+    0.53665
+  ],
+  "m4_savior_halberd_85": [
+    0.26148,
+    0.52206
+  ],
+  "m4_savior_hand_cannon_85": [
+    0.21811,
+    0.52326,
+    0.51938
+  ],
+  "m4_savior_harp_bow_85": [
+    0.50638,
+    0.805
+  ],
+  "m4_savior_heavy_bow_85": [
+    0.18495,
+    0.53409
+  ],
+  "m4_savior_katana_85": [
+    0.14413,
+    0.48592
+  ],
+  "m4_savior_knuckle_85": [
+    0.35788,
+    0.54865
+  ],
+  "m4_savior_lattice_bow_85": [
+    0.50128,
+    0.45575
+  ],
+  "m4_savior_lightsabre_85": [
+    0.11607,
+    0.51974
+  ],
+  "m4_savior_long_lance_85": [
+    0.12628,
+    0.55303
+  ],
+  "m4_savior_long_sabre_85": [
+    0.11352,
+    0.51538
+  ],
+  "m4_savior_maul_blade_85": [
+    0.14413,
+    0.51149
+  ],
+  "m4_savior_musket_85": [
+    0.3125,
+    0.655,
+    0.645
+  ],
+  "m4_savior_pole_85": [
+    0.1773,
+    0.5625
+  ],
+  "m4_savior_pulley_bow_85": [
+    0.50128,
+    0.88462
+  ],
+  "m4_savior_revolver_85": [
+    0.11953,
+    0.77014,
+    0.41232
+  ],
+  "m4_savior_rod_85": [
+    0.14668,
+    0.53947
+  ],
+  "m4_savior_rosary_85": [
+    0.41098,
+    0.15399
+  ],
+  "m4_savior_scythe_85": [
+    0.25638,
+    0.37698
+  ],
+  "m4_savior_shade_lance_85": [
+    0.23597,
+    0.59821
+  ],
+  "m4_savior_short_sword_85": [
+    0.14413,
+    0.50581
+  ],
+  "m4_savior_spear_85": [
+    0.26658,
+    0.46212
+  ],
+  "m4_savior_spirit_bow_85": [
+    0.50383,
+    0.76549
+  ],
+  "m4_savior_staff_85": [
+    0.22577,
+    0.53279
+  ],
+  "m4_savior_sun_lance_85": [
+    0.23597,
+    0.51449
+  ],
+  "m4_savior_tonfa_85": [
+    0.24617,
+    0.68636
+  ],
+  "m4_savior_totem_85": [
+    0.10332,
+    0.51176
+  ],
+  "m4_savior_twin_blade_85": [
+    0.14158,
+    0.5061
+  ],
+  "m4_savior_zanbato_85": [
+    0.14413,
+    0.50952
+  ],
+  "m4_shengyao_anchor_85": [
+    0.21811,
+    0.52778
+  ],
+  "m4_shengyao_auto_gun_85": [
+    0.16941,
+    0.77074,
+    0.38646
+  ],
+  "m4_shengyao_battle_axe_85": [
+    0.15944,
+    0.53
+  ],
+  "m4_shengyao_bludgeon_85": [
+    0.16709,
+    0.5229
+  ],
+  "m4_shengyao_bowgun_85": [
+    0.14339,
+    0.55882,
+    0.5615
+  ],
+  "m4_shengyao_boxing_glove_85": [
+    0.33556,
+    0.51523
+  ],
+  "m4_shengyao_broomstick_85": [
+    0.16454,
+    0.60096
+  ],
+  "m4_shengyao_cane_85": [
+    0.13903,
+    0.59402
+  ],
+  "m4_shengyao_chakra_weapon_85": [
+    0.24107,
+    0.46951
+  ],
+  "m4_shengyao_claw_85": [
+    0.23597,
+    0.5084
+  ],
+  "m4_shengyao_court_blade_85": [
+    0.14413,
+    0.5
+  ],
+  "m4_shengyao_cross_85": [
+    0.21811,
+    0.52812
+  ],
+  "m4_shengyao_dagger_85": [
+    0.1977,
+    0.5885
+  ],
+  "m4_shengyao_flux_blade_85": [
+    0.14413,
+    0.54375
+  ],
+  "m4_shengyao_gauntlet_85": [
+    0.34167,
+    0.55374
+  ],
+  "m4_shengyao_halberd_85": [
+    0.26148,
+    0.50781
+  ],
+  "m4_shengyao_hand_cannon_85": [
+    0.22577,
+    0.45833,
+    0.52652
+  ],
+  "m4_shengyao_harp_bow_85": [
+    0.50638,
+    0.67672
+  ],
+  "m4_shengyao_heavy_bow_85": [
+    0.18495,
+    0.5219
+  ],
+  "m4_shengyao_katana_85": [
+    0.14413,
+    0.54478
+  ],
+  "m4_shengyao_knuckle_85": [
+    0.35596,
+    0.4875
+  ],
+  "m4_shengyao_lattice_bow_85": [
+    0.50128,
+    0.58547
+  ],
+  "m4_shengyao_lightsabre_85": [
+    0.11607,
+    0.50543
+  ],
+  "m4_shengyao_long_lance_85": [
+    0.12628,
+    0.51587
+  ],
+  "m4_shengyao_long_sabre_85": [
+    0.11352,
+    0.5
+  ],
+  "m4_shengyao_maul_blade_85": [
+    0.14413,
+    0.51075
+  ],
+  "m4_shengyao_musket_85": [
+    0.3176,
+    0.57207,
+    0.65766
+  ],
+  "m4_shengyao_pole_85": [
+    0.1773,
+    0.51695
+  ],
+  "m4_shengyao_pulley_bow_85": [
+    0.50128,
+    0.81707
+  ],
+  "m4_shengyao_revolver_85": [
+    0.14983,
+    0.76939,
+    0.49796
+  ],
+  "m4_shengyao_rod_85": [
+    0.15434,
+    0.51316
+  ],
+  "m4_shengyao_rosary_85": [
+    0.40385,
+    0.12058
+  ],
+  "m4_shengyao_scythe_85": [
+    0.25638,
+    0.375
+  ],
+  "m4_shengyao_shade_lance_85": [
+    0.23597,
+    0.53077
+  ],
+  "m4_shengyao_short_sword_85": [
+    0.14413,
+    0.51124
+  ],
+  "m4_shengyao_spear_85": [
+    0.26658,
+    0.42969
+  ],
+  "m4_shengyao_spirit_bow_85": [
+    0.48852,
+    0.80085
+  ],
+  "m4_shengyao_staff_85": [
+    0.22577,
+    0.51639
+  ],
+  "m4_shengyao_sun_lance_85": [
+    0.23597,
+    0.5
+  ],
+  "m4_shengyao_tonfa_85": [
+    0.24617,
+    0.6903
+  ],
+  "m4_shengyao_totem_85": [
+    0.10842,
+    0.52551
+  ],
+  "m4_shengyao_triumph_85": [
+    0.14413,
+    0.55128
+  ],
+  "m4_shengyao_twin_blade_85": [
+    0.14413,
+    0.55495
+  ],
+  "m4_shengyao_zanbato_85": [
+    0.14158,
+    0.50481
+  ],
+  "m5_epic_chakra_85": [
+    0.21811,
+    0.53529
+  ],
+  "m5_epic_halberd_85": [
+    0.11607,
+    0.50556
+  ],
+  "m5_epic_twin_blade_85": [
+    0.14413,
+    0.49479
+  ],
+  "m5_wpn_starter_chakra_18": [
+    0.21811,
+    0.5407
+  ],
+  "m5_wpn_starter_dagger_18": [
+    0.1977,
+    0.51053
+  ],
+  "m5_wpn_starter_halberd_18": [
+    0.11352,
+    0.33117
+  ],
+  "outfit_10_anchor": [
+    0.21811,
+    0.5119
+  ],
+  "outfit_10_auto_gun": [
+    0.09682,
+    0.7638,
+    0.34049
+  ],
+  "outfit_10_battle_axe": [
+    0.15944,
+    0.45149
+  ],
+  "outfit_10_bludgeon": [
+    0.16709,
+    0.51339
+  ],
+  "outfit_10_bowgun": [
+    0.14158,
+    0.49627,
+    0.49627
+  ],
+  "outfit_10_boxing_glove": [
+    0.33673,
+    0.55
+  ],
+  "outfit_10_broomstick": [
+    0.16199,
+    0.48969
+  ],
+  "outfit_10_cane": [
+    0.13903,
+    0.46951
+  ],
+  "outfit_10_chakra_weapon": [
+    0.21301,
+    0.49375
+  ],
+  "outfit_10_claw": [
+    0.23597,
+    0.49048
+  ],
+  "outfit_10_court_blade": [
+    0.14413,
+    0.49219
+  ],
+  "outfit_10_cross": [
+    0.21811,
+    0.51172
+  ],
+  "outfit_10_dagger": [
+    0.1977,
+    0.5
+  ],
+  "outfit_10_flux_blade": [
+    0.14413,
+    0.50676
+  ],
+  "outfit_10_gauntlet": [
+    0.34342,
+    0.52339
+  ],
+  "outfit_10_halberd": [
+    0.26148,
+    0.49167
+  ],
+  "outfit_10_hand_cannon": [
+    0.21811,
+    0.54231,
+    0.48077
+  ],
+  "outfit_10_harp_bow": [
+    0.50128,
+    0.8301
+  ],
+  "outfit_10_heavy_bow": [
+    0.18495,
+    0.51575
+  ],
+  "outfit_10_knuckle": [
+    0.3547,
+    0.54372
+  ],
+  "outfit_10_lattice_bow": [
+    0.50128,
+    0.67172
+  ],
+  "outfit_10_lightsabre": [
+    0.11607,
+    0.52778
+  ],
+  "outfit_10_long_lance": [
+    0.12628,
+    0.52586
+  ],
+  "outfit_10_long_sabre": [
+    0.11352,
+    0.42453
+  ],
+  "outfit_10_maul_blade": [
+    0.14413,
+    0.46
+  ],
+  "outfit_10_musket": [
+    0.3125,
+    0.58791,
+    0.6044
+  ],
+  "outfit_10_pole": [
+    0.1773,
+    0.51316
+  ],
+  "outfit_10_pulley_bow": [
+    0.50128,
+    0.80275
+  ],
+  "outfit_10_revolver": [
+    0.08793,
+    0.76648,
+    0.39011
+  ],
+  "outfit_10_rod": [
+    0.15434,
+    0.51974
+  ],
+  "outfit_10_rosary": [
+    0.40451,
+    0.14693
+  ],
+  "outfit_10_scythe": [
+    0.25638,
+    0.35326
+  ],
+  "outfit_10_shade_lance": [
+    0.23597,
+    0.50962
+  ],
+  "outfit_10_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "outfit_10_spear": [
+    0.26658,
+    0.40179
+  ],
+  "outfit_10_spirit_bow": [
+    0.50128,
+    0.82212
+  ],
+  "outfit_10_staff": [
+    0.22577,
+    0.53636
+  ],
+  "outfit_10_sun_lance": [
+    0.23597,
+    0.51754
+  ],
+  "outfit_10_tonfa": [
+    0.25128,
+    0.69048
+  ],
+  "outfit_10_totem": [
+    0.10332,
+    0.54167
+  ],
+  "outfit_10_twin_blade": [
+    0.14413,
+    0.5
+  ],
+  "outfit_10_zanbato": [
+    0.14413,
+    0.5
+  ],
+  "outfit_2_anchor": [
+    0.21811,
+    0.54132
+  ],
+  "outfit_2_auto_gun": [
+    0.09682,
+    0.76852,
+    0.33025
+  ],
+  "outfit_2_battle_axe": [
+    0.15689,
+    0.452
+  ],
+  "outfit_2_bludgeon": [
+    0.16709,
+    0.5396
+  ],
+  "outfit_2_bowgun": [
+    0.14668,
+    0.50373,
+    0.49627
+  ],
+  "outfit_2_boxing_glove": [
+    0.33482,
+    0.54278
+  ],
+  "outfit_2_broomstick": [
+    0.16454,
+    0.52062
+  ],
+  "outfit_2_cane": [
+    0.13138,
+    0.46622
+  ],
+  "outfit_2_chakra_weapon": [
+    0.21811,
+    0.47531
+  ],
+  "outfit_2_claw": [
+    0.24362,
+    0.52315
+  ],
+  "outfit_2_court_blade": [
+    0.14413,
+    0.51639
+  ],
+  "outfit_2_cross": [
+    0.21556,
+    0.53571
+  ],
+  "outfit_2_dagger": [
+    0.1977,
+    0.5051
+  ],
+  "outfit_2_flux_blade": [
+    0.14413,
+    0.51099
+  ],
+  "outfit_2_gauntlet": [
+    0.34697,
+    0.50291
+  ],
+  "outfit_2_halberd": [
+    0.26148,
+    0.51639
+  ],
+  "outfit_2_hand_cannon": [
+    0.21811,
+    0.55769,
+    0.49231
+  ],
+  "outfit_2_harp_bow": [
+    0.50128,
+    0.825
+  ],
+  "outfit_2_heavy_bow": [
+    0.1824,
+    0.524
+  ],
+  "outfit_2_knuckle": [
+    0.35507,
+    0.51622
+  ],
+  "outfit_2_lattice_bow": [
+    0.50128,
+    0.68229
+  ],
+  "outfit_2_lightsabre": [
+    0.11607,
+    0.52778
+  ],
+  "outfit_2_long_lance": [
+    0.12628,
+    0.525
+  ],
+  "outfit_2_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "outfit_2_maul_blade": [
+    0.14413,
+    0.5
+  ],
+  "outfit_2_musket": [
+    0.30995,
+    0.64607,
+    0.63483
+  ],
+  "outfit_2_pole": [
+    0.1773,
+    0.5125
+  ],
+  "outfit_2_pulley_bow": [
+    0.50128,
+    0.82843
+  ],
+  "outfit_2_revolver": [
+    0.09416,
+    0.76944,
+    0.39722
+  ],
+  "outfit_2_rod": [
+    0.15434,
+    0.53297
+  ],
+  "outfit_2_rosary": [
+    0.40517,
+    0.1464
+  ],
+  "outfit_2_scythe": [
+    0.25638,
+    0.36813
+  ],
+  "outfit_2_shade_lance": [
+    0.23597,
+    0.50962
+  ],
+  "outfit_2_short_sword": [
+    0.14413,
+    0.50676
+  ],
+  "outfit_2_spear": [
+    0.26658,
+    0.4375
+  ],
+  "outfit_2_spirit_bow": [
+    0.50128,
+    0.8301
+  ],
+  "outfit_2_staff": [
+    0.22577,
+    0.57
+  ],
+  "outfit_2_sun_lance": [
+    0.23087,
+    0.52778
+  ],
+  "outfit_2_tonfa": [
+    0.25638,
+    0.69118
+  ],
+  "outfit_2_totem": [
+    0.10332,
+    0.52778
+  ],
+  "outfit_2_twin_blade": [
+    0.14413,
+    0.48734
+  ],
+  "outfit_2_zanbato": [
+    0.14413,
+    0.50595
+  ],
+  "quay_crab_hook": [
+    0.23597,
+    0.52652
+  ],
+  "quay_crescent_bow": [
+    0.13648,
+    0.5,
+    0.49248
+  ],
+  "quay_fog_pipe": [
+    0.30485,
+    0.59043,
+    0.57447
+  ],
+  "quay_folding_bow": [
+    0.14158,
+    0.5,
+    0.4963
+  ],
+  "quay_fork_spear": [
+    0.1773,
+    0.51316
+  ],
+  "quay_leaf_spear": [
+    0.1773,
+    0.51786
+  ],
+  "quay_lens_wand": [
+    0.15434,
+    0.5049
+  ],
+  "quay_loop_handle": [
+    0.24872,
+    0.68919
+  ],
+  "quay_moon_sickle": [
+    0.14413,
+    0.37879
+  ],
+  "quay_pier_handle": [
+    0.24617,
+    0.69118
+  ],
+  "quay_reed_broom": [
+    0.16454,
+    0.52841
+  ],
+  "quay_reed_sickle": [
+    0.13393,
+    0.36022
+  ],
+  "quay_reed_wand": [
+    0.15434,
+    0.49432
+  ],
+  "quay_resonator": [
+    0.3125,
+    0.65,
+    0.63889
+  ],
+  "quay_river_beads": [
+    0.40517,
+    0.15438
+  ],
+  "quay_rope_club": [
+    0.1773,
+    0.52857
+  ],
+  "quay_sail_broom": [
+    0.16454,
+    0.51053
+  ],
+  "quay_sounder": [
+    0.1926,
+    0.52703
+  ],
+  "quay_split_pincer": [
+    0.23597,
+    0.52083
+  ],
+  "quay_swallow_pennant": [
+    0.1773,
+    0.47436
+  ],
+  "quay_tide_beads": [
+    0.40391,
+    0.15066
+  ],
+  "quay_tideshell": [
+    0.35369,
+    0.50815
+  ],
+  "quay_willow_pennant": [
+    0.1773,
+    0.46429
+  ],
+  "quay_wrapping": [
+    0.35352,
+    0.52419
+  ],
+  "relic_arc": [
+    0.14158,
+    0.51657,
+    0.51381
+  ],
+  "relic_basalt": [
+    0.22066,
+    0.53409,
+    0.50379
+  ],
+  "relic_bequest": [
+    0.11097,
+    0.51754
+  ],
+  "relic_blue_wake": [
+    0.11607,
+    0.51639
+  ],
+  "relic_bone_key": [
+    0.09176,
+    0.7702,
+    0.5101
+  ],
+  "relic_brass_ox": [
+    0.15944,
+    0.59396
+  ],
+  "relic_breaker": [
+    0.14413,
+    0.5
+  ],
+  "relic_carillon": [
+    0.11607,
+    0.44915
+  ],
+  "relic_chalk": [
+    0.16454,
+    0.54891
+  ],
+  "relic_cinder": [
+    0.14413,
+    0.53774
+  ],
+  "relic_drake": [
+    0.18495,
+    0.52564
+  ],
+  "relic_dusk": [
+    0.14413,
+    0.51639
+  ],
+  "relic_dynamo": [
+    0.16709,
+    0.53182
+  ],
+  "relic_forked_sky": [
+    0.11607,
+    0.50862
+  ],
+  "relic_generator": [
+    0.10077,
+    0.50758
+  ],
+  "relic_glint": [
+    0.11856,
+    0.76829,
+    0.31951
+  ],
+  "relic_greenhand": [
+    0.35544,
+    0.52347
+  ],
+  "relic_grin": [
+    0.15434,
+    0.57456
+  ],
+  "relic_heliograph": [
+    0.11607,
+    0.51639
+  ],
+  "relic_iceflag": [
+    0.17219,
+    0.52041
+  ],
+  "relic_inktip": [
+    0.21811,
+    0.5163
+  ],
+  "relic_iron_fist": [
+    0.34603,
+    0.51302
+  ],
+  "relic_jade_hook": [
+    0.24617,
+    0.692
+  ],
+  "relic_jade_scope": [
+    0.3125,
+    0.65534,
+    0.65049
+  ],
+  "relic_kiln": [
+    0.14413,
+    0.53125
+  ],
+  "relic_lapis": [
+    0.40447,
+    0.12807
+  ],
+  "relic_lunette": [
+    0.14413,
+    0.50962
+  ],
+  "relic_lyre": [
+    0.50383,
+    0.80882
+  ],
+  "relic_magnet": [
+    0.50128,
+    0.54065
+  ],
+  "relic_meridian": [
+    0.13138,
+    0.5041
+  ],
+  "relic_moor": [
+    0.16454,
+    0.5099
+  ],
+  "relic_night_rush": [
+    0.17474,
+    0.52703
+  ],
+  "relic_orchid": [
+    0.50128,
+    0.78037
+  ],
+  "relic_plum": [
+    0.14413,
+    0.54444
+  ],
+  "relic_pulley": [
+    0.50128,
+    0.87815
+  ],
+  "relic_quartz_cross": [
+    0.21811,
+    0.53401
+  ],
+  "relic_quill": [
+    0.21811,
+    0.51961
+  ],
+  "relic_red_crest": [
+    0.12883,
+    0.50641
+  ],
+  "relic_red_reef": [
+    0.14413,
+    0.51538
+  ],
+  "relic_red_staff": [
+    0.25128,
+    0.51563
+  ],
+  "relic_reef": [
+    0.10332,
+    0.5241
+  ],
+  "relic_refraction": [
+    0.11607,
+    0.52128
+  ],
+  "relic_regent": [
+    0.12628,
+    0.6375
+  ],
+  "relic_roar": [
+    0.33379,
+    0.55076
+  ],
+  "relic_rose": [
+    0.14413,
+    0.5411
+  ],
+  "relic_soul_hook": [
+    0.12883,
+    0.38636
+  ],
+  "relic_sun_rush": [
+    0.15944,
+    0.51087
+  ],
+  "relic_sundown": [
+    0.11358,
+    0.77094,
+    0.52709
+  ],
+  "relic_sunken_shard": [
+    0.14413,
+    0.53125
+  ],
+  "relic_sunken_slab": [
+    0.12628,
+    0.49145
+  ],
+  "relic_sunsting": [
+    0.1977,
+    0.5404
+  ],
+  "relic_swell": [
+    0.12883,
+    0.40441
+  ],
+  "relic_swift": [
+    0.14413,
+    0.5625
+  ],
+  "relic_talon": [
+    0.23597,
+    0.5
+  ],
+  "relic_thunder_rim": [
+    0.11607,
+    0.50641
+  ],
+  "relic_verdigris": [
+    0.13903,
+    0.51802
+  ],
+  "relic_vermilion": [
+    0.14413,
+    0.5137
+  ],
+  "relic_windlass": [
+    0.18495,
+    0.53704
+  ],
+  "road_16_anchor": [
+    0.21811,
+    0.508
+  ],
+  "road_16_auto_gun": [
+    0.09517,
+    0.76627,
+    0.33728
+  ],
+  "road_16_battle_axe": [
+    0.15944,
+    0.46538
+  ],
+  "road_16_bludgeon": [
+    0.16709,
+    0.48729
+  ],
+  "road_16_bowgun": [
+    0.14158,
+    0.47348,
+    0.46591
+  ],
+  "road_16_boxing_glove": [
+    0.33582,
+    0.51862
+  ],
+  "road_16_broomstick": [
+    0.15944,
+    0.51563
+  ],
+  "road_16_cane": [
+    0.13903,
+    0.45625
+  ],
+  "road_16_chakra_weapon": [
+    0.21811,
+    0.5
+  ],
+  "road_16_claw": [
+    0.23597,
+    0.55128
+  ],
+  "road_16_court_blade": [
+    0.14413,
+    0.41045
+  ],
+  "road_16_cross": [
+    0.21811,
+    0.52326
+  ],
+  "road_16_dagger": [
+    0.1977,
+    0.45408
+  ],
+  "road_16_flux_blade": [
+    0.14413,
+    0.52027
+  ],
+  "road_16_gauntlet": [
+    0.35224,
+    0.48305
+  ],
+  "road_16_halberd": [
+    0.26148,
+    0.49167
+  ],
+  "road_16_hand_cannon": [
+    0.22066,
+    0.56015,
+    0.48496
+  ],
+  "road_16_harp_bow": [
+    0.48852,
+    0.82479
+  ],
+  "road_16_heavy_bow": [
+    0.18495,
+    0.50391
+  ],
+  "road_16_katana": [
+    0.14413,
+    0.44565
+  ],
+  "road_16_knuckle": [
+    0.3532,
+    0.54372
+  ],
+  "road_16_lattice_bow": [
+    0.50128,
+    0.65351
+  ],
+  "road_16_lightsabre": [
+    0.11607,
+    0.51887
+  ],
+  "road_16_long_lance": [
+    0.12628,
+    0.50862
+  ],
+  "road_16_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "road_16_maul_blade": [
+    0.14413,
+    0.40854
+  ],
+  "road_16_musket": [
+    0.3023,
+    0.67526,
+    0.55155
+  ],
+  "road_16_pole": [
+    0.1773,
+    0.52564
+  ],
+  "road_16_pulley_bow": [
+    0.50128,
+    0.75217
+  ],
+  "road_16_revolver": [
+    0.09416,
+    0.76816,
+    0.37151
+  ],
+  "road_16_rod": [
+    0.15434,
+    0.5
+  ],
+  "road_16_rosary": [
+    0.40385,
+    0.15198
+  ],
+  "road_16_scythe": [
+    0.25638,
+    0.37097
+  ],
+  "road_16_shade_lance": [
+    0.23597,
+    0.51961
+  ],
+  "road_16_short_sword": [
+    0.14413,
+    0.48701
+  ],
+  "road_16_spear": [
+    0.25893,
+    0.44167
+  ],
+  "road_16_spirit_bow": [
+    0.51148,
+    0.85656
+  ],
+  "road_16_staff": [
+    0.22577,
+    0.54167
+  ],
+  "road_16_sun_lance": [
+    0.23597,
+    0.51754
+  ],
+  "road_16_tonfa": [
+    0.25638,
+    0.68981
+  ],
+  "road_16_totem": [
+    0.10332,
+    0.49432
+  ],
+  "road_16_twin_blade": [
+    0.14413,
+    0.43671
+  ],
+  "road_16_zanbato": [
+    0.14413,
+    0.51786
+  ],
+  "road_23_anchor": [
+    0.22066,
+    0.5123
+  ],
+  "road_23_auto_gun": [
+    0.1034,
+    0.76765,
+    0.34706
+  ],
+  "road_23_battle_axe": [
+    0.15944,
+    0.47426
+  ],
+  "road_23_bludgeon": [
+    0.16709,
+    0.5119
+  ],
+  "road_23_bowgun": [
+    0.14923,
+    0.47902,
+    0.47552
+  ],
+  "road_23_boxing_glove": [
+    0.33857,
+    0.50263
+  ],
+  "road_23_broomstick": [
+    0.16454,
+    0.51099
+  ],
+  "road_23_cane": [
+    0.13903,
+    0.46296
+  ],
+  "road_23_chakra_weapon": [
+    0.21046,
+    0.51974
+  ],
+  "road_23_claw": [
+    0.23342,
+    0.51389
+  ],
+  "road_23_court_blade": [
+    0.13903,
+    0.49219
+  ],
+  "road_23_cross": [
+    0.21811,
+    0.52734
+  ],
+  "road_23_dagger": [
+    0.19515,
+    0.48529
+  ],
+  "road_23_flux_blade": [
+    0.14413,
+    0.51149
+  ],
+  "road_23_gauntlet": [
+    0.34505,
+    0.4774
+  ],
+  "road_23_halberd": [
+    0.26148,
+    0.49167
+  ],
+  "road_23_hand_cannon": [
+    0.21811,
+    0.51154,
+    0.48846
+  ],
+  "road_23_harp_bow": [
+    0.50128,
+    0.82673
+  ],
+  "road_23_heavy_bow": [
+    0.18495,
+    0.52778
+  ],
+  "road_23_katana": [
+    0.14413,
+    0.5
+  ],
+  "road_23_knuckle": [
+    0.34836,
+    0.55053
+  ],
+  "road_23_lattice_bow": [
+    0.50128,
+    0.67895
+  ],
+  "road_23_lightsabre": [
+    0.11607,
+    0.50962
+  ],
+  "road_23_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "road_23_long_sabre": [
+    0.11352,
+    0.40909
+  ],
+  "road_23_maul_blade": [
+    0.14413,
+    0.48026
+  ],
+  "road_23_musket": [
+    0.32015,
+    0.62644,
+    0.60345
+  ],
+  "road_23_pole": [
+    0.1773,
+    0.52564
+  ],
+  "road_23_pulley_bow": [
+    0.50128,
+    0.83028
+  ],
+  "road_23_revolver": [
+    0.09221,
+    0.76685,
+    0.3736
+  ],
+  "road_23_rod": [
+    0.15434,
+    0.55882
+  ],
+  "road_23_rosary": [
+    0.40646,
+    0.14192
+  ],
+  "road_23_scythe": [
+    0.25638,
+    0.36413
+  ],
+  "road_23_shade_lance": [
+    0.23597,
+    0.51961
+  ],
+  "road_23_short_sword": [
+    0.14668,
+    0.49306
+  ],
+  "road_23_spear": [
+    0.27168,
+    0.4434
+  ],
+  "road_23_spirit_bow": [
+    0.50128,
+    0.81863
+  ],
+  "road_23_staff": [
+    0.22577,
+    0.525
+  ],
+  "road_23_sun_lance": [
+    0.23597,
+    0.5
+  ],
+  "road_23_tonfa": [
+    0.25383,
+    0.68636
+  ],
+  "road_23_totem": [
+    0.10587,
+    0.53448
+  ],
+  "road_23_twin_blade": [
+    0.14413,
+    0.4863
+  ],
+  "road_23_zanbato": [
+    0.14413,
+    0.5
+  ],
+  "road_31_anchor": [
+    0.21811,
+    0.516
+  ],
+  "road_31_auto_gun": [
+    0.09259,
+    0.76627,
+    0.33728
+  ],
+  "road_31_battle_axe": [
+    0.15944,
+    0.46183
+  ],
+  "road_31_bludgeon": [
+    0.16709,
+    0.51905
+  ],
+  "road_31_bowgun": [
+    0.14158,
+    0.5,
+    0.49612
+  ],
+  "road_31_boxing_glove": [
+    0.33478,
+    0.52646
+  ],
+  "road_31_broomstick": [
+    0.16454,
+    0.44286
+  ],
+  "road_31_cane": [
+    0.15179,
+    0.45062
+  ],
+  "road_31_chakra_weapon": [
+    0.21811,
+    0.51266
+  ],
+  "road_31_claw": [
+    0.23852,
+    0.49029
+  ],
+  "road_31_court_blade": [
+    0.13393,
+    0.39865
+  ],
+  "road_31_cross": [
+    0.21811,
+    0.5119
+  ],
+  "road_31_dagger": [
+    0.1977,
+    0.4596
+  ],
+  "road_31_flux_blade": [
+    0.14413,
+    0.52353
+  ],
+  "road_31_gauntlet": [
+    0.34766,
+    0.49722
+  ],
+  "road_31_halberd": [
+    0.26148,
+    0.49138
+  ],
+  "road_31_hand_cannon": [
+    0.21811,
+    0.532,
+    0.496
+  ],
+  "road_31_harp_bow": [
+    0.50128,
+    0.75943
+  ],
+  "road_31_heavy_bow": [
+    0.18495,
+    0.5119
+  ],
+  "road_31_katana": [
+    0.14413,
+    0.52439
+  ],
+  "road_31_knuckle": [
+    0.36429,
+    0.52139
+  ],
+  "road_31_lattice_bow": [
+    0.50128,
+    0.66176
+  ],
+  "road_31_lightsabre": [
+    0.11607,
+    0.51
+  ],
+  "road_31_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "road_31_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "road_31_maul_blade": [
+    0.14413,
+    0.40588
+  ],
+  "road_31_musket": [
+    0.3125,
+    0.65054,
+    0.64516
+  ],
+  "road_31_pole": [
+    0.1773,
+    0.52564
+  ],
+  "road_31_pulley_bow": [
+    0.50383,
+    0.65126
+  ],
+  "road_31_revolver": [
+    0.09079,
+    0.76989,
+    0.37784
+  ],
+  "road_31_rod": [
+    0.15434,
+    0.52667
+  ],
+  "road_31_rosary": [
+    0.40536,
+    0.13578
+  ],
+  "road_31_scythe": [
+    0.25638,
+    0.36813
+  ],
+  "road_31_shade_lance": [
+    0.23597,
+    0.52041
+  ],
+  "road_31_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "road_31_spear": [
+    0.26658,
+    0.40517
+  ],
+  "road_31_spirit_bow": [
+    0.51658,
+    0.79717
+  ],
+  "road_31_staff": [
+    0.22577,
+    0.54808
+  ],
+  "road_31_sun_lance": [
+    0.23597,
+    0.51695
+  ],
+  "road_31_tonfa": [
+    0.25383,
+    0.6913
+  ],
+  "road_31_totem": [
+    0.10587,
+    0.51786
+  ],
+  "road_31_twin_blade": [
+    0.15944,
+    0.40909
+  ],
+  "road_31_zanbato": [
+    0.14413,
+    0.5
+  ],
+  "road_40_anchor": [
+    0.21811,
+    0.53478
+  ],
+  "road_40_auto_gun": [
+    0.09,
+    0.76627,
+    0.33432
+  ],
+  "road_40_battle_axe": [
+    0.15944,
+    0.46591
+  ],
+  "road_40_bludgeon": [
+    0.16709,
+    0.5177
+  ],
+  "road_40_bowgun": [
+    0.14158,
+    0.49609,
+    0.49609
+  ],
+  "road_40_boxing_glove": [
+    0.33482,
+    0.51823
+  ],
+  "road_40_broomstick": [
+    0.16709,
+    0.505
+  ],
+  "road_40_cane": [
+    0.13903,
+    0.45732
+  ],
+  "road_40_chakra_weapon": [
+    0.21811,
+    0.51974
+  ],
+  "road_40_claw": [
+    0.23597,
+    0.495
+  ],
+  "road_40_court_blade": [
+    0.14413,
+    0.48305
+  ],
+  "road_40_cross": [
+    0.21811,
+    0.51953
+  ],
+  "road_40_dagger": [
+    0.1977,
+    0.48404
+  ],
+  "road_40_flux_blade": [
+    0.14413,
+    0.50641
+  ],
+  "road_40_gauntlet": [
+    0.34514,
+    0.48266
+  ],
+  "road_40_halberd": [
+    0.26148,
+    0.48305
+  ],
+  "road_40_hand_cannon": [
+    0.21811,
+    0.52609,
+    0.49565
+  ],
+  "road_40_harp_bow": [
+    0.50128,
+    0.81604
+  ],
+  "road_40_heavy_bow": [
+    0.18495,
+    0.5
+  ],
+  "road_40_katana": [
+    0.14413,
+    0.5
+  ],
+  "road_40_knuckle": [
+    0.35571,
+    0.54722
+  ],
+  "road_40_lattice_bow": [
+    0.50128,
+    0.65464
+  ],
+  "road_40_lightsabre": [
+    0.11607,
+    0.51961
+  ],
+  "road_40_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "road_40_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "road_40_maul_blade": [
+    0.14413,
+    0.4726
+  ],
+  "road_40_musket": [
+    0.3125,
+    0.62903,
+    0.60753
+  ],
+  "road_40_pole": [
+    0.1773,
+    0.5375
+  ],
+  "road_40_pulley_bow": [
+    0.50128,
+    0.8066
+  ],
+  "road_40_revolver": [
+    0.0953,
+    0.76816,
+    0.3743
+  ],
+  "road_40_rod": [
+    0.15434,
+    0.5407
+  ],
+  "road_40_rosary": [
+    0.41003,
+    0.14977
+  ],
+  "road_40_scythe": [
+    0.25638,
+    0.37097
+  ],
+  "road_40_shade_lance": [
+    0.23597,
+    0.51087
+  ],
+  "road_40_short_sword": [
+    0.14413,
+    0.49359
+  ],
+  "road_40_spear": [
+    0.26658,
+    0.43519
+  ],
+  "road_40_spirit_bow": [
+    0.49872,
+    0.795
+  ],
+  "road_40_staff": [
+    0.22577,
+    0.51754
+  ],
+  "road_40_sun_lance": [
+    0.23597,
+    0.50893
+  ],
+  "road_40_tonfa": [
+    0.25638,
+    0.68636
+  ],
+  "road_40_totem": [
+    0.10332,
+    0.51205
+  ],
+  "road_40_twin_blade": [
+    0.14413,
+    0.47917
+  ],
+  "road_40_zanbato": [
+    0.14413,
+    0.51176
+  ],
+  "road_48_anchor": [
+    0.21811,
+    0.52273
+  ],
+  "road_48_auto_gun": [
+    0.1034,
+    0.76724,
+    0.35345
+  ],
+  "road_48_battle_axe": [
+    0.15944,
+    0.48519
+  ],
+  "road_48_bludgeon": [
+    0.16709,
+    0.5
+  ],
+  "road_48_bowgun": [
+    0.14158,
+    0.48425,
+    0.48425
+  ],
+  "road_48_boxing_glove": [
+    0.33578,
+    0.52368
+  ],
+  "road_48_broomstick": [
+    0.16454,
+    0.52778
+  ],
+  "road_48_cane": [
+    0.13903,
+    0.47024
+  ],
+  "road_48_chakra_weapon": [
+    0.21811,
+    0.51449
+  ],
+  "road_48_claw": [
+    0.24107,
+    0.47642
+  ],
+  "road_48_court_blade": [
+    0.14413,
+    0.51587
+  ],
+  "road_48_cross": [
+    0.21811,
+    0.556
+  ],
+  "road_48_dagger": [
+    0.1977,
+    0.485
+  ],
+  "road_48_flux_blade": [
+    0.14413,
+    0.49444
+  ],
+  "road_48_gauntlet": [
+    0.34505,
+    0.44413
+  ],
+  "road_48_halberd": [
+    0.26148,
+    0.49138
+  ],
+  "road_48_hand_cannon": [
+    0.21811,
+    0.52917,
+    0.49167
+  ],
+  "road_48_harp_bow": [
+    0.50638,
+    0.79524
+  ],
+  "road_48_heavy_bow": [
+    0.18495,
+    0.47881
+  ],
+  "road_48_katana": [
+    0.14413,
+    0.52703
+  ],
+  "road_48_knuckle": [
+    0.35369,
+    0.52162
+  ],
+  "road_48_lattice_bow": [
+    0.50128,
+    0.65761
+  ],
+  "road_48_lightsabre": [
+    0.11607,
+    0.51961
+  ],
+  "road_48_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "road_48_long_sabre": [
+    0.11352,
+    0.42157
+  ],
+  "road_48_maul_blade": [
+    0.14413,
+    0.47917
+  ],
+  "road_48_musket": [
+    0.3074,
+    0.55851,
+    0.60638
+  ],
+  "road_48_pole": [
+    0.1773,
+    0.51136
+  ],
+  "road_48_pulley_bow": [
+    0.50128,
+    0.79126
+  ],
+  "road_48_revolver": [
+    0.0958,
+    0.76816,
+    0.3743
+  ],
+  "road_48_rod": [
+    0.16454,
+    0.55
+  ],
+  "road_48_rosary": [
+    0.40517,
+    0.1464
+  ],
+  "road_48_scythe": [
+    0.25638,
+    0.38265
+  ],
+  "road_48_shade_lance": [
+    0.23597,
+    0.53774
+  ],
+  "road_48_short_sword": [
+    0.14413,
+    0.49342
+  ],
+  "road_48_spear": [
+    0.26658,
+    0.48246
+  ],
+  "road_48_spirit_bow": [
+    0.50128,
+    0.79897
+  ],
+  "road_48_staff": [
+    0.22577,
+    0.525
+  ],
+  "road_48_sun_lance": [
+    0.23597,
+    0.51818
+  ],
+  "road_48_tonfa": [
+    0.25128,
+    0.6875
+  ],
+  "road_48_totem": [
+    0.10077,
+    0.51205
+  ],
+  "road_48_twin_blade": [
+    0.13138,
+    0.45775
+  ],
+  "road_48_zanbato": [
+    0.14413,
+    0.50581
+  ],
+  "road_56_anchor": [
+    0.21811,
+    0.52273
+  ],
+  "road_56_auto_gun": [
+    0.08774,
+    0.76901,
+    0.34795
+  ],
+  "road_56_battle_axe": [
+    0.16199,
+    0.47744
+  ],
+  "road_56_bludgeon": [
+    0.16709,
+    0.5
+  ],
+  "road_56_bowgun": [
+    0.14413,
+    0.5,
+    0.496
+  ],
+  "road_56_boxing_glove": [
+    0.33668,
+    0.53421
+  ],
+  "road_56_broomstick": [
+    0.16454,
+    0.52151
+  ],
+  "road_56_cane": [
+    0.13393,
+    0.5266
+  ],
+  "road_56_chakra_weapon": [
+    0.21811,
+    0.53676
+  ],
+  "road_56_claw": [
+    0.23597,
+    0.4901
+  ],
+  "road_56_court_blade": [
+    0.14413,
+    0.52419
+  ],
+  "road_56_cross": [
+    0.21811,
+    0.54583
+  ],
+  "road_56_dagger": [
+    0.20281,
+    0.4899
+  ],
+  "road_56_flux_blade": [
+    0.14413,
+    0.49444
+  ],
+  "road_56_gauntlet": [
+    0.34407,
+    0.51714
+  ],
+  "road_56_halberd": [
+    0.26148,
+    0.48361
+  ],
+  "road_56_hand_cannon": [
+    0.21556,
+    0.52564,
+    0.50427
+  ],
+  "road_56_harp_bow": [
+    0.50128,
+    0.77184
+  ],
+  "road_56_heavy_bow": [
+    0.1773,
+    0.54202
+  ],
+  "road_56_katana": [
+    0.14158,
+    0.51316
+  ],
+  "road_56_knuckle": [
+    0.35596,
+    0.54076
+  ],
+  "road_56_lattice_bow": [
+    0.51403,
+    0.65816
+  ],
+  "road_56_lightsabre": [
+    0.11607,
+    0.52885
+  ],
+  "road_56_long_lance": [
+    0.12628,
+    0.5
+  ],
+  "road_56_long_sabre": [
+    0.11352,
+    0.42453
+  ],
+  "road_56_maul_blade": [
+    0.14413,
+    0.47917
+  ],
+  "road_56_musket": [
+    0.3125,
+    0.64674,
+    0.63043
+  ],
+  "road_56_pole": [
+    0.1773,
+    0.51136
+  ],
+  "road_56_pulley_bow": [
+    0.51148,
+    0.72772
+  ],
+  "road_56_revolver": [
+    0.09173,
+    0.76816,
+    0.37709
+  ],
+  "road_56_rod": [
+    0.15434,
+    0.55851
+  ],
+  "road_56_rosary": [
+    0.40847,
+    0.15541
+  ],
+  "road_56_scythe": [
+    0.26913,
+    0.40099
+  ],
+  "road_56_shade_lance": [
+    0.23597,
+    0.51818
+  ],
+  "road_56_short_sword": [
+    0.14413,
+    0.50676
+  ],
+  "road_56_spear": [
+    0.26658,
+    0.45238
+  ],
+  "road_56_spirit_bow": [
+    0.51658,
+    0.73711
+  ],
+  "road_56_staff": [
+    0.22577,
+    0.5339
+  ],
+  "road_56_sun_lance": [
+    0.23597,
+    0.52778
+  ],
+  "road_56_tonfa": [
+    0.24617,
+    0.69469
+  ],
+  "road_56_totem": [
+    0.10587,
+    0.51829
+  ],
+  "road_56_twin_blade": [
+    0.14158,
+    0.46324
+  ],
+  "road_56_zanbato": [
+    0.14413,
+    0.50581
+  ],
+  "road_63_anchor": [
+    0.21811,
+    0.51835
+  ],
+  "road_63_auto_gun": [
+    0.11318,
+    0.76685,
+    0.3764
+  ],
+  "road_63_battle_axe": [
+    0.15944,
+    0.49248
+  ],
+  "road_63_bludgeon": [
+    0.16709,
+    0.50901
+  ],
+  "road_63_bowgun": [
+    0.14923,
+    0.49609,
+    0.48828
+  ],
+  "road_63_boxing_glove": [
+    0.33578,
+    0.53906
+  ],
+  "road_63_broomstick": [
+    0.16454,
+    0.48438
+  ],
+  "road_63_cane": [
+    0.13903,
+    0.51705
+  ],
+  "road_63_chakra_weapon": [
+    0.21301,
+    0.53378
+  ],
+  "road_63_claw": [
+    0.24362,
+    0.48529
+  ],
+  "road_63_court_blade": [
+    0.14923,
+    0.48305
+  ],
+  "road_63_cross": [
+    0.21811,
+    0.52521
+  ],
+  "road_63_dagger": [
+    0.1977,
+    0.5
+  ],
+  "road_63_flux_blade": [
+    0.14413,
+    0.51176
+  ],
+  "road_63_gauntlet": [
+    0.34707,
+    0.5
+  ],
+  "road_63_halberd": [
+    0.26148,
+    0.5
+  ],
+  "road_63_hand_cannon": [
+    0.21811,
+    0.53252,
+    0.49187
+  ],
+  "road_63_harp_bow": [
+    0.50383,
+    0.72936
+  ],
+  "road_63_heavy_bow": [
+    0.1824,
+    0.5041
+  ],
+  "road_63_katana": [
+    0.14413,
+    0.5125
+  ],
+  "road_63_knuckle": [
+    0.35434,
+    0.52528
+  ],
+  "road_63_lattice_bow": [
+    0.50128,
+    0.65464
+  ],
+  "road_63_lightsabre": [
+    0.11607,
+    0.51
+  ],
+  "road_63_long_lance": [
+    0.12628,
+    0.51818
+  ],
+  "road_63_long_sabre": [
+    0.11352,
+    0.42453
+  ],
+  "road_63_maul_blade": [
+    0.14413,
+    0.47973
+  ],
+  "road_63_musket": [
+    0.3125,
+    0.60112,
+    0.64045
+  ],
+  "road_63_pole": [
+    0.1773,
+    0.5119
+  ],
+  "road_63_pulley_bow": [
+    0.52423,
+    0.66204
+  ],
+  "road_63_revolver": [
+    0.09817,
+    0.76554,
+    0.35876
+  ],
+  "road_63_rod": [
+    0.15434,
+    0.52841
+  ],
+  "road_63_rosary": [
+    0.40954,
+    0.16063
+  ],
+  "road_63_scythe": [
+    0.25638,
+    0.32813
+  ],
+  "road_63_shade_lance": [
+    0.23597,
+    0.5
+  ],
+  "road_63_short_sword": [
+    0.14413,
+    0.48592
+  ],
+  "road_63_spear": [
+    0.26658,
+    0.41964
+  ],
+  "road_63_spirit_bow": [
+    0.48852,
+    0.63861
+  ],
+  "road_63_staff": [
+    0.22577,
+    0.5339
+  ],
+  "road_63_sun_lance": [
+    0.23597,
+    0.52778
+  ],
+  "road_63_tonfa": [
+    0.25128,
+    0.69118
+  ],
+  "road_63_totem": [
+    0.10332,
+    0.51266
+  ],
+  "road_63_twin_blade": [
+    0.14413,
+    0.48592
+  ],
+  "road_63_zanbato": [
+    0.14413,
+    0.51075
+  ],
+  "road_70_anchor": [
+    0.21556,
+    0.52609
+  ],
+  "road_70_auto_gun": [
+    0.10417,
+    0.76989,
+    0.36648
+  ],
+  "road_70_battle_axe": [
+    0.15944,
+    0.47744
+  ],
+  "road_70_bludgeon": [
+    0.16709,
+    0.51339
+  ],
+  "road_70_bowgun": [
+    0.14158,
+    0.5,
+    0.49624
+  ],
+  "road_70_boxing_glove": [
+    0.33671,
+    0.53989
+  ],
+  "road_70_broomstick": [
+    0.16454,
+    0.5396
+  ],
+  "road_70_cane": [
+    0.13903,
+    0.51596
+  ],
+  "road_70_chakra_weapon": [
+    0.21811,
+    0.5
+  ],
+  "road_70_claw": [
+    0.23342,
+    0.4619
+  ],
+  "road_70_court_blade": [
+    0.13648,
+    0.5
+  ],
+  "road_70_cross": [
+    0.21811,
+    0.51271
+  ],
+  "road_70_dagger": [
+    0.1977,
+    0.43814
+  ],
+  "road_70_flux_blade": [
+    0.14413,
+    0.54268
+  ],
+  "road_70_gauntlet": [
+    0.34407,
+    0.49716
+  ],
+  "road_70_halberd": [
+    0.24872,
+    0.55634
+  ],
+  "road_70_hand_cannon": [
+    0.21811,
+    0.4877,
+    0.5123
+  ],
+  "road_70_harp_bow": [
+    0.50128,
+    0.80102
+  ],
+  "road_70_heavy_bow": [
+    0.17985,
+    0.484
+  ],
+  "road_70_katana": [
+    0.14413,
+    0.52439
+  ],
+  "road_70_knuckle": [
+    0.35479,
+    0.5309
+  ],
+  "road_70_lattice_bow": [
+    0.50128,
+    0.67204
+  ],
+  "road_70_lightsabre": [
+    0.11607,
+    0.51887
+  ],
+  "road_70_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "road_70_long_sabre": [
+    0.11352,
+    0.40196
+  ],
+  "road_70_maul_blade": [
+    0.14413,
+    0.5
+  ],
+  "road_70_musket": [
+    0.32526,
+    0.61494,
+    0.5977
+  ],
+  "road_70_pole": [
+    0.1773,
+    0.57692
+  ],
+  "road_70_pulley_bow": [
+    0.50128,
+    0.795
+  ],
+  "road_70_revolver": [
+    0.09505,
+    0.76989,
+    0.36932
+  ],
+  "road_70_rod": [
+    0.15944,
+    0.58989
+  ],
+  "road_70_rosary": [
+    0.40359,
+    0.15227
+  ],
+  "road_70_scythe": [
+    0.25638,
+    0.34896
+  ],
+  "road_70_shade_lance": [
+    0.23597,
+    0.5
+  ],
+  "road_70_short_sword": [
+    0.14413,
+    0.50694
+  ],
+  "road_70_spear": [
+    0.26658,
+    0.43443
+  ],
+  "road_70_spirit_bow": [
+    0.50128,
+    0.80526
+  ],
+  "road_70_staff": [
+    0.22577,
+    0.51818
+  ],
+  "road_70_sun_lance": [
+    0.23597,
+    0.53636
+  ],
+  "road_70_tonfa": [
+    0.25383,
+    0.6913
+  ],
+  "road_70_totem": [
+    0.10332,
+    0.52597
+  ],
+  "road_70_twin_blade": [
+    0.14413,
+    0.47101
+  ],
+  "road_70_zanbato": [
+    0.14413,
+    0.51149
+  ],
+  "road_77_anchor": [
+    0.21811,
+    0.5
+  ],
+  "road_77_auto_gun": [
+    0.09259,
+    0.76627,
+    0.34615
+  ],
+  "road_77_battle_axe": [
+    0.15944,
+    0.46296
+  ],
+  "road_77_bludgeon": [
+    0.16709,
+    0.4913
+  ],
+  "road_77_bowgun": [
+    0.14413,
+    0.5,
+    0.49618
+  ],
+  "road_77_boxing_glove": [
+    0.33683,
+    0.52446
+  ],
+  "road_77_broomstick": [
+    0.16454,
+    0.57813
+  ],
+  "road_77_cane": [
+    0.13903,
+    0.47701
+  ],
+  "road_77_chakra_weapon": [
+    0.21811,
+    0.52985
+  ],
+  "road_77_claw": [
+    0.23597,
+    0.46907
+  ],
+  "road_77_court_blade": [
+    0.14413,
+    0.49219
+  ],
+  "road_77_cross": [
+    0.21811,
+    0.52521
+  ],
+  "road_77_dagger": [
+    0.1977,
+    0.47895
+  ],
+  "road_77_flux_blade": [
+    0.14413,
+    0.49419
+  ],
+  "road_77_gauntlet": [
+    0.34433,
+    0.50565
+  ],
+  "road_77_halberd": [
+    0.26148,
+    0.51449
+  ],
+  "road_77_hand_cannon": [
+    0.21811,
+    0.52049,
+    0.4877
+  ],
+  "road_77_harp_bow": [
+    0.50128,
+    0.79703
+  ],
+  "road_77_heavy_bow": [
+    0.18495,
+    0.5123
+  ],
+  "road_77_katana": [
+    0.14158,
+    0.5119
+  ],
+  "road_77_knuckle": [
+    0.35405,
+    0.49167
+  ],
+  "road_77_lattice_bow": [
+    0.50128,
+    0.66842
+  ],
+  "road_77_lightsabre": [
+    0.11607,
+    0.53774
+  ],
+  "road_77_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "road_77_long_sabre": [
+    0.11352,
+    0.43519
+  ],
+  "road_77_maul_blade": [
+    0.14668,
+    0.48026
+  ],
+  "road_77_musket": [
+    0.3125,
+    0.60345,
+    0.62069
+  ],
+  "road_77_pole": [
+    0.1773,
+    0.57692
+  ],
+  "road_77_pulley_bow": [
+    0.50128,
+    0.80097
+  ],
+  "road_77_revolver": [
+    0.09055,
+    0.76776,
+    0.39071
+  ],
+  "road_77_rod": [
+    0.15944,
+    0.56452
+  ],
+  "road_77_rosary": [
+    0.40635,
+    0.14807
+  ],
+  "road_77_scythe": [
+    0.25638,
+    0.36598
+  ],
+  "road_77_shade_lance": [
+    0.23597,
+    0.52885
+  ],
+  "road_77_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "road_77_spear": [
+    0.26658,
+    0.4375
+  ],
+  "road_77_spirit_bow": [
+    0.50128,
+    0.78061
+  ],
+  "road_77_staff": [
+    0.22577,
+    0.5
+  ],
+  "road_77_sun_lance": [
+    0.23597,
+    0.50926
+  ],
+  "road_77_tonfa": [
+    0.25128,
+    0.69266
+  ],
+  "road_77_totem": [
+    0.10077,
+    0.5
+  ],
+  "road_77_twin_blade": [
+    0.13903,
+    0.48551
+  ],
+  "road_77_zanbato": [
+    0.14413,
+    0.51149
+  ],
+  "road_82_anchor": [
+    0.21811,
+    0.52564
+  ],
+  "road_82_auto_gun": [
+    0.10057,
+    0.76453,
+    0.35465
+  ],
+  "road_82_battle_axe": [
+    0.15944,
+    0.46124
+  ],
+  "road_82_bludgeon": [
+    0.16709,
+    0.5084
+  ],
+  "road_82_bowgun": [
+    0.14158,
+    0.4927,
+    0.4927
+  ],
+  "road_82_boxing_glove": [
+    0.3348,
+    0.52989
+  ],
+  "road_82_broomstick": [
+    0.16454,
+    0.5099
+  ],
+  "road_82_cane": [
+    0.13903,
+    0.47159
+  ],
+  "road_82_chakra_weapon": [
+    0.21811,
+    0.5
+  ],
+  "road_82_claw": [
+    0.23597,
+    0.49029
+  ],
+  "road_82_court_blade": [
+    0.14413,
+    0.47656
+  ],
+  "road_82_cross": [
+    0.21811,
+    0.50787
+  ],
+  "road_82_dagger": [
+    0.1977,
+    0.5
+  ],
+  "road_82_flux_blade": [
+    0.14413,
+    0.53614
+  ],
+  "road_82_gauntlet": [
+    0.33979,
+    0.47661
+  ],
+  "road_82_halberd": [
+    0.26148,
+    0.5
+  ],
+  "road_82_hand_cannon": [
+    0.21811,
+    0.548,
+    0.504
+  ],
+  "road_82_harp_bow": [
+    0.50128,
+    0.79082
+  ],
+  "road_82_heavy_bow": [
+    0.1824,
+    0.50826
+  ],
+  "road_82_katana": [
+    0.14413,
+    0.53
+  ],
+  "road_82_knuckle": [
+    0.35434,
+    0.5339
+  ],
+  "road_82_lattice_bow": [
+    0.50128,
+    0.66129
+  ],
+  "road_82_lightsabre": [
+    0.11607,
+    0.52679
+  ],
+  "road_82_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "road_82_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "road_82_maul_blade": [
+    0.14413,
+    0.45062
+  ],
+  "road_82_musket": [
+    0.30995,
+    0.64607,
+    0.61798
+  ],
+  "road_82_pole": [
+    0.1773,
+    0.52326
+  ],
+  "road_82_pulley_bow": [
+    0.48087,
+    0.73039
+  ],
+  "road_82_revolver": [
+    0.09605,
+    0.76519,
+    0.39227
+  ],
+  "road_82_rod": [
+    0.15944,
+    0.53797
+  ],
+  "road_82_rosary": [
+    0.41089,
+    0.17234
+  ],
+  "road_82_scythe": [
+    0.25638,
+    0.33854
+  ],
+  "road_82_shade_lance": [
+    0.23597,
+    0.5
+  ],
+  "road_82_short_sword": [
+    0.14413,
+    0.52027
+  ],
+  "road_82_spear": [
+    0.26658,
+    0.47222
+  ],
+  "road_82_spirit_bow": [
+    0.50128,
+    0.81579
+  ],
+  "road_82_staff": [
+    0.22577,
+    0.54167
+  ],
+  "road_82_sun_lance": [
+    0.23597,
+    0.51754
+  ],
+  "road_82_tonfa": [
+    0.25128,
+    0.68692
+  ],
+  "road_82_totem": [
+    0.10332,
+    0.51923
+  ],
+  "road_82_twin_blade": [
+    0.14413,
+    0.47917
+  ],
+  "road_82_zanbato": [
+    0.14413,
+    0.5163
+  ],
+  "road_85_anchor": [
+    0.21811,
+    0.51835
+  ],
+  "road_85_auto_gun": [
+    0.11096,
+    0.76901,
+    0.34503
+  ],
+  "road_85_battle_axe": [
+    0.16199,
+    0.47348
+  ],
+  "road_85_bludgeon": [
+    0.16709,
+    0.5084
+  ],
+  "road_85_bowgun": [
+    0.14158,
+    0.49281,
+    0.49281
+  ],
+  "road_85_boxing_glove": [
+    0.33671,
+    0.52703
+  ],
+  "road_85_broomstick": [
+    0.16454,
+    0.5
+  ],
+  "road_85_cane": [
+    0.13903,
+    0.5
+  ],
+  "road_85_chakra_weapon": [
+    0.21811,
+    0.52143
+  ],
+  "road_85_claw": [
+    0.23597,
+    0.53093
+  ],
+  "road_85_court_blade": [
+    0.14413,
+    0.49167
+  ],
+  "road_85_cross": [
+    0.21811,
+    0.516
+  ],
+  "road_85_dagger": [
+    0.19515,
+    0.5
+  ],
+  "road_85_flux_blade": [
+    0.14413,
+    0.5
+  ],
+  "road_85_gauntlet": [
+    0.34487,
+    0.51156
+  ],
+  "road_85_halberd": [
+    0.26148,
+    0.48507
+  ],
+  "road_85_hand_cannon": [
+    0.21811,
+    0.492,
+    0.488
+  ],
+  "road_85_harp_bow": [
+    0.48852,
+    0.71905
+  ],
+  "road_85_heavy_bow": [
+    0.18495,
+    0.5
+  ],
+  "road_85_katana": [
+    0.14413,
+    0.40441
+  ],
+  "road_85_knuckle": [
+    0.35559,
+    0.51117
+  ],
+  "road_85_lattice_bow": [
+    0.50128,
+    0.63978
+  ],
+  "road_85_lightsabre": [
+    0.11607,
+    0.52679
+  ],
+  "road_85_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "road_85_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "road_85_maul_blade": [
+    0.14413,
+    0.46875
+  ],
+  "road_85_musket": [
+    0.30995,
+    0.63372,
+    0.62209
+  ],
+  "road_85_pole": [
+    0.17219,
+    0.5119
+  ],
+  "road_85_pulley_bow": [
+    0.48597,
+    0.73301
+  ],
+  "road_85_revolver": [
+    0.09615,
+    0.76816,
+    0.38268
+  ],
+  "road_85_rod": [
+    0.15434,
+    0.54245
+  ],
+  "road_85_rosary": [
+    0.4082,
+    0.16009
+  ],
+  "road_85_scythe": [
+    0.25638,
+    0.37245
+  ],
+  "road_85_shade_lance": [
+    0.23597,
+    0.5
+  ],
+  "road_85_short_sword": [
+    0.14413,
+    0.49342
+  ],
+  "road_85_spear": [
+    0.26658,
+    0.45536
+  ],
+  "road_85_spirit_bow": [
+    0.51148,
+    0.7268
+  ],
+  "road_85_staff": [
+    0.22577,
+    0.55085
+  ],
+  "road_85_sun_lance": [
+    0.23597,
+    0.51818
+  ],
+  "road_85_tonfa": [
+    0.25383,
+    0.68919
+  ],
+  "road_85_totem": [
+    0.10332,
+    0.52597
+  ],
+  "road_85_twin_blade": [
+    0.13903,
+    0.49306
+  ],
+  "road_85_zanbato": [
+    0.14413,
+    0.5163
+  ],
+  "starter_anchor": [
+    0.21046,
+    0.53306
+  ],
+  "starter_auto_gun": [
+    0.09104,
+    0.76708,
+    0.32609
+  ],
+  "starter_battle_axe": [
+    0.15944,
+    0.4542
+  ],
+  "starter_bludgeon": [
+    0.16709,
+    0.52315
+  ],
+  "starter_bowgun": [
+    0.14158,
+    0.5,
+    0.4963
+  ],
+  "starter_boxing_glove": [
+    0.33079,
+    0.53947
+  ],
+  "starter_broomstick": [
+    0.16454,
+    0.5303
+  ],
+  "starter_cane": [
+    0.13903,
+    0.4527
+  ],
+  "starter_chakra_weapon": [
+    0.21811,
+    0.48765
+  ],
+  "starter_claw": [
+    0.23597,
+    0.52655
+  ],
+  "starter_court_blade": [
+    0.14413,
+    0.52344
+  ],
+  "starter_cross": [
+    0.21811,
+    0.54
+  ],
+  "starter_dagger": [
+    0.1977,
+    0.505
+  ],
+  "starter_flux_blade": [
+    0.14413,
+    0.51923
+  ],
+  "starter_gauntlet": [
+    0.3445,
+    0.51714
+  ],
+  "starter_halberd": [
+    0.26148,
+    0.525
+  ],
+  "starter_hand_cannon": [
+    0.22066,
+    0.5458,
+    0.48092
+  ],
+  "starter_harp_bow": [
+    0.50128,
+    0.82843
+  ],
+  "starter_heavy_bow": [
+    0.18495,
+    0.532
+  ],
+  "starter_knuckle": [
+    0.35387,
+    0.54372
+  ],
+  "starter_lattice_bow": [
+    0.50128,
+    0.67895
+  ],
+  "starter_lightsabre": [
+    0.11607,
+    0.51887
+  ],
+  "starter_long_lance": [
+    0.12628,
+    0.51695
+  ],
+  "starter_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "starter_maul_blade": [
+    0.14923,
+    0.4863
+  ],
+  "starter_musket": [
+    0.31505,
+    0.6573,
+    0.64045
+  ],
+  "starter_pole": [
+    0.1773,
+    0.51316
+  ],
+  "starter_pulley_bow": [
+    0.50128,
+    0.83663
+  ],
+  "starter_revolver": [
+    0.09367,
+    0.76519,
+    0.39503
+  ],
+  "starter_rod": [
+    0.15179,
+    0.47872
+  ],
+  "starter_rosary": [
+    0.40592,
+    0.15826
+  ],
+  "starter_scythe": [
+    0.26148,
+    0.35393
+  ],
+  "starter_shade_lance": [
+    0.23597,
+    0.52885
+  ],
+  "starter_short_sword": [
+    0.14413,
+    0.50676
+  ],
+  "starter_spear": [
+    0.26658,
+    0.40179
+  ],
+  "starter_spirit_bow": [
+    0.50128,
+    0.82843
+  ],
+  "starter_staff": [
+    0.22577,
+    0.5625
+  ],
+  "starter_sun_lance": [
+    0.23597,
+    0.5463
+  ],
+  "starter_tonfa": [
+    0.25383,
+    0.69118
+  ],
+  "starter_totem": [
+    0.10332,
+    0.53529
+  ],
+  "starter_twin_blade": [
+    0.14923,
+    0.51923
+  ],
+  "starter_zanbato": [
+    0.14413,
+    0.50595
+  ],
+  "unique_wpn_glacier_55": [
+    0.13648,
+    0.57087
+  ],
+  "voyage_18_anchor": [
+    0.21811,
+    0.5123
+  ],
+  "voyage_18_auto_gun": [
+    0.10563,
+    0.76488,
+    0.33631
+  ],
+  "voyage_18_battle_axe": [
+    0.15944,
+    0.48134
+  ],
+  "voyage_18_bludgeon": [
+    0.16964,
+    0.50424
+  ],
+  "voyage_18_boxing_glove": [
+    0.33481,
+    0.54521
+  ],
+  "voyage_18_cane": [
+    0.13903,
+    0.47333
+  ],
+  "voyage_18_chakra_weapon": [
+    0.21811,
+    0.49306
+  ],
+  "voyage_18_court_blade": [
+    0.14668,
+    0.48361
+  ],
+  "voyage_18_cross": [
+    0.21811,
+    0.52778
+  ],
+  "voyage_18_dagger": [
+    0.1977,
+    0.49468
+  ],
+  "voyage_18_flux_blade": [
+    0.14413,
+    0.5137
+  ],
+  "voyage_18_gauntlet": [
+    0.35053,
+    0.50291
+  ],
+  "voyage_18_halberd": [
+    0.26148,
+    0.48305
+  ],
+  "voyage_18_hand_cannon": [
+    0.21811,
+    0.51953,
+    0.48047
+  ],
+  "voyage_18_harp_bow": [
+    0.50128,
+    0.82673
+  ],
+  "voyage_18_heavy_bow": [
+    0.18495,
+    0.53937
+  ],
+  "voyage_18_katana": [
+    0.14413,
+    0.51087
+  ],
+  "voyage_18_lattice_bow": [
+    0.50128,
+    0.67553
+  ],
+  "voyage_18_lightsabre": [
+    0.11607,
+    0.51887
+  ],
+  "voyage_18_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "voyage_18_maul_blade": [
+    0.14923,
+    0.45395
+  ],
+  "voyage_18_pulley_bow": [
+    0.50128,
+    0.82547
+  ],
+  "voyage_18_revolver": [
+    0.09631,
+    0.76989,
+    0.37216
+  ],
+  "voyage_18_shade_lance": [
+    0.23597,
+    0.51136
+  ],
+  "voyage_18_short_sword": [
+    0.14413,
+    0.49324
+  ],
+  "voyage_18_spirit_bow": [
+    0.50128,
+    0.81863
+  ],
+  "voyage_18_staff": [
+    0.22577,
+    0.52885
+  ],
+  "voyage_18_sun_lance": [
+    0.23597,
+    0.49107
+  ],
+  "voyage_18_totem": [
+    0.10332,
+    0.51875
+  ],
+  "voyage_18_twin_blade": [
+    0.13393,
+    0.46622
+  ],
+  "voyage_18_zanbato": [
+    0.14413,
+    0.51149
+  ],
+  "voyage_26_anchor": [
+    0.21811,
+    0.50403
+  ],
+  "voyage_26_auto_gun": [
+    0.09599,
+    0.76488,
+    0.33631
+  ],
+  "voyage_26_battle_axe": [
+    0.15434,
+    0.47348
+  ],
+  "voyage_26_bludgeon": [
+    0.16709,
+    0.51415
+  ],
+  "voyage_26_boxing_glove": [
+    0.33482,
+    0.52094
+  ],
+  "voyage_26_cane": [
+    0.13903,
+    0.45732
+  ],
+  "voyage_26_chakra_weapon": [
+    0.21811,
+    0.51829
+  ],
+  "voyage_26_court_blade": [
+    0.14413,
+    0.50833
+  ],
+  "voyage_26_cross": [
+    0.21811,
+    0.51172
+  ],
+  "voyage_26_dagger": [
+    0.1977,
+    0.5
+  ],
+  "voyage_26_flux_blade": [
+    0.14413,
+    0.50568
+  ],
+  "voyage_26_gauntlet": [
+    0.34252,
+    0.50571
+  ],
+  "voyage_26_halberd": [
+    0.26148,
+    0.5
+  ],
+  "voyage_26_hand_cannon": [
+    0.21811,
+    0.53689,
+    0.5
+  ],
+  "voyage_26_harp_bow": [
+    0.49617,
+    0.77404
+  ],
+  "voyage_26_heavy_bow": [
+    0.18495,
+    0.51575
+  ],
+  "voyage_26_katana": [
+    0.14413,
+    0.5
+  ],
+  "voyage_26_lattice_bow": [
+    0.50128,
+    0.66162
+  ],
+  "voyage_26_lightsabre": [
+    0.11607,
+    0.53
+  ],
+  "voyage_26_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "voyage_26_maul_blade": [
+    0.14413,
+    0.48026
+  ],
+  "voyage_26_pulley_bow": [
+    0.50128,
+    0.74762
+  ],
+  "voyage_26_revolver": [
+    0.09079,
+    0.76989,
+    0.36932
+  ],
+  "voyage_26_shade_lance": [
+    0.23597,
+    0.53125
+  ],
+  "voyage_26_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "voyage_26_spirit_bow": [
+    0.50128,
+    0.63131
+  ],
+  "voyage_26_staff": [
+    0.22577,
+    0.57
+  ],
+  "voyage_26_sun_lance": [
+    0.23597,
+    0.53636
+  ],
+  "voyage_26_totem": [
+    0.10332,
+    0.51744
+  ],
+  "voyage_26_twin_blade": [
+    0.14413,
+    0.46528
+  ],
+  "voyage_26_zanbato": [
+    0.14413,
+    0.51176
+  ],
+  "voyage_36_anchor": [
+    0.21811,
+    0.5307
+  ],
+  "voyage_36_auto_gun": [
+    0.11657,
+    0.76901,
+    0.34503
+  ],
+  "voyage_36_battle_axe": [
+    0.15944,
+    0.46899
+  ],
+  "voyage_36_bludgeon": [
+    0.16709,
+    0.51364
+  ],
+  "voyage_36_bowgun": [
+    0.14413,
+    0.49615,
+    0.49231
+  ],
+  "voyage_36_boxing_glove": [
+    0.33673,
+    0.53175
+  ],
+  "voyage_36_broomstick": [
+    0.16454,
+    0.5163
+  ],
+  "voyage_36_cane": [
+    0.13903,
+    0.47024
+  ],
+  "voyage_36_chakra_weapon": [
+    0.21811,
+    0.50676
+  ],
+  "voyage_36_claw": [
+    0.23597,
+    0.5381
+  ],
+  "voyage_36_court_blade": [
+    0.14413,
+    0.5
+  ],
+  "voyage_36_cross": [
+    0.21811,
+    0.52362
+  ],
+  "voyage_36_dagger": [
+    0.20026,
+    0.5
+  ],
+  "voyage_36_flux_blade": [
+    0.14413,
+    0.49405
+  ],
+  "voyage_36_gauntlet": [
+    0.34487,
+    0.50872
+  ],
+  "voyage_36_halberd": [
+    0.26148,
+    0.5
+  ],
+  "voyage_36_hand_cannon": [
+    0.21811,
+    0.54741,
+    0.48707
+  ],
+  "voyage_36_harp_bow": [
+    0.50128,
+    0.805
+  ],
+  "voyage_36_heavy_bow": [
+    0.18495,
+    0.50397
+  ],
+  "voyage_36_katana": [
+    0.14413,
+    0.57292
+  ],
+  "voyage_36_knuckle": [
+    0.3527,
+    0.53947
+  ],
+  "voyage_36_lattice_bow": [
+    0.50128,
+    0.65789
+  ],
+  "voyage_36_lightsabre": [
+    0.11607,
+    0.51887
+  ],
+  "voyage_36_long_lance": [
+    0.12628,
+    0.50893
+  ],
+  "voyage_36_long_sabre": [
+    0.11352,
+    0.41667
+  ],
+  "voyage_36_maul_blade": [
+    0.14413,
+    0.4726
+  ],
+  "voyage_36_musket": [
+    0.3125,
+    0.63978,
+    0.61828
+  ],
+  "voyage_36_pole": [
+    0.1773,
+    0.52439
+  ],
+  "voyage_36_pulley_bow": [
+    0.50128,
+    0.8066
+  ],
+  "voyage_36_revolver": [
+    0.08938,
+    0.76857,
+    0.36
+  ],
+  "voyage_36_rod": [
+    0.14668,
+    0.53723
+  ],
+  "voyage_36_rosary": [
+    0.40508,
+    0.14693
+  ],
+  "voyage_36_scythe": [
+    0.25638,
+    0.37245
+  ],
+  "voyage_36_shade_lance": [
+    0.23597,
+    0.53125
+  ],
+  "voyage_36_short_sword": [
+    0.14413,
+    0.49286
+  ],
+  "voyage_36_spear": [
+    0.27168,
+    0.40164
+  ],
+  "voyage_36_spirit_bow": [
+    0.50128,
+    0.79293
+  ],
+  "voyage_36_staff": [
+    0.22066,
+    0.525
+  ],
+  "voyage_36_sun_lance": [
+    0.23597,
+    0.51818
+  ],
+  "voyage_36_tonfa": [
+    0.25128,
+    0.68803
+  ],
+  "voyage_36_totem": [
+    0.10332,
+    0.51875
+  ],
+  "voyage_36_twin_blade": [
+    0.14158,
+    0.50694
+  ],
+  "voyage_36_zanbato": [
+    0.14413,
+    0.51176
+  ],
+  "voyage_65_anchor": [
+    0.21556,
+    0.50463
+  ],
+  "voyage_65_auto_gun": [
+    0.10028,
+    0.76901,
+    0.35088
+  ],
+  "voyage_65_battle_axe": [
+    0.15944,
+    0.48134
+  ],
+  "voyage_65_bludgeon": [
+    0.16709,
+    0.52193
+  ],
+  "voyage_65_bowgun": [
+    0.14413,
+    0.49213,
+    0.49213
+  ],
+  "voyage_65_boxing_glove": [
+    0.33576,
+    0.51842
+  ],
+  "voyage_65_broomstick": [
+    0.16454,
+    0.5
+  ],
+  "voyage_65_cane": [
+    0.14413,
+    0.5163
+  ],
+  "voyage_65_chakra_weapon": [
+    0.23087,
+    0.55634
+  ],
+  "voyage_65_claw": [
+    0.23597,
+    0.54327
+  ],
+  "voyage_65_court_blade": [
+    0.14413,
+    0.50833
+  ],
+  "voyage_65_cross": [
+    0.21556,
+    0.52479
+  ],
+  "voyage_65_dagger": [
+    0.1977,
+    0.47938
+  ],
+  "voyage_65_flux_blade": [
+    0.14413,
+    0.52353
+  ],
+  "voyage_65_gauntlet": [
+    0.34585,
+    0.51117
+  ],
+  "voyage_65_halberd": [
+    0.26148,
+    0.49138
+  ],
+  "voyage_65_hand_cannon": [
+    0.21811,
+    0.5041,
+    0.5
+  ],
+  "voyage_65_harp_bow": [
+    0.50128,
+    0.7783
+  ],
+  "voyage_65_heavy_bow": [
+    0.18495,
+    0.51653
+  ],
+  "voyage_65_katana": [
+    0.14413,
+    0.54651
+  ],
+  "voyage_65_knuckle": [
+    0.35507,
+    0.53652
+  ],
+  "voyage_65_lattice_bow": [
+    0.50128,
+    0.67553
+  ],
+  "voyage_65_lightsabre": [
+    0.11607,
+    0.49
+  ],
+  "voyage_65_long_lance": [
+    0.12628,
+    0.51818
+  ],
+  "voyage_65_long_sabre": [
+    0.10587,
+    0.41667
+  ],
+  "voyage_65_maul_blade": [
+    0.14413,
+    0.47973
+  ],
+  "voyage_65_musket": [
+    0.3125,
+    0.61932,
+    0.63068
+  ],
+  "voyage_65_pole": [
+    0.1773,
+    0.53409
+  ],
+  "voyage_65_pulley_bow": [
+    0.50128,
+    0.80097
+  ],
+  "voyage_65_revolver": [
+    0.0953,
+    0.76554,
+    0.37288
+  ],
+  "voyage_65_rod": [
+    0.14413,
+    0.61236
+  ],
+  "voyage_65_rosary": [
+    0.40306,
+    0.16063
+  ],
+  "voyage_65_scythe": [
+    0.25893,
+    0.34184
+  ],
+  "voyage_65_shade_lance": [
+    0.23597,
+    0.52885
+  ],
+  "voyage_65_short_sword": [
+    0.14413,
+    0.49306
+  ],
+  "voyage_65_spear": [
+    0.26658,
+    0.4537
+  ],
+  "voyage_65_spirit_bow": [
+    0.51403,
+    0.7602
+  ],
+  "voyage_65_staff": [
+    0.22577,
+    0.56731
+  ],
+  "voyage_65_sun_lance": [
+    0.23597,
+    0.49107
+  ],
+  "voyage_65_tonfa": [
+    0.25128,
+    0.6875
+  ],
+  "voyage_65_totem": [
+    0.10332,
+    0.50676
+  ],
+  "voyage_65_twin_blade": [
+    0.14413,
+    0.51449
+  ],
+  "voyage_65_zanbato": [
+    0.14413,
+    0.50532
+  ],
+  "wish_45_1_anchor": [
+    0.21811,
+    0.5
+  ],
+  "wish_45_1_auto_gun": [
+    0.14261,
+    0.76866,
+    0.31343
+  ],
+  "wish_45_1_battle_axe": [
+    0.15944,
+    0.54452
+  ],
+  "wish_45_1_bludgeon": [
+    0.16709,
+    0.55682
+  ],
+  "wish_45_1_bowgun": [
+    0.14158,
+    0.51863,
+    0.51242
+  ],
+  "wish_45_1_boxing_glove": [
+    0.33662,
+    0.51289
+  ],
+  "wish_45_1_broomstick": [
+    0.16454,
+    0.5367
+  ],
+  "wish_45_1_cane": [
+    0.13903,
+    0.58854
+  ],
+  "wish_45_1_chakra_weapon": [
+    0.21556,
+    0.54605
+  ],
+  "wish_45_1_claw": [
+    0.24107,
+    0.52564
+  ],
+  "wish_45_1_court_blade": [
+    0.14413,
+    0.53509
+  ],
+  "wish_45_1_cross": [
+    0.1926,
+    0.50352
+  ],
+  "wish_45_1_dagger": [
+    0.1977,
+    0.51124
+  ],
+  "wish_45_1_flux_blade": [
+    0.13903,
+    0.51205
+  ],
+  "wish_45_1_gauntlet": [
+    0.34732,
+    0.50518
+  ],
+  "wish_45_1_halberd": [
+    0.26148,
+    0.49219
+  ],
+  "wish_45_1_hand_cannon": [
+    0.21811,
+    0.52652,
+    0.5
+  ],
+  "wish_45_1_harp_bow": [
+    0.48342,
+    0.68095
+  ],
+  "wish_45_1_heavy_bow": [
+    0.18495,
+    0.52256
+  ],
+  "wish_45_1_katana": [
+    0.14413,
+    0.5
+  ],
+  "wish_45_1_knuckle": [
+    0.35663,
+    0.54009
+  ],
+  "wish_45_1_lattice_bow": [
+    0.50128,
+    0.52404
+  ],
+  "wish_45_1_lightsabre": [
+    0.11607,
+    0.52885
+  ],
+  "wish_45_1_long_lance": [
+    0.12628,
+    0.52344
+  ],
+  "wish_45_1_long_sabre": [
+    0.11352,
+    0.50833
+  ],
+  "wish_45_1_maul_blade": [
+    0.14413,
+    0.51299
+  ],
+  "wish_45_1_musket": [
+    0.3125,
+    0.67157,
+    0.64706
+  ],
+  "wish_45_1_pole": [
+    0.1773,
+    0.53571
+  ],
+  "wish_45_1_pulley_bow": [
+    0.50128,
+    0.87712
+  ],
+  "wish_45_1_revolver": [
+    0.09921,
+    0.76633,
+    0.52764
+  ],
+  "wish_45_1_rod": [
+    0.15434,
+    0.66912
+  ],
+  "wish_45_1_rosary": [
+    0.40688,
+    0.13211
+  ],
+  "wish_45_1_scythe": [
+    0.25638,
+    0.34184
+  ],
+  "wish_45_1_shade_lance": [
+    0.23597,
+    0.55263
+  ],
+  "wish_45_1_short_sword": [
+    0.14923,
+    0.55479
+  ],
+  "wish_45_1_spear": [
+    0.26658,
+    0.39815
+  ],
+  "wish_45_1_spirit_bow": [
+    0.47832,
+    0.60101
+  ],
+  "wish_45_1_staff": [
+    0.22577,
+    0.51818
+  ],
+  "wish_45_1_sun_lance": [
+    0.23597,
+    0.52899
+  ],
+  "wish_45_1_tonfa": [
+    0.24617,
+    0.69417
+  ],
+  "wish_45_1_totem": [
+    0.10587,
+    0.50595
+  ],
+  "wish_45_1_twin_blade": [
+    0.14413,
+    0.53049
+  ],
+  "wish_45_1_zanbato": [
+    0.14413,
+    0.50556
+  ],
+  "wish_45_2_anchor": [
+    0.21811,
+    0.49576
+  ],
+  "wish_45_2_auto_gun": [
+    0.14407,
+    0.77094,
+    0.3202
+  ],
+  "wish_45_2_battle_axe": [
+    0.15944,
+    0.55517
+  ],
+  "wish_45_2_bludgeon": [
+    0.16709,
+    0.53306
+  ],
+  "wish_45_2_bowgun": [
+    0.14198,
+    0.53736,
+    0.54598
+  ],
+  "wish_45_2_boxing_glove": [
+    0.33836,
+    0.55734
+  ],
+  "wish_45_2_broomstick": [
+    0.16454,
+    0.57216
+  ],
+  "wish_45_2_cane": [
+    0.13903,
+    0.51744
+  ],
+  "wish_45_2_chakra_weapon": [
+    0.21811,
+    0.4939
+  ],
+  "wish_45_2_claw": [
+    0.23597,
+    0.50446
+  ],
+  "wish_45_2_court_blade": [
+    0.14413,
+    0.51695
+  ],
+  "wish_45_2_cross": [
+    0.21811,
+    0.51987
+  ],
+  "wish_45_2_dagger": [
+    0.1977,
+    0.51531
+  ],
+  "wish_45_2_flux_blade": [
+    0.14413,
+    0.5061
+  ],
+  "wish_45_2_gauntlet": [
+    0.34718,
+    0.51302
+  ],
+  "wish_45_2_halberd": [
+    0.26148,
+    0.43443
+  ],
+  "wish_45_2_hand_cannon": [
+    0.21811,
+    0.5123,
+    0.5123
+  ],
+  "wish_45_2_harp_bow": [
+    0.50383,
+    0.85
+  ],
+  "wish_45_2_heavy_bow": [
+    0.18495,
+    0.5146
+  ],
+  "wish_45_2_katana": [
+    0.14413,
+    0.4434
+  ],
+  "wish_45_2_knuckle": [
+    0.3569,
+    0.55583
+  ],
+  "wish_45_2_lattice_bow": [
+    0.50128,
+    0.6165
+  ],
+  "wish_45_2_lightsabre": [
+    0.11607,
+    0.50862
+  ],
+  "wish_45_2_long_lance": [
+    0.12628,
+    0.54032
+  ],
+  "wish_45_2_long_sabre": [
+    0.11352,
+    0.51818
+  ],
+  "wish_45_2_maul_blade": [
+    0.14413,
+    0.51744
+  ],
+  "wish_45_2_musket": [
+    0.3125,
+    0.67157,
+    0.64216
+  ],
+  "wish_45_2_pole": [
+    0.1773,
+    0.51887
+  ],
+  "wish_45_2_pulley_bow": [
+    0.50128,
+    0.875
+  ],
+  "wish_45_2_revolver": [
+    0.10658,
+    0.7698,
+    0.5099
+  ],
+  "wish_45_2_rod": [
+    0.15434,
+    0.595
+  ],
+  "wish_45_2_rosary": [
+    0.40524,
+    0.10417
+  ],
+  "wish_45_2_scythe": [
+    0.25638,
+    0.35859
+  ],
+  "wish_45_2_shade_lance": [
+    0.23597,
+    0.53636
+  ],
+  "wish_45_2_short_sword": [
+    0.14413,
+    0.49286
+  ],
+  "wish_45_2_spear": [
+    0.26658,
+    0.40179
+  ],
+  "wish_45_2_spirit_bow": [
+    0.51403,
+    0.7602
+  ],
+  "wish_45_2_staff": [
+    0.22577,
+    0.53636
+  ],
+  "wish_45_2_sun_lance": [
+    0.23597,
+    0.52899
+  ],
+  "wish_45_2_tonfa": [
+    0.24617,
+    0.6875
+  ],
+  "wish_45_2_totem": [
+    0.10332,
+    0.52299
+  ],
+  "wish_45_2_twin_blade": [
+    0.14413,
+    0.53614
+  ],
+  "wish_45_2_zanbato": [
+    0.14413,
+    0.51124
+  ],
+  "wish_45_3_anchor": [
+    0.21811,
+    0.51866
+  ],
+  "wish_45_3_auto_gun": [
+    0.14948,
+    0.76943,
+    0.39637
+  ],
+  "wish_45_3_battle_axe": [
+    0.15944,
+    0.51812
+  ],
+  "wish_45_3_bludgeon": [
+    0.16709,
+    0.53252
+  ],
+  "wish_45_3_boxing_glove": [
+    0.33465,
+    0.5362
+  ],
+  "wish_45_3_broomstick": [
+    0.16454,
+    0.58673
+  ],
+  "wish_45_3_cane": [
+    0.13138,
+    0.53448
+  ],
+  "wish_45_3_chakra_weapon": [
+    0.21811,
+    0.51235
+  ],
+  "wish_45_3_claw": [
+    0.23597,
+    0.47685
+  ],
+  "wish_45_3_court_blade": [
+    0.14413,
+    0.50658
+  ],
+  "wish_45_3_cross": [
+    0.21811,
+    0.51667
+  ],
+  "wish_45_3_dagger": [
+    0.1977,
+    0.4899
+  ],
+  "wish_45_3_flux_blade": [
+    0.14413,
+    0.51075
+  ],
+  "wish_45_3_gauntlet": [
+    0.34818,
+    0.50765
+  ],
+  "wish_45_3_halberd": [
+    0.26148,
+    0.49242
+  ],
+  "wish_45_3_harp_bow": [
+    0.48597,
+    0.78972
+  ],
+  "wish_45_3_heavy_bow": [
+    0.18495,
+    0.52256
+  ],
+  "wish_45_3_knuckle": [
+    0.35544,
+    0.53756
+  ],
+  "wish_45_3_lattice_bow": [
+    0.50128,
+    0.57917
+  ],
+  "wish_45_3_lightsabre": [
+    0.11607,
+    0.51639
+  ],
+  "wish_45_3_long_lance": [
+    0.12628,
+    0.525
+  ],
+  "wish_45_3_long_sabre": [
+    0.11352,
+    0.49107
+  ],
+  "wish_45_3_maul_blade": [
+    0.14413,
+    0.53529
+  ],
+  "wish_45_3_pole": [
+    0.1773,
+    0.51961
+  ],
+  "wish_45_3_pulley_bow": [
+    0.50128,
+    0.875
+  ],
+  "wish_45_3_revolver": [
+    0.1,
+    0.77014,
+    0.51185
+  ],
+  "wish_45_3_rod": [
+    0.15434,
+    0.55417
+  ],
+  "wish_45_3_rosary": [
+    0.40688,
+    0.1229
+  ],
+  "wish_45_3_scythe": [
+    0.25638,
+    0.37619
+  ],
+  "wish_45_3_shade_lance": [
+    0.23597,
+    0.51695
+  ],
+  "wish_45_3_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "wish_45_3_spear": [
+    0.26658,
+    0.45082
+  ],
+  "wish_45_3_spirit_bow": [
+    0.50638,
+    0.85204
+  ],
+  "wish_45_3_staff": [
+    0.22577,
+    0.54167
+  ],
+  "wish_45_3_sun_lance": [
+    0.23597,
+    0.5
+  ],
+  "wish_45_3_twin_blade": [
+    0.14413,
+    0.53797
+  ],
+  "wish_45_3_zanbato": [
+    0.14413,
+    0.51705
+  ],
+  "wish_50_1_anchor": [
+    0.21811,
+    0.52256
+  ],
+  "wish_50_1_auto_gun": [
+    0.13776,
+    0.7698,
+    0.32178
+  ],
+  "wish_50_1_battle_axe": [
+    0.15944,
+    0.52098
+  ],
+  "wish_50_1_bludgeon": [
+    0.16709,
+    0.56746
+  ],
+  "wish_50_1_bowgun": [
+    0.14158,
+    0.52516,
+    0.50943
+  ],
+  "wish_50_1_boxing_glove": [
+    0.3338,
+    0.51538
+  ],
+  "wish_50_1_broomstick": [
+    0.16454,
+    0.49537
+  ],
+  "wish_50_1_cane": [
+    0.14158,
+    0.60309
+  ],
+  "wish_50_1_chakra_weapon": [
+    0.21811,
+    0.49444
+  ],
+  "wish_50_1_claw": [
+    0.23597,
+    0.5
+  ],
+  "wish_50_1_court_blade": [
+    0.14413,
+    0.55195
+  ],
+  "wish_50_1_cross": [
+    0.21811,
+    0.51786
+  ],
+  "wish_50_1_dagger": [
+    0.20281,
+    0.51415
+  ],
+  "wish_50_1_flux_blade": [
+    0.14413,
+    0.5
+  ],
+  "wish_50_1_gauntlet": [
+    0.3459,
+    0.49167
+  ],
+  "wish_50_1_halberd": [
+    0.26148,
+    0.47581
+  ],
+  "wish_50_1_hand_cannon": [
+    0.21046,
+    0.55263,
+    0.49624
+  ],
+  "wish_50_1_harp_bow": [
+    0.49617,
+    0.71078
+  ],
+  "wish_50_1_heavy_bow": [
+    0.18495,
+    0.53358
+  ],
+  "wish_50_1_katana": [
+    0.14413,
+    0.50862
+  ],
+  "wish_50_1_knuckle": [
+    0.35512,
+    0.525
+  ],
+  "wish_50_1_lattice_bow": [
+    0.50128,
+    0.64173
+  ],
+  "wish_50_1_lightsabre": [
+    0.11607,
+    0.49167
+  ],
+  "wish_50_1_long_lance": [
+    0.12628,
+    0.50926
+  ],
+  "wish_50_1_long_sabre": [
+    0.12372,
+    0.55
+  ],
+  "wish_50_1_maul_blade": [
+    0.14413,
+    0.51205
+  ],
+  "wish_50_1_musket": [
+    0.3227,
+    0.56931,
+    0.65842
+  ],
+  "wish_50_1_pole": [
+    0.1773,
+    0.52885
+  ],
+  "wish_50_1_pulley_bow": [
+    0.50128,
+    0.82627
+  ],
+  "wish_50_1_revolver": [
+    0.1045,
+    0.77014,
+    0.51896
+  ],
+  "wish_50_1_rod": [
+    0.15434,
+    0.63913
+  ],
+  "wish_50_1_rosary": [
+    0.40038,
+    0.085
+  ],
+  "wish_50_1_scythe": [
+    0.25638,
+    0.34848
+  ],
+  "wish_50_1_shade_lance": [
+    0.23597,
+    0.52586
+  ],
+  "wish_50_1_short_sword": [
+    0.14413,
+    0.49405
+  ],
+  "wish_50_1_spear": [
+    0.26658,
+    0.45968
+  ],
+  "wish_50_1_spirit_bow": [
+    0.50128,
+    0.86893
+  ],
+  "wish_50_1_staff": [
+    0.22577,
+    0.52586
+  ],
+  "wish_50_1_sun_lance": [
+    0.23597,
+    0.50714
+  ],
+  "wish_50_1_tonfa": [
+    0.24617,
+    0.6913
+  ],
+  "wish_50_1_totem": [
+    0.10332,
+    0.5
+  ],
+  "wish_50_1_twin_blade": [
+    0.14413,
+    0.48734
+  ],
+  "wish_50_1_zanbato": [
+    0.14413,
+    0.50568
+  ],
+  "wish_50_2_anchor": [
+    0.21811,
+    0.50775
+  ],
+  "wish_50_2_auto_gun": [
+    0.12373,
+    0.7675,
+    0.315
+  ],
+  "wish_50_2_battle_axe": [
+    0.15944,
+    0.51
+  ],
+  "wish_50_2_bludgeon": [
+    0.17474,
+    0.53876
+  ],
+  "wish_50_2_bowgun": [
+    0.14158,
+    0.52516,
+    0.52201
+  ],
+  "wish_50_2_boxing_glove": [
+    0.33465,
+    0.53761
+  ],
+  "wish_50_2_broomstick": [
+    0.16454,
+    0.59135
+  ],
+  "wish_50_2_cane": [
+    0.13903,
+    0.51531
+  ],
+  "wish_50_2_chakra_weapon": [
+    0.21811,
+    0.52247
+  ],
+  "wish_50_2_claw": [
+    0.23597,
+    0.5
+  ],
+  "wish_50_2_court_blade": [
+    0.14413,
+    0.50735
+  ],
+  "wish_50_2_cross": [
+    0.21811,
+    0.52365
+  ],
+  "wish_50_2_dagger": [
+    0.19515,
+    0.4734
+  ],
+  "wish_50_2_flux_blade": [
+    0.14413,
+    0.5266
+  ],
+  "wish_50_2_gauntlet": [
+    0.34603,
+    0.52513
+  ],
+  "wish_50_2_halberd": [
+    0.26148,
+    0.47581
+  ],
+  "wish_50_2_hand_cannon": [
+    0.22066,
+    0.50719,
+    0.50719
+  ],
+  "wish_50_2_harp_bow": [
+    0.49362,
+    0.78283
+  ],
+  "wish_50_2_heavy_bow": [
+    0.18495,
+    0.53817
+  ],
+  "wish_50_2_katana": [
+    0.14413,
+    0.46429
+  ],
+  "wish_50_2_knuckle": [
+    0.36121,
+    0.52644
+  ],
+  "wish_50_2_lattice_bow": [
+    0.50128,
+    0.60096
+  ],
+  "wish_50_2_long_lance": [
+    0.12628,
+    0.51538
+  ],
+  "wish_50_2_long_sabre": [
+    0.11352,
+    0.5
+  ],
+  "wish_50_2_maul_blade": [
+    0.14413,
+    0.51829
+  ],
+  "wish_50_2_musket": [
+    0.3176,
+    0.68229,
+    0.66146
+  ],
+  "wish_50_2_pole": [
+    0.1773,
+    0.5
+  ],
+  "wish_50_2_pulley_bow": [
+    0.50128,
+    0.86752
+  ],
+  "wish_50_2_revolver": [
+    0.16275,
+    0.77033,
+    0.49797
+  ],
+  "wish_50_2_rod": [
+    0.15434,
+    0.63861
+  ],
+  "wish_50_2_rosary": [
+    0.40566,
+    0.12543
+  ],
+  "wish_50_2_scythe": [
+    0.25638,
+    0.39908
+  ],
+  "wish_50_2_shade_lance": [
+    0.23597,
+    0.575
+  ],
+  "wish_50_2_short_sword": [
+    0.14413,
+    0.52899
+  ],
+  "wish_50_2_spear": [
+    0.26658,
+    0.45385
+  ],
+  "wish_50_2_spirit_bow": [
+    0.50128,
+    0.84343
+  ],
+  "wish_50_2_staff": [
+    0.22577,
+    0.53636
+  ],
+  "wish_50_2_sun_lance": [
+    0.23597,
+    0.52206
+  ],
+  "wish_50_2_tonfa": [
+    0.24617,
+    0.69048
+  ],
+  "wish_50_2_totem": [
+    0.10587,
+    0.50581
+  ],
+  "wish_50_2_twin_blade": [
+    0.14413,
+    0.54487
+  ],
+  "wish_50_2_zanbato": [
+    0.14413,
+    0.5051
+  ],
+  "wish_50_3_anchor": [
+    0.21811,
+    0.51894
+  ],
+  "wish_50_3_auto_gun": [
+    0.14261,
+    0.76823,
+    0.41146
+  ],
+  "wish_50_3_battle_axe": [
+    0.15944,
+    0.52069
+  ],
+  "wish_50_3_bludgeon": [
+    0.16709,
+    0.54202
+  ],
+  "wish_50_3_bowgun": [
+    0.14268,
+    0.53611,
+    0.53889
+  ],
+  "wish_50_3_boxing_glove": [
+    0.33378,
+    0.53167
+  ],
+  "wish_50_3_broomstick": [
+    0.16454,
+    0.55607
+  ],
+  "wish_50_3_cane": [
+    0.13903,
+    0.52062
+  ],
+  "wish_50_3_chakra_weapon": [
+    0.21046,
+    0.51705
+  ],
+  "wish_50_3_claw": [
+    0.23597,
+    0.50424
+  ],
+  "wish_50_3_court_blade": [
+    0.14413,
+    0.52899
+  ],
+  "wish_50_3_cross": [
+    0.21811,
+    0.51667
+  ],
+  "wish_50_3_dagger": [
+    0.20281,
+    0.5396
+  ],
+  "wish_50_3_flux_blade": [
+    0.14413,
+    0.50595
+  ],
+  "wish_50_3_gauntlet": [
+    0.34488,
+    0.4893
+  ],
+  "wish_50_3_halberd": [
+    0.26148,
+    0.48507
+  ],
+  "wish_50_3_hand_cannon": [
+    0.21811,
+    0.55682,
+    0.49621
+  ],
+  "wish_50_3_harp_bow": [
+    0.50128,
+    0.84188
+  ],
+  "wish_50_3_heavy_bow": [
+    0.18495,
+    0.53819
+  ],
+  "wish_50_3_katana": [
+    0.14413,
+    0.52222
+  ],
+  "wish_50_3_knuckle": [
+    0.36034,
+    0.56992
+  ],
+  "wish_50_3_lattice_bow": [
+    0.50128,
+    0.46875
+  ],
+  "wish_50_3_long_lance": [
+    0.12628,
+    0.50806
+  ],
+  "wish_50_3_long_sabre": [
+    0.11352,
+    0.51639
+  ],
+  "wish_50_3_maul_blade": [
+    0.14413,
+    0.51235
+  ],
+  "wish_50_3_musket": [
+    0.3125,
+    0.67157,
+    0.64706
+  ],
+  "wish_50_3_pole": [
+    0.1773,
+    0.5
+  ],
+  "wish_50_3_pulley_bow": [
+    0.50128,
+    0.85909
+  ],
+  "wish_50_3_revolver": [
+    0.14214,
+    0.77197,
+    0.4749
+  ],
+  "wish_50_3_rod": [
+    0.15434,
+    0.59884
+  ],
+  "wish_50_3_rosary": [
+    0.40514,
+    0.12248
+  ],
+  "wish_50_3_scythe": [
+    0.25638,
+    0.355
+  ],
+  "wish_50_3_shade_lance": [
+    0.23597,
+    0.52778
+  ],
+  "wish_50_3_short_sword": [
+    0.14413,
+    0.51299
+  ],
+  "wish_50_3_spear": [
+    0.26658,
+    0.41228
+  ],
+  "wish_50_3_spirit_bow": [
+    0.50383,
+    0.75197
+  ],
+  "wish_50_3_staff": [
+    0.22577,
+    0.5431
+  ],
+  "wish_50_3_sun_lance": [
+    0.23597,
+    0.52206
+  ],
+  "wish_50_3_tonfa": [
+    0.24617,
+    0.6875
+  ],
+  "wish_50_3_totem": [
+    0.10332,
+    0.52247
+  ],
+  "wish_50_3_twin_blade": [
+    0.14413,
+    0.5241
+  ],
+  "wish_50_3_zanbato": [
+    0.14413,
+    0.49468
+  ],
+  "wish_50_4_anchor": [
+    0.21811,
+    0.516
+  ],
+  "wish_50_4_auto_gun": [
+    0.15136,
+    0.77062,
+    0.39433
+  ],
+  "wish_50_4_bludgeon": [
+    0.16709,
+    0.50439
+  ],
+  "wish_50_4_bowgun": [
+    0.14233,
+    0.525,
+    0.52778
+  ],
+  "wish_50_4_boxing_glove": [
+    0.33376,
+    0.54484
+  ],
+  "wish_50_4_broomstick": [
+    0.16454,
+    0.55825
+  ],
+  "wish_50_4_cane": [
+    0.13903,
+    0.49457
+  ],
+  "wish_50_4_chakra_weapon": [
+    0.21811,
+    0.52841
+  ],
+  "wish_50_4_claw": [
+    0.23597,
+    0.47521
+  ],
+  "wish_50_4_court_blade": [
+    0.14413,
+    0.52143
+  ],
+  "wish_50_4_cross": [
+    0.21811,
+    0.50987
+  ],
+  "wish_50_4_dagger": [
+    0.19515,
+    0.5099
+  ],
+  "wish_50_4_flux_blade": [
+    0.14413,
+    0.54301
+  ],
+  "wish_50_4_gauntlet": [
+    0.34804,
+    0.51804
+  ],
+  "wish_50_4_halberd": [
+    0.26148,
+    0.52273
+  ],
+  "wish_50_4_hand_cannon": [
+    0.21811,
+    0.49621,
+    0.50379
+  ],
+  "wish_50_4_harp_bow": [
+    0.50128,
+    0.84322
+  ],
+  "wish_50_4_heavy_bow": [
+    0.18495,
+    0.52397
+  ],
+  "wish_50_4_knuckle": [
+    0.35403,
+    0.53457
+  ],
+  "wish_50_4_lattice_bow": [
+    0.50128,
+    0.46875
+  ],
+  "wish_50_4_long_lance": [
+    0.12628,
+    0.525
+  ],
+  "wish_50_4_long_sabre": [
+    0.11607,
+    0.525
+  ],
+  "wish_50_4_maul_blade": [
+    0.14413,
+    0.49405
+  ],
+  "wish_50_4_musket": [
+    0.3125,
+    0.66176,
+    0.64216
+  ],
+  "wish_50_4_pulley_bow": [
+    0.50128,
+    0.85909
+  ],
+  "wish_50_4_revolver": [
+    0.14073,
+    0.77174,
+    0.45217
+  ],
+  "wish_50_4_rod": [
+    0.15434,
+    0.57813
+  ],
+  "wish_50_4_rosary": [
+    0.40438,
+    0.11993
+  ],
+  "wish_50_4_scythe": [
+    0.25638,
+    0.39545
+  ],
+  "wish_50_4_shade_lance": [
+    0.24107,
+    0.53509
+  ],
+  "wish_50_4_spirit_bow": [
+    0.50128,
+    0.73308
+  ],
+  "wish_50_4_staff": [
+    0.22577,
+    0.58036
+  ],
+  "wish_50_4_sun_lance": [
+    0.23597,
+    0.53077
+  ],
+  "wish_50_4_tonfa": [
+    0.24617,
+    0.68692
+  ],
+  "wish_50_4_totem": [
+    0.10332,
+    0.52247
+  ],
+  "wish_55_1_anchor": [
+    0.21811,
+    0.52692
+  ],
+  "wish_55_1_auto_gun": [
+    0.12116,
+    0.7698,
+    0.32178
+  ],
+  "wish_55_1_battle_axe": [
+    0.15944,
+    0.52961
+  ],
+  "wish_55_1_bludgeon": [
+    0.16709,
+    0.5365
+  ],
+  "wish_55_1_bowgun": [
+    0.14158,
+    0.51582,
+    0.51266
+  ],
+  "wish_55_1_boxing_glove": [
+    0.33378,
+    0.55357
+  ],
+  "wish_55_1_broomstick": [
+    0.16454,
+    0.51415
+  ],
+  "wish_55_1_cane": [
+    0.13903,
+    0.62019
+  ],
+  "wish_55_1_chakra_weapon": [
+    0.21811,
+    0.51829
+  ],
+  "wish_55_1_claw": [
+    0.23342,
+    0.50813
+  ],
+  "wish_55_1_court_blade": [
+    0.15179,
+    0.5274
+  ],
+  "wish_55_1_cross": [
+    0.21811,
+    0.51
+  ],
+  "wish_55_1_dagger": [
+    0.1977,
+    0.49468
+  ],
+  "wish_55_1_flux_blade": [
+    0.14413,
+    0.55618
+  ],
+  "wish_55_1_gauntlet": [
+    0.34718,
+    0.50248
+  ],
+  "wish_55_1_halberd": [
+    0.26148,
+    0.50758
+  ],
+  "wish_55_1_hand_cannon": [
+    0.21811,
+    0.53817,
+    0.50382
+  ],
+  "wish_55_1_harp_bow": [
+    0.50128,
+    0.85169
+  ],
+  "wish_55_1_heavy_bow": [
+    0.18495,
+    0.5365
+  ],
+  "wish_55_1_katana": [
+    0.14413,
+    0.50962
+  ],
+  "wish_55_1_knuckle": [
+    0.35403,
+    0.49531
+  ],
+  "wish_55_1_lattice_bow": [
+    0.50128,
+    0.46581
+  ],
+  "wish_55_1_lightsabre": [
+    0.11607,
+    0.51961
+  ],
+  "wish_55_1_long_lance": [
+    0.12628,
+    0.54032
+  ],
+  "wish_55_1_long_sabre": [
+    0.11352,
+    0.53509
+  ],
+  "wish_55_1_maul_blade": [
+    0.14413,
+    0.52299
+  ],
+  "wish_55_1_musket": [
+    0.32526,
+    0.56542,
+    0.6215
+  ],
+  "wish_55_1_pole": [
+    0.1773,
+    0.57609
+  ],
+  "wish_55_1_pulley_bow": [
+    0.50128,
+    0.64414
+  ],
+  "wish_55_1_revolver": [
+    0.11184,
+    0.76942,
+    0.51699
+  ],
+  "wish_55_1_rod": [
+    0.15434,
+    0.555
+  ],
+  "wish_55_1_rosary": [
+    0.402,
+    0.11754
+  ],
+  "wish_55_1_scythe": [
+    0.25638,
+    0.37019
+  ],
+  "wish_55_1_shade_lance": [
+    0.23852,
+    0.5431
+  ],
+  "wish_55_1_short_sword": [
+    0.14923,
+    0.50862
+  ],
+  "wish_55_1_spear": [
+    0.26658,
+    0.39474
+  ],
+  "wish_55_1_spirit_bow": [
+    0.50128,
+    0.73828
+  ],
+  "wish_55_1_staff": [
+    0.22577,
+    0.56481
+  ],
+  "wish_55_1_sun_lance": [
+    0.23597,
+    0.53175
+  ],
+  "wish_55_1_tonfa": [
+    0.24617,
+    0.68803
+  ],
+  "wish_55_1_totem": [
+    0.10332,
+    0.52353
+  ],
+  "wish_55_1_twin_blade": [
+    0.14413,
+    0.51875
+  ],
+  "wish_55_1_zanbato": [
+    0.14413,
+    0.55155
+  ],
+  "wish_55_2_anchor": [
+    0.21811,
+    0.5669
+  ],
+  "wish_55_2_auto_gun": [
+    0.12976,
+    0.77045,
+    0.45909
+  ],
+  "wish_55_2_battle_axe": [
+    0.15944,
+    0.51
+  ],
+  "wish_55_2_bludgeon": [
+    0.16709,
+    0.53629
+  ],
+  "wish_55_2_bowgun": [
+    0.13903,
+    0.52959,
+    0.5355
+  ],
+  "wish_55_2_boxing_glove": [
+    0.33379,
+    0.53109
+  ],
+  "wish_55_2_broomstick": [
+    0.16454,
+    0.54762
+  ],
+  "wish_55_2_cane": [
+    0.13903,
+    0.62121
+  ],
+  "wish_55_2_chakra_weapon": [
+    0.21811,
+    0.53614
+  ],
+  "wish_55_2_claw": [
+    0.23597,
+    0.49115
+  ],
+  "wish_55_2_court_blade": [
+    0.14413,
+    0.59028
+  ],
+  "wish_55_2_cross": [
+    0.21811,
+    0.53704
+  ],
+  "wish_55_2_dagger": [
+    0.1977,
+    0.46703
+  ],
+  "wish_55_2_flux_blade": [
+    0.14413,
+    0.5
+  ],
+  "wish_55_2_gauntlet": [
+    0.3459,
+    0.48953
+  ],
+  "wish_55_2_halberd": [
+    0.26148,
+    0.52273
+  ],
+  "wish_55_2_hand_cannon": [
+    0.21811,
+    0.52692,
+    0.50385
+  ],
+  "wish_55_2_harp_bow": [
+    0.53954,
+    0.82083
+  ],
+  "wish_55_2_heavy_bow": [
+    0.18495,
+    0.54044
+  ],
+  "wish_55_2_katana": [
+    0.14413,
+    0.47872
+  ],
+  "wish_55_2_knuckle": [
+    0.35304,
+    0.52326
+  ],
+  "wish_55_2_lattice_bow": [
+    0.50128,
+    0.46522
+  ],
+  "wish_55_2_lightsabre": [
+    0.11607,
+    0.53774
+  ],
+  "wish_55_2_long_lance": [
+    0.12628,
+    0.50833
+  ],
+  "wish_55_2_long_sabre": [
+    0.15179,
+    0.31818
+  ],
+  "wish_55_2_maul_blade": [
+    0.14413,
+    0.55978
+  ],
+  "wish_55_2_musket": [
+    0.3125,
+    0.65865,
+    0.625
+  ],
+  "wish_55_2_pole": [
+    0.1773,
+    0.55
+  ],
+  "wish_55_2_pulley_bow": [
+    0.46046,
+    0.79545
+  ],
+  "wish_55_2_revolver": [
+    0.09973,
+    0.76633,
+    0.50503
+  ],
+  "wish_55_2_rod": [
+    0.15434,
+    0.6375
+  ],
+  "wish_55_2_rosary": [
+    0.40688,
+    0.13007
+  ],
+  "wish_55_2_scythe": [
+    0.25638,
+    0.37629
+  ],
+  "wish_55_2_shade_lance": [
+    0.23852,
+    0.51887
+  ],
+  "wish_55_2_short_sword": [
+    0.14413,
+    0.4939
+  ],
+  "wish_55_2_spear": [
+    0.26913,
+    0.44167
+  ],
+  "wish_55_2_spirit_bow": [
+    0.52679,
+    0.75391
+  ],
+  "wish_55_2_staff": [
+    0.22577,
+    0.48462
+  ],
+  "wish_55_2_sun_lance": [
+    0.22577,
+    0.55085
+  ],
+  "wish_55_2_tonfa": [
+    0.24617,
+    0.68952
+  ],
+  "wish_55_2_totem": [
+    0.10332,
+    0.55114
+  ],
+  "wish_55_2_twin_blade": [
+    0.14413,
+    0.5
+  ],
+  "wish_55_2_zanbato": [
+    0.14413,
+    0.54211
+  ],
+  "wish_55_3_anchor": [
+    0.22066,
+    0.51527
+  ],
+  "wish_55_3_auto_gun": [
+    0.14068,
+    0.76716,
+    0.41912
+  ],
+  "wish_55_3_battle_axe": [
+    0.15944,
+    0.52614
+  ],
+  "wish_55_3_bludgeon": [
+    0.16454,
+    0.516
+  ],
+  "wish_55_3_bowgun": [
+    0.14198,
+    0.51657,
+    0.52486
+  ],
+  "wish_55_3_boxing_glove": [
+    0.33551,
+    0.52667
+  ],
+  "wish_55_3_broomstick": [
+    0.16454,
+    0.5404
+  ],
+  "wish_55_3_cane": [
+    0.13903,
+    0.4949
+  ],
+  "wish_55_3_chakra_weapon": [
+    0.21811,
+    0.51705
+  ],
+  "wish_55_3_claw": [
+    0.24107,
+    0.47479
+  ],
+  "wish_55_3_court_blade": [
+    0.14413,
+    0.51408
+  ],
+  "wish_55_3_cross": [
+    0.21811,
+    0.51361
+  ],
+  "wish_55_3_dagger": [
+    0.1977,
+    0.55505
+  ],
+  "wish_55_3_flux_blade": [
+    0.14413,
+    0.51149
+  ],
+  "wish_55_3_gauntlet": [
+    0.34488,
+    0.47656
+  ],
+  "wish_55_3_halberd": [
+    0.26148,
+    0.48462
+  ],
+  "wish_55_3_hand_cannon": [
+    0.22066,
+    0.46484,
+    0.53516
+  ],
+  "wish_55_3_harp_bow": [
+    0.50128,
+    0.83333
+  ],
+  "wish_55_3_heavy_bow": [
+    0.1875,
+    0.5146
+  ],
+  "wish_55_3_katana": [
+    0.13903,
+    0.47321
+  ],
+  "wish_55_3_knuckle": [
+    0.35403,
+    0.51699
+  ],
+  "wish_55_3_lattice_bow": [
+    0.50128,
+    0.46983
+  ],
+  "wish_55_3_lightsabre": [
+    0.11607,
+    0.52778
+  ],
+  "wish_55_3_long_lance": [
+    0.12628,
+    0.53279
+  ],
+  "wish_55_3_long_sabre": [
+    0.15689,
+    0.48182
+  ],
+  "wish_55_3_maul_blade": [
+    0.14413,
+    0.51149
+  ],
+  "wish_55_3_musket": [
+    0.3125,
+    0.58673,
+    0.66837
+  ],
+  "wish_55_3_pole": [
+    0.1773,
+    0.51087
+  ],
+  "wish_55_3_pulley_bow": [
+    0.51913,
+    0.76126
+  ],
+  "wish_55_3_revolver": [
+    0.11184,
+    0.7698,
+    0.51238
+  ],
+  "wish_55_3_rod": [
+    0.15434,
+    0.60811
+  ],
+  "wish_55_3_rosary": [
+    0.40675,
+    0.11538
+  ],
+  "wish_55_3_scythe": [
+    0.25638,
+    0.39286
+  ],
+  "wish_55_3_shade_lance": [
+    0.23852,
+    0.52778
+  ],
+  "wish_55_3_short_sword": [
+    0.14668,
+    0.52551
+  ],
+  "wish_55_3_spear": [
+    0.25893,
+    0.44167
+  ],
+  "wish_55_3_spirit_bow": [
+    0.49872,
+    0.732
+  ],
+  "wish_55_3_staff": [
+    0.22577,
+    0.55085
+  ],
+  "wish_55_3_sun_lance": [
+    0.22832,
+    0.56557
+  ],
+  "wish_55_3_tonfa": [
+    0.24617,
+    0.68919
+  ],
+  "wish_55_3_totem": [
+    0.10332,
+    0.54891
+  ],
+  "wish_55_3_twin_blade": [
+    0.14413,
+    0.51205
+  ],
+  "wish_55_3_zanbato": [
+    0.14413,
+    0.52198
+  ],
+  "wish_55_4_anchor": [
+    0.21811,
+    0.51953
+  ],
+  "wish_55_4_auto_gun": [
+    0.14696,
+    0.76942,
+    0.44175
+  ],
+  "wish_55_4_battle_axe": [
+    0.15944,
+    0.54636
+  ],
+  "wish_55_4_bludgeon": [
+    0.16709,
+    0.53101
+  ],
+  "wish_55_4_bowgun": [
+    0.14373,
+    0.50843,
+    0.52528
+  ],
+  "wish_55_4_boxing_glove": [
+    0.33468,
+    0.52851
+  ],
+  "wish_55_4_broomstick": [
+    0.16454,
+    0.55288
+  ],
+  "wish_55_4_cane": [
+    0.13903,
+    0.51563
+  ],
+  "wish_55_4_chakra_weapon": [
+    0.21811,
+    0.51176
+  ],
+  "wish_55_4_claw": [
+    0.23597,
+    0.52609
+  ],
+  "wish_55_4_court_blade": [
+    0.14413,
+    0.57246
+  ],
+  "wish_55_4_cross": [
+    0.21556,
+    0.51399
+  ],
+  "wish_55_4_dagger": [
+    0.1977,
+    0.5101
+  ],
+  "wish_55_4_flux_blade": [
+    0.14413,
+    0.52198
+  ],
+  "wish_55_4_gauntlet": [
+    0.34488,
+    0.51804
+  ],
+  "wish_55_4_halberd": [
+    0.26148,
+    0.49219
+  ],
+  "wish_55_4_hand_cannon": [
+    0.21811,
+    0.516,
+    0.512
+  ],
+  "wish_55_4_harp_bow": [
+    0.50128,
+    0.8375
+  ],
+  "wish_55_4_heavy_bow": [
+    0.1875,
+    0.51439
+  ],
+  "wish_55_4_katana": [
+    0.14413,
+    0.5339
+  ],
+  "wish_55_4_knuckle": [
+    0.35204,
+    0.53906
+  ],
+  "wish_55_4_lattice_bow": [
+    0.50128,
+    0.46983
+  ],
+  "wish_55_4_lightsabre": [
+    0.11607,
+    0.5566
+  ],
+  "wish_55_4_long_lance": [
+    0.12628,
+    0.51639
+  ],
+  "wish_55_4_long_sabre": [
+    0.11352,
+    0.54464
+  ],
+  "wish_55_4_maul_blade": [
+    0.14413,
+    0.52841
+  ],
+  "wish_55_4_musket": [
+    0.3125,
+    0.67157,
+    0.64706
+  ],
+  "wish_55_4_pole": [
+    0.1773,
+    0.5
+  ],
+  "wish_55_4_pulley_bow": [
+    0.46046,
+    0.65315
+  ],
+  "wish_55_4_revolver": [
+    0.12336,
+    0.77174,
+    0.46522
+  ],
+  "wish_55_4_rod": [
+    0.15434,
+    0.59135
+  ],
+  "wish_55_4_rosary": [
+    0.40588,
+    0.12669
+  ],
+  "wish_55_4_scythe": [
+    0.25638,
+    0.38889
+  ],
+  "wish_55_4_shade_lance": [
+    0.23597,
+    0.51818
+  ],
+  "wish_55_4_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "wish_55_4_spear": [
+    0.26658,
+    0.47581
+  ],
+  "wish_55_4_spirit_bow": [
+    0.50128,
+    0.69685
+  ],
+  "wish_55_4_staff": [
+    0.22577,
+    0.54167
+  ],
+  "wish_55_4_sun_lance": [
+    0.23597,
+    0.52206
+  ],
+  "wish_55_4_tonfa": [
+    0.24617,
+    0.69048
+  ],
+  "wish_55_4_totem": [
+    0.10332,
+    0.5163
+  ],
+  "wish_55_4_twin_blade": [
+    0.14413,
+    0.5241
+  ],
+  "wish_55_4_zanbato": [
+    0.14413,
+    0.51705
+  ],
+  "wish_55_5_anchor": [
+    0.21811,
+    0.5041
+  ],
+  "wish_55_5_auto_gun": [
+    0.12158,
+    0.76902,
+    0.3587
+  ],
+  "wish_55_5_battle_axe": [
+    0.15944,
+    0.4931
+  ],
+  "wish_55_5_bludgeon": [
+    0.16709,
+    0.52966
+  ],
+  "wish_55_5_bowgun": [
+    0.14409,
+    0.51389,
+    0.52222
+  ],
+  "wish_55_5_broomstick": [
+    0.16454,
+    0.54301
+  ],
+  "wish_55_5_cane": [
+    0.13903,
+    0.49405
+  ],
+  "wish_55_5_chakra_weapon": [
+    0.21811,
+    0.51829
+  ],
+  "wish_55_5_claw": [
+    0.23597,
+    0.5101
+  ],
+  "wish_55_5_court_blade": [
+    0.14413,
+    0.57042
+  ],
+  "wish_55_5_cross": [
+    0.21811,
+    0.5438
+  ],
+  "wish_55_5_dagger": [
+    0.1977,
+    0.51415
+  ],
+  "wish_55_5_flux_blade": [
+    0.14413,
+    0.51149
+  ],
+  "wish_55_5_gauntlet": [
+    0.34375,
+    0.52835
+  ],
+  "wish_55_5_halberd": [
+    0.26148,
+    0.46721
+  ],
+  "wish_55_5_hand_cannon": [
+    0.21811,
+    0.5,
+    0.5087
+  ],
+  "wish_55_5_harp_bow": [
+    0.50128,
+    0.82377
+  ],
+  "wish_55_5_heavy_bow": [
+    0.1875,
+    0.5155
+  ],
+  "wish_55_5_katana": [
+    0.14413,
+    0.5431
+  ],
+  "wish_55_5_knuckle": [
+    0.35403,
+    0.55707
+  ],
+  "wish_55_5_lattice_bow": [
+    0.50128,
+    0.4646
+  ],
+  "wish_55_5_lightsabre": [
+    0.11607,
+    0.50962
+  ],
+  "wish_55_5_long_lance": [
+    0.12628,
+    0.52679
+  ],
+  "wish_55_5_long_sabre": [
+    0.16709,
+    0.28947
+  ],
+  "wish_55_5_maul_blade": [
+    0.14413,
+    0.52976
+  ],
+  "wish_55_5_musket": [
+    0.3125,
+    0.67157,
+    0.65196
+  ],
+  "wish_55_5_pole": [
+    0.1773,
+    0.52222
+  ],
+  "wish_55_5_pulley_bow": [
+    0.48852,
+    0.65909
+  ],
+  "wish_55_5_rod": [
+    0.15434,
+    0.55851
+  ],
+  "wish_55_5_rosary": [
+    0.40588,
+    0.12075
+  ],
+  "wish_55_5_scythe": [
+    0.25638,
+    0.38265
+  ],
+  "wish_55_5_shade_lance": [
+    0.23597,
+    0.51887
+  ],
+  "wish_55_5_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "wish_55_5_spear": [
+    0.26913,
+    0.42241
+  ],
+  "wish_55_5_spirit_bow": [
+    0.50128,
+    0.72556
+  ],
+  "wish_55_5_sun_lance": [
+    0.23597,
+    0.57258
+  ],
+  "wish_55_5_tonfa": [
+    0.24617,
+    0.6934
+  ],
+  "wish_55_5_totem": [
+    0.10332,
+    0.51875
+  ],
+  "wish_55_5_twin_blade": [
+    0.14413,
+    0.51205
+  ],
+  "wish_55_6_battle_axe": [
+    0.15944,
+    0.50338
+  ],
+  "wish_55_6_bowgun": [
+    0.1448,
+    0.51966,
+    0.51966
+  ],
+  "wish_55_6_chakra_weapon": [
+    0.21811,
+    0.5241
+  ],
+  "wish_55_6_claw": [
+    0.23597,
+    0.44608
+  ],
+  "wish_55_6_gauntlet": [
+    0.34488,
+    0.52051
+  ],
+  "wish_55_6_halberd": [
+    0.26148,
+    0.50714
+  ],
+  "wish_55_6_hand_cannon": [
+    0.22066,
+    0.5,
+    0.524
+  ],
+  "wish_55_6_long_lance": [
+    0.12628,
+    0.5339
+  ],
+  "wish_55_6_musket": [
+    0.3125,
+    0.67157,
+    0.65196
+  ],
+  "wish_55_6_pole": [
+    0.1773,
+    0.52222
+  ],
+  "wish_55_6_spear": [
+    0.26658,
+    0.35606
+  ],
+  "wish_55_6_tonfa": [
+    0.24617,
+    0.68692
+  ],
+  "wish_55_6_twin_blade": [
+    0.14413,
+    0.53125
+  ],
+  "wish_60_1_anchor": [
+    0.21811,
+    0.52362
+  ],
+  "wish_60_1_auto_gun": [
+    0.12373,
+    0.76904,
+    0.29695
+  ],
+  "wish_60_1_battle_axe": [
+    0.15944,
+    0.51042
+  ],
+  "wish_60_1_bludgeon": [
+    0.16199,
+    0.55426
+  ],
+  "wish_60_1_bowgun": [
+    0.14158,
+    0.54142,
+    0.5355
+  ],
+  "wish_60_1_boxing_glove": [
+    0.33556,
+    0.56313
+  ],
+  "wish_60_1_broomstick": [
+    0.16454,
+    0.51531
+  ],
+  "wish_60_1_cane": [
+    0.14923,
+    0.55804
+  ],
+  "wish_60_1_chakra_weapon": [
+    0.21811,
+    0.53797
+  ],
+  "wish_60_1_claw": [
+    0.23342,
+    0.53738
+  ],
+  "wish_60_1_court_blade": [
+    0.14413,
+    0.49242
+  ],
+  "wish_60_1_cross": [
+    0.21046,
+    0.52963
+  ],
+  "wish_60_1_dagger": [
+    0.1977,
+    0.5202
+  ],
+  "wish_60_1_flux_blade": [
+    0.14413,
+    0.51075
+  ],
+  "wish_60_1_gauntlet": [
+    0.34704,
+    0.52806
+  ],
+  "wish_60_1_halberd": [
+    0.26148,
+    0.48592
+  ],
+  "wish_60_1_hand_cannon": [
+    0.21811,
+    0.51894,
+    0.5
+  ],
+  "wish_60_1_harp_bow": [
+    0.50383,
+    0.82673
+  ],
+  "wish_60_1_heavy_bow": [
+    0.18495,
+    0.53309
+  ],
+  "wish_60_1_katana": [
+    0.14413,
+    0.5339
+  ],
+  "wish_60_1_knuckle": [
+    0.35424,
+    0.51202
+  ],
+  "wish_60_1_lattice_bow": [
+    0.50128,
+    0.4916
+  ],
+  "wish_60_1_lightsabre": [
+    0.11607,
+    0.525
+  ],
+  "wish_60_1_long_lance": [
+    0.12883,
+    0.52586
+  ],
+  "wish_60_1_long_sabre": [
+    0.11352,
+    0.55263
+  ],
+  "wish_60_1_maul_blade": [
+    0.14413,
+    0.50641
+  ],
+  "wish_60_1_musket": [
+    0.31505,
+    0.60891,
+    0.63861
+  ],
+  "wish_60_1_pole": [
+    0.1773,
+    0.51961
+  ],
+  "wish_60_1_pulley_bow": [
+    0.50128,
+    0.87712
+  ],
+  "wish_60_1_revolver": [
+    0.09894,
+    0.7702,
+    0.5
+  ],
+  "wish_60_1_rod": [
+    0.15434,
+    0.58333
+  ],
+  "wish_60_1_rosary": [
+    0.40116,
+    0.12278
+  ],
+  "wish_60_1_scythe": [
+    0.25638,
+    0.39904
+  ],
+  "wish_60_1_shade_lance": [
+    0.23597,
+    0.53774
+  ],
+  "wish_60_1_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "wish_60_1_spear": [
+    0.26658,
+    0.4322
+  ],
+  "wish_60_1_spirit_bow": [
+    0.50128,
+    0.84951
+  ],
+  "wish_60_1_staff": [
+    0.22577,
+    0.56034
+  ],
+  "wish_60_1_sun_lance": [
+    0.23597,
+    0.52344
+  ],
+  "wish_60_1_tonfa": [
+    0.24617,
+    0.6886
+  ],
+  "wish_60_1_totem": [
+    0.10332,
+    0.51667
+  ],
+  "wish_60_1_twin_blade": [
+    0.14413,
+    0.48824
+  ],
+  "wish_60_1_zanbato": [
+    0.14413,
+    0.52151
+  ],
+  "wish_60_2_anchor": [
+    0.21811,
+    0.516
+  ],
+  "wish_60_2_auto_gun": [
+    0.14883,
+    0.76613,
+    0.34409
+  ],
+  "wish_60_2_battle_axe": [
+    0.15944,
+    0.51379
+  ],
+  "wish_60_2_bludgeon": [
+    0.16709,
+    0.5307
+  ],
+  "wish_60_2_bowgun": [
+    0.14158,
+    0.58117,
+    0.58117
+  ],
+  "wish_60_2_boxing_glove": [
+    0.33376,
+    0.54
+  ],
+  "wish_60_2_broomstick": [
+    0.16454,
+    0.54891
+  ],
+  "wish_60_2_cane": [
+    0.13903,
+    0.53804
+  ],
+  "wish_60_2_chakra_weapon": [
+    0.21811,
+    0.55063
+  ],
+  "wish_60_2_claw": [
+    0.23852,
+    0.44393
+  ],
+  "wish_60_2_court_blade": [
+    0.14413,
+    0.53676
+  ],
+  "wish_60_2_cross": [
+    0.22577,
+    0.54255
+  ],
+  "wish_60_2_dagger": [
+    0.1977,
+    0.52247
+  ],
+  "wish_60_2_flux_blade": [
+    0.14413,
+    0.5163
+  ],
+  "wish_60_2_gauntlet": [
+    0.34603,
+    0.51036
+  ],
+  "wish_60_2_halberd": [
+    0.27168,
+    0.51538
+  ],
+  "wish_60_2_hand_cannon": [
+    0.22066,
+    0.52119,
+    0.49576
+  ],
+  "wish_60_2_harp_bow": [
+    0.50128,
+    0.82231
+  ],
+  "wish_60_2_heavy_bow": [
+    0.18495,
+    0.51504
+  ],
+  "wish_60_2_katana": [
+    0.14413,
+    0.54464
+  ],
+  "wish_60_2_knuckle": [
+    0.35544,
+    0.54032
+  ],
+  "wish_60_2_lattice_bow": [
+    0.50128,
+    0.46875
+  ],
+  "wish_60_2_lightsabre": [
+    0.10587,
+    0.55882
+  ],
+  "wish_60_2_long_lance": [
+    0.12628,
+    0.53509
+  ],
+  "wish_60_2_long_sabre": [
+    0.11352,
+    0.54167
+  ],
+  "wish_60_2_maul_blade": [
+    0.14413,
+    0.53125
+  ],
+  "wish_60_2_musket": [
+    0.3125,
+    0.675,
+    0.65
+  ],
+  "wish_60_2_pole": [
+    0.1773,
+    0.50962
+  ],
+  "wish_60_2_pulley_bow": [
+    0.50128,
+    0.81364
+  ],
+  "wish_60_2_revolver": [
+    0.10858,
+    0.7702,
+    0.5101
+  ],
+  "wish_60_2_rod": [
+    0.15434,
+    0.57979
+  ],
+  "wish_60_2_rosary": [
+    0.40524,
+    0.11538
+  ],
+  "wish_60_2_scythe": [
+    0.25893,
+    0.39524
+  ],
+  "wish_60_2_shade_lance": [
+    0.23852,
+    0.50806
+  ],
+  "wish_60_2_short_sword": [
+    0.14413,
+    0.5
+  ],
+  "wish_60_2_spear": [
+    0.26658,
+    0.45238
+  ],
+  "wish_60_2_spirit_bow": [
+    0.50128,
+    0.74609
+  ],
+  "wish_60_2_staff": [
+    0.22577,
+    0.5
+  ],
+  "wish_60_2_sun_lance": [
+    0.23597,
+    0.51493
+  ],
+  "wish_60_2_tonfa": [
+    0.24617,
+    0.6875
+  ],
+  "wish_60_2_totem": [
+    0.10332,
+    0.53614
+  ],
+  "wish_60_2_twin_blade": [
+    0.14413,
+    0.53797
+  ],
+  "wish_60_2_zanbato": [
+    0.14413,
+    0.52062
+  ],
+  "wish_60_3_anchor": [
+    0.21811,
+    0.51172
+  ],
+  "wish_60_3_auto_gun": [
+    0.15677,
+    0.76905,
+    0.4119
+  ],
+  "wish_60_3_battle_axe": [
+    0.15944,
+    0.51379
+  ],
+  "wish_60_3_bludgeon": [
+    0.16709,
+    0.51172
+  ],
+  "wish_60_3_bowgun": [
+    0.14233,
+    0.52286,
+    0.52857
+  ],
+  "wish_60_3_boxing_glove": [
+    0.33377,
+    0.53728
+  ],
+  "wish_60_3_broomstick": [
+    0.16454,
+    0.55051
+  ],
+  "wish_60_3_cane": [
+    0.13903,
+    0.54505
+  ],
+  "wish_60_3_court_blade": [
+    0.14413,
+    0.55063
+  ],
+  "wish_60_3_cross": [
+    0.21811,
+    0.53597
+  ],
+  "wish_60_3_dagger": [
+    0.1977,
+    0.51316
+  ],
+  "wish_60_3_flux_blade": [
+    0.14413,
+    0.50625
+  ],
+  "wish_60_3_hand_cannon": [
+    0.21556,
+    0.51418,
+    0.52482
+  ],
+  "wish_60_3_harp_bow": [
+    0.54719,
+    0.83475
+  ],
+  "wish_60_3_heavy_bow": [
+    0.1875,
+    0.52256
+  ],
+  "wish_60_3_katana": [
+    0.14413,
+    0.54464
+  ],
+  "wish_60_3_knuckle": [
+    0.35403,
+    0.53495
+  ],
+  "wish_60_3_lattice_bow": [
+    0.50128,
+    0.47034
+  ],
+  "wish_60_3_lightsabre": [
+    0.11607,
+    0.51961
+  ],
+  "wish_60_3_long_sabre": [
+    0.15689,
+    0.32456
+  ],
+  "wish_60_3_maul_blade": [
+    0.14413,
+    0.52752
+  ],
+  "wish_60_3_musket": [
+    0.3125,
+    0.66822,
+    0.64019
+  ],
+  "wish_60_3_pole": [
+    0.1773,
+    0.5
+  ],
+  "wish_60_3_pulley_bow": [
+    0.48852,
+    0.86937
+  ],
+  "wish_60_3_revolver": [
+    0.10313,
+    0.77123,
+    0.54009
+  ],
+  "wish_60_3_rod": [
+    0.16709,
+    0.58547
+  ],
+  "wish_60_3_rosary": [
+    0.40524,
+    0.12706
+  ],
+  "wish_60_3_scythe": [
+    0.25638,
+    0.355
+  ],
+  "wish_60_3_shade_lance": [
+    0.23597,
+    0.5339
+  ],
+  "wish_60_3_short_sword": [
+    0.14413,
+    0.49405
+  ],
+  "wish_60_3_spear": [
+    0.26913,
+    0.47222
+  ],
+  "wish_60_3_spirit_bow": [
+    0.48597,
+    0.66791
+  ],
+  "wish_60_3_staff": [
+    0.22577,
+    0.53636
+  ],
+  "wish_60_3_sun_lance": [
+    0.23597,
+    0.5
+  ],
+  "wish_60_3_tonfa": [
+    0.24617,
+    0.69469
+  ],
+  "wish_60_3_totem": [
+    0.10332,
+    0.52841
+  ],
+  "wish_60_3_twin_blade": [
+    0.14158,
+    0.51923
+  ],
+  "wish_60_3_zanbato": [
+    0.14413,
+    0.51744
+  ],
+  "wish_65_1_anchor": [
+    0.21811,
+    0.5123
+  ],
+  "wish_65_1_auto_gun": [
+    0.1402,
+    0.7698,
+    0.32921
+  ],
+  "wish_65_1_battle_axe": [
+    0.15944,
+    0.52098
+  ],
+  "wish_65_1_bludgeon": [
+    0.16709,
+    0.52869
+  ],
+  "wish_65_1_bowgun": [
+    0.14158,
+    0.55743,
+    0.56081
+  ],
+  "wish_65_1_boxing_glove": [
+    0.33377,
+    0.51768
+  ],
+  "wish_65_1_broomstick": [
+    0.16454,
+    0.50543
+  ],
+  "wish_65_1_cane": [
+    0.13903,
+    0.6028
+  ],
+  "wish_65_1_chakra_weapon": [
+    0.21811,
+    0.50595
+  ],
+  "wish_65_1_claw": [
+    0.23597,
+    0.50917
+  ],
+  "wish_65_1_court_blade": [
+    0.14413,
+    0.52667
+  ],
+  "wish_65_1_cross": [
+    0.21811,
+    0.53546
+  ],
+  "wish_65_1_dagger": [
+    0.1977,
+    0.48824
+  ],
+  "wish_65_1_flux_blade": [
+    0.14413,
+    0.51235
+  ],
+  "wish_65_1_gauntlet": [
+    0.35382,
+    0.47906
+  ],
+  "wish_65_1_halberd": [
+    0.26148,
+    0.53077
+  ],
+  "wish_65_1_hand_cannon": [
+    0.22066,
+    0.48864,
+    0.5
+  ],
+  "wish_65_1_harp_bow": [
+    0.50128,
+    0.82377
+  ],
+  "wish_65_1_heavy_bow": [
+    0.18495,
+    0.51894
+  ],
+  "wish_65_1_katana": [
+    0.14413,
+    0.54032
+  ],
+  "wish_65_1_knuckle": [
+    0.35445,
+    0.49052
+  ],
+  "wish_65_1_lattice_bow": [
+    0.50128,
+    0.47034
+  ],
+  "wish_65_1_lightsabre": [
+    0.11607,
+    0.50862
+  ],
+  "wish_65_1_long_lance": [
+    0.12628,
+    0.53636
+  ],
+  "wish_65_1_long_sabre": [
+    0.11352,
+    0.50893
+  ],
+  "wish_65_1_maul_blade": [
+    0.14413,
+    0.49444
+  ],
+  "wish_65_1_musket": [
+    0.29209,
+    0.59314,
+    0.64216
+  ],
+  "wish_65_1_pole": [
+    0.1773,
+    0.5
+  ],
+  "wish_65_1_pulley_bow": [
+    0.44005,
+    0.86036
+  ],
+  "wish_65_1_revolver": [
+    0.1063,
+    0.7702,
+    0.50253
+  ],
+  "wish_65_1_rod": [
+    0.13903,
+    0.67822
+  ],
+  "wish_65_1_rosary": [
+    0.40962,
+    0.16111
+  ],
+  "wish_65_1_scythe": [
+    0.25638,
+    0.35784
+  ],
+  "wish_65_1_shade_lance": [
+    0.23597,
+    0.52586
+  ],
+  "wish_65_1_short_sword": [
+    0.14413,
+    0.51449
+  ],
+  "wish_65_1_spear": [
+    0.26658,
+    0.46226
+  ],
+  "wish_65_1_spirit_bow": [
+    0.50128,
+    0.70522
+  ],
+  "wish_65_1_staff": [
+    0.22577,
+    0.54615
+  ],
+  "wish_65_1_sun_lance": [
+    0.23597,
+    0.5
+  ],
+  "wish_65_1_tonfa": [
+    0.24617,
+    0.6875
+  ],
+  "wish_65_1_totem": [
+    0.10332,
+    0.50581
+  ],
+  "wish_65_1_twin_blade": [
+    0.14413,
+    0.48125
+  ],
+  "wish_65_1_zanbato": [
+    0.14413,
+    0.52299
+  ],
+  "wish_70_1_anchor": [
+    0.21811,
+    0.51923
+  ],
+  "wish_70_1_auto_gun": [
+    0.16221,
+    0.76835,
+    0.38761
+  ],
+  "wish_70_1_battle_axe": [
+    0.15944,
+    0.52069
+  ],
+  "wish_70_1_bludgeon": [
+    0.16709,
+    0.53876
+  ],
+  "wish_70_1_bowgun": [
+    0.14158,
+    0.52035,
+    0.52035
+  ],
+  "wish_70_1_boxing_glove": [
+    0.33562,
+    0.53483
+  ],
+  "wish_70_1_broomstick": [
+    0.16454,
+    0.51053
+  ],
+  "wish_70_1_cane": [
+    0.13903,
+    0.54688
+  ],
+  "wish_70_1_chakra_weapon": [
+    0.21811,
+    0.53704
+  ],
+  "wish_70_1_claw": [
+    0.23597,
+    0.5041
+  ],
+  "wish_70_1_court_blade": [
+    0.14413,
+    0.5
+  ],
+  "wish_70_1_cross": [
+    0.21811,
+    0.52536
+  ],
+  "wish_70_1_dagger": [
+    0.1977,
+    0.47248
+  ],
+  "wish_70_1_flux_blade": [
+    0.14413,
+    0.50521
+  ],
+  "wish_70_1_gauntlet": [
+    0.34603,
+    0.53349
+  ],
+  "wish_70_1_halberd": [
+    0.26148,
+    0.48246
+  ],
+  "wish_70_1_hand_cannon": [
+    0.21556,
+    0.54851,
+    0.55597
+  ],
+  "wish_70_1_harp_bow": [
+    0.50383,
+    0.80476
+  ],
+  "wish_70_1_heavy_bow": [
+    0.18495,
+    0.52878
+  ],
+  "wish_70_1_katana": [
+    0.13648,
+    0.58772
+  ],
+  "wish_70_1_knuckle": [
+    0.34549,
+    0.56573
+  ],
+  "wish_70_1_lattice_bow": [
+    0.50128,
+    0.2913
+  ],
+  "wish_70_1_lightsabre": [
+    0.11607,
+    0.50833
+  ],
+  "wish_70_1_long_lance": [
+    0.12628,
+    0.50714
+  ],
+  "wish_70_1_long_sabre": [
+    0.11352,
+    0.45968
+  ],
+  "wish_70_1_maul_blade": [
+    0.14413,
+    0.48824
+  ],
+  "wish_70_1_musket": [
+    0.3125,
+    0.68229,
+    0.65625
+  ],
+  "wish_70_1_pole": [
+    0.1773,
+    0.53636
+  ],
+  "wish_70_1_pulley_bow": [
+    0.50128,
+    0.87083
+  ],
+  "wish_70_1_revolver": [
+    0.09894,
+    0.76829,
+    0.52683
+  ],
+  "wish_70_1_rod": [
+    0.15434,
+    0.65929
+  ],
+  "wish_70_1_rosary": [
+    0.42153,
+    0.10068
+  ],
+  "wish_70_1_scythe": [
+    0.26148,
+    0.37264
+  ],
+  "wish_70_1_shade_lance": [
+    0.23597,
+    0.5
+  ],
+  "wish_70_1_short_sword": [
+    0.14413,
+    0.49306
+  ],
+  "wish_70_1_spear": [
+    0.26658,
+    0.41549
+  ],
+  "wish_70_1_spirit_bow": [
+    0.50128,
+    0.78241
+  ],
+  "wish_70_1_staff": [
+    0.22577,
+    0.56618
+  ],
+  "wish_70_1_sun_lance": [
+    0.23597,
+    0.53571
+  ],
+  "wish_70_1_tonfa": [
+    0.24617,
+    0.68812
+  ],
+  "wish_70_1_totem": [
+    0.10332,
+    0.55747
+  ],
+  "wish_70_1_twin_blade": [
+    0.14413,
+    0.53289
+  ],
+  "wish_70_1_zanbato": [
+    0.14413,
+    0.51667
+  ],
+  "wish_70_2_anchor": [
+    0.21811,
+    0.508
+  ],
+  "wish_70_2_auto_gun": [
+    0.12542,
+    0.77163,
+    0.40625
+  ],
+  "wish_70_2_battle_axe": [
+    0.15944,
+    0.4931
+  ],
+  "wish_70_2_bludgeon": [
+    0.16709,
+    0.53937
+  ],
+  "wish_70_2_bowgun": [
+    0.14409,
+    0.51966,
+    0.52528
+  ],
+  "wish_70_2_boxing_glove": [
+    0.33465,
+    0.51991
+  ],
+  "wish_70_2_broomstick": [
+    0.16454,
+    0.56542
+  ],
+  "wish_70_2_cane": [
+    0.13903,
+    0.5
+  ],
+  "wish_70_2_chakra_weapon": [
+    0.21811,
+    0.51875
+  ],
+  "wish_70_2_claw": [
+    0.23597,
+    0.49554
+  ],
+  "wish_70_2_court_blade": [
+    0.14413,
+    0.5411
+  ],
+  "wish_70_2_cross": [
+    0.21811,
+    0.51439
+  ],
+  "wish_70_2_dagger": [
+    0.1977,
+    0.515
+  ],
+  "wish_70_2_flux_blade": [
+    0.14413,
+    0.51705
+  ],
+  "wish_70_2_gauntlet": [
+    0.34488,
+    0.50541
+  ],
+  "wish_70_2_halberd": [
+    0.26148,
+    0.47414
+  ],
+  "wish_70_2_hand_cannon": [
+    0.21811,
+    0.516,
+    0.5
+  ],
+  "wish_70_2_harp_bow": [
+    0.50128,
+    0.80603
+  ],
+  "wish_70_2_heavy_bow": [
+    0.18495,
+    0.52049
+  ],
+  "wish_70_2_katana": [
+    0.14413,
+    0.5
+  ],
+  "wish_70_2_knuckle": [
+    0.3598,
+    0.54521
+  ],
+  "wish_70_2_lattice_bow": [
+    0.50128,
+    0.4646
+  ],
+  "wish_70_2_lightsabre": [
+    0.11607,
+    0.53896
+  ],
+  "wish_70_2_long_lance": [
+    0.12628,
+    0.50714
+  ],
+  "wish_70_2_long_sabre": [
+    0.11352,
+    0.43651
+  ],
+  "wish_70_2_maul_blade": [
+    0.14413,
+    0.49342
+  ],
+  "wish_70_2_musket": [
+    0.3125,
+    0.66832,
+    0.65347
+  ],
+  "wish_70_2_pole": [
+    0.1773,
+    0.52679
+  ],
+  "wish_70_2_pulley_bow": [
+    0.47832,
+    0.70721
+  ],
+  "wish_70_2_revolver": [
+    0.12876,
+    0.77111,
+    0.45111
+  ],
+  "wish_70_2_rod": [
+    0.15434,
+    0.56667
+  ],
+  "wish_70_2_rosary": [
+    0.40661,
+    0.12542
+  ],
+  "wish_70_2_scythe": [
+    0.25383,
+    0.38571
+  ],
+  "wish_70_2_shade_lance": [
+    0.23597,
+    0.52041
+  ],
+  "wish_70_2_short_sword": [
+    0.14158,
+    0.51299
+  ],
+  "wish_70_2_spear": [
+    0.26658,
+    0.40141
+  ],
+  "wish_70_2_spirit_bow": [
+    0.50128,
+    0.73828
+  ],
+  "wish_70_2_staff": [
+    0.22577,
+    0.53509
+  ],
+  "wish_70_2_sun_lance": [
+    0.23597,
+    0.525
+  ],
+  "wish_70_2_tonfa": [
+    0.24617,
+    0.69048
+  ],
+  "wish_70_2_totem": [
+    0.10332,
+    0.52299
+  ],
+  "wish_70_2_twin_blade": [
+    0.14413,
+    0.51923
+  ],
+  "wish_70_2_zanbato": [
+    0.14413,
+    0.50581
+  ],
+  "wish_75_1_anchor": [
+    0.21811,
+    0.5219
+  ],
+  "wish_75_1_auto_gun": [
+    0.12116,
+    0.76977,
+    0.3814
+  ],
+  "wish_75_1_battle_axe": [
+    0.15689,
+    0.51027
+  ],
+  "wish_75_1_bludgeon": [
+    0.16964,
+    0.55926
+  ],
+  "wish_75_1_bowgun": [
+    0.14668,
+    0.51863,
+    0.51863
+  ],
+  "wish_75_1_boxing_glove": [
+    0.33924,
+    0.54703
+  ],
+  "wish_75_1_broomstick": [
+    0.17474,
+    0.4837
+  ],
+  "wish_75_1_cane": [
+    0.13903,
+    0.64286
+  ],
+  "wish_75_1_chakra_weapon": [
+    0.22066,
+    0.52841
+  ],
+  "wish_75_1_claw": [
+    0.23597,
+    0.4604
+  ],
+  "wish_75_1_court_blade": [
+    0.14413,
+    0.51639
+  ],
+  "wish_75_1_cross": [
+    0.21811,
+    0.51786
+  ],
+  "wish_75_1_dagger": [
+    0.1977,
+    0.52717
+  ],
+  "wish_75_1_flux_blade": [
+    0.14413,
+    0.50694
+  ],
+  "wish_75_1_gauntlet": [
+    0.34477,
+    0.49764
+  ],
+  "wish_75_1_halberd": [
+    0.26148,
+    0.49167
+  ],
+  "wish_75_1_hand_cannon": [
+    0.21556,
+    0.50385,
+    0.50769
+  ],
+  "wish_75_1_harp_bow": [
+    0.50383,
+    0.82547
+  ],
+  "wish_75_1_heavy_bow": [
+    0.1875,
+    0.51103
+  ],
+  "wish_75_1_katana": [
+    0.12883,
+    0.56818
+  ],
+  "wish_75_1_knuckle": [
+    0.35642,
+    0.54439
+  ],
+  "wish_75_1_lattice_bow": [
+    0.50128,
+    0.48261
+  ],
+  "wish_75_1_lightsabre": [
+    0.11607,
+    0.52469
+  ],
+  "wish_75_1_long_lance": [
+    0.12628,
+    0.49242
+  ],
+  "wish_75_1_long_sabre": [
+    0.11352,
+    0.45238
+  ],
+  "wish_75_1_maul_blade": [
+    0.14413,
+    0.48824
+  ],
+  "wish_75_1_musket": [
+    0.3125,
+    0.63776,
+    0.61224
+  ],
+  "wish_75_1_pole": [
+    0.1773,
+    0.5566
+  ],
+  "wish_75_1_pulley_bow": [
+    0.50128,
+    0.87815
+  ],
+  "wish_75_1_revolver": [
+    0.09868,
+    0.76716,
+    0.51961
+  ],
+  "wish_75_1_rod": [
+    0.15434,
+    0.65504
+  ],
+  "wish_75_1_rosary": [
+    0.406,
+    0.12731
+  ],
+  "wish_75_1_scythe": [
+    0.25638,
+    0.355
+  ],
+  "wish_75_1_shade_lance": [
+    0.23597,
+    0.50926
+  ],
+  "wish_75_1_short_sword": [
+    0.16199,
+    0.5099
+  ],
+  "wish_75_1_spear": [
+    0.26658,
+    0.40769
+  ],
+  "wish_75_1_spirit_bow": [
+    0.50128,
+    0.82547
+  ],
+  "wish_75_1_staff": [
+    0.22321,
+    0.53509
+  ],
+  "wish_75_1_sun_lance": [
+    0.23597,
+    0.50833
+  ],
+  "wish_75_1_tonfa": [
+    0.24617,
+    0.68981
+  ],
+  "wish_75_1_totem": [
+    0.10332,
+    0.53704
+  ],
+  "wish_75_1_twin_blade": [
+    0.14413,
+    0.47794
+  ],
+  "wish_75_1_zanbato": [
+    0.14413,
+    0.51053
+  ],
+  "wish_75_2_anchor": [
+    0.21811,
+    0.50826
+  ],
+  "wish_75_2_auto_gun": [
+    0.15574,
+    0.76866,
+    0.3806
+  ],
+  "wish_75_2_battle_axe": [
+    0.15944,
+    0.50342
+  ],
+  "wish_75_2_bludgeon": [
+    0.16454,
+    0.54202
+  ],
+  "wish_75_2_bowgun": [
+    0.14198,
+    0.52286,
+    0.53429
+  ],
+  "wish_75_2_boxing_glove": [
+    0.33549,
+    0.52477
+  ],
+  "wish_75_2_broomstick": [
+    0.16454,
+    0.5495
+  ],
+  "wish_75_2_cane": [
+    0.13903,
+    0.53371
+  ],
+  "wish_75_2_chakra_weapon": [
+    0.21811,
+    0.55488
+  ],
+  "wish_75_2_claw": [
+    0.23597,
+    0.45339
+  ],
+  "wish_75_2_court_blade": [
+    0.14413,
+    0.51974
+  ],
+  "wish_75_2_cross": [
+    0.21811,
+    0.51087
+  ],
+  "wish_75_2_dagger": [
+    0.1926,
+    0.47143
+  ],
+  "wish_75_2_flux_blade": [
+    0.14413,
+    0.53378
+  ],
+  "wish_75_2_gauntlet": [
+    0.34691,
+    0.51276
+  ],
+  "wish_75_2_halberd": [
+    0.26148,
+    0.47321
+  ],
+  "wish_75_2_hand_cannon": [
+    0.21811,
+    0.51418,
+    0.50709
+  ],
+  "wish_75_2_harp_bow": [
+    0.50128,
+    0.7906
+  ],
+  "wish_75_2_heavy_bow": [
+    0.18495,
+    0.52049
+  ],
+  "wish_75_2_katana": [
+    0.13903,
+    0.51587
+  ],
+  "wish_75_2_knuckle": [
+    0.35403,
+    0.54865
+  ],
+  "wish_75_2_lattice_bow": [
+    0.50128,
+    0.4646
+  ],
+  "wish_75_2_lightsabre": [
+    0.11607,
+    0.5
+  ],
+  "wish_75_2_long_lance": [
+    0.12628,
+    0.49242
+  ],
+  "wish_75_2_long_sabre": [
+    0.10332,
+    0.45082
+  ],
+  "wish_75_2_maul_blade": [
+    0.14413,
+    0.53977
+  ],
+  "wish_75_2_musket": [
+    0.3125,
+    0.67822,
+    0.64851
+  ],
+  "wish_75_2_pole": [
+    0.1773,
+    0.53774
+  ],
+  "wish_75_2_pulley_bow": [
+    0.47832,
+    0.82432
+  ],
+  "wish_75_2_revolver": [
+    0.14548,
+    0.77237,
+    0.51556
+  ],
+  "wish_75_2_rod": [
+    0.15434,
+    0.52551
+  ],
+  "wish_75_2_rosary": [
+    0.40514,
+    0.12126
+  ],
+  "wish_75_2_scythe": [
+    0.25638,
+    0.35437
+  ],
+  "wish_75_2_shade_lance": [
+    0.23852,
+    0.53636
+  ],
+  "wish_75_2_short_sword": [
+    0.14413,
+    0.50521
+  ],
+  "wish_75_2_spear": [
+    0.24107,
+    0.39844
+  ],
+  "wish_75_2_spirit_bow": [
+    0.50128,
+    0.74806
+  ],
+  "wish_75_2_staff": [
+    0.22577,
+    0.5431
+  ],
+  "wish_75_2_sun_lance": [
+    0.23597,
+    0.51639
+  ],
+  "wish_75_2_tonfa": [
+    0.24617,
+    0.69469
+  ],
+  "wish_75_2_totem": [
+    0.10332,
+    0.51705
+  ],
+  "wish_75_2_twin_blade": [
+    0.14413,
+    0.52667
+  ],
+  "wish_75_2_zanbato": [
+    0.14413,
+    0.5
+  ],
+  "wish_75_3_anchor": [
+    0.21811,
+    0.5084
+  ],
+  "wish_75_3_auto_gun": [
+    0.14262,
+    0.76633,
+    0.37688
+  ],
+  "wish_75_3_battle_axe": [
+    0.15944,
+    0.5
+  ],
+  "wish_75_3_bludgeon": [
+    0.16709,
+    0.55328
+  ],
+  "wish_75_3_bowgun": [
+    0.14268,
+    0.52286,
+    0.54286
+  ],
+  "wish_75_3_boxing_glove": [
+    0.33465,
+    0.53524
+  ],
+  "wish_75_3_broomstick": [
+    0.16454,
+    0.54327
+  ],
+  "wish_75_3_cane": [
+    0.13903,
+    0.5101
+  ],
+  "wish_75_3_chakra_weapon": [
+    0.21811,
+    0.51235
+  ],
+  "wish_75_3_claw": [
+    0.23597,
+    0.50481
+  ],
+  "wish_75_3_court_blade": [
+    0.14413,
+    0.52985
+  ],
+  "wish_75_3_cross": [
+    0.21811,
+    0.51504
+  ],
+  "wish_75_3_dagger": [
+    0.1977,
+    0.50521
+  ],
+  "wish_75_3_flux_blade": [
+    0.14413,
+    0.54605
+  ],
+  "wish_75_3_gauntlet": [
+    0.34704,
+    0.50258
+  ],
+  "wish_75_3_halberd": [
+    0.26148,
+    0.48246
+  ],
+  "wish_75_3_hand_cannon": [
+    0.21811,
+    0.524,
+    0.496
+  ],
+  "wish_75_3_harp_bow": [
+    0.50128,
+    0.80252
+  ],
+  "wish_75_3_heavy_bow": [
+    0.18495,
+    0.51681
+  ],
+  "wish_75_3_katana": [
+    0.14413,
+    0.57
+  ],
+  "wish_75_3_knuckle": [
+    0.35666,
+    0.5462
+  ],
+  "wish_75_3_lattice_bow": [
+    0.50128,
+    0.4693
+  ],
+  "wish_75_3_lightsabre": [
+    0.11607,
+    0.50595
+  ],
+  "wish_75_3_long_lance": [
+    0.12628,
+    0.51538
+  ],
+  "wish_75_3_long_sabre": [
+    0.11352,
+    0.46721
+  ],
+  "wish_75_3_maul_blade": [
+    0.14413,
+    0.53614
+  ],
+  "wish_75_3_musket": [
+    0.31505,
+    0.66832,
+    0.64851
+  ],
+  "wish_75_3_pole": [
+    0.1773,
+    0.5566
+  ],
+  "wish_75_3_pulley_bow": [
+    0.48852,
+    0.65909
+  ],
+  "wish_75_3_revolver": [
+    0.14404,
+    0.77137,
+    0.47222
+  ],
+  "wish_75_3_rod": [
+    0.15434,
+    0.54396
+  ],
+  "wish_75_3_rosary": [
+    0.40354,
+    0.135
+  ],
+  "wish_75_3_scythe": [
+    0.25638,
+    0.4009
+  ],
+  "wish_75_3_shade_lance": [
+    0.23597,
+    0.5625
+  ],
+  "wish_75_3_short_sword": [
+    0.14413,
+    0.4863
+  ],
+  "wish_75_3_spear": [
+    0.26658,
+    0.3806
+  ],
+  "wish_75_3_spirit_bow": [
+    0.50128,
+    0.75203
+  ],
+  "wish_75_3_staff": [
+    0.21556,
+    0.5339
+  ],
+  "wish_75_3_sun_lance": [
+    0.23597,
+    0.52419
+  ],
+  "wish_75_3_tonfa": [
+    0.24617,
+    0.69266
+  ],
+  "wish_75_3_totem": [
+    0.10332,
+    0.52841
+  ],
+  "wish_75_3_twin_blade": [
+    0.14158,
+    0.51333
+  ],
+  "wish_75_3_zanbato": [
+    0.14413,
+    0.5099
+  ],
+  "wish_80_1_anchor": [
+    0.21811,
+    0.52256
+  ],
+  "wish_80_1_auto_gun": [
+    0.13591,
+    0.77094,
+    0.33251
+  ],
+  "wish_80_1_battle_axe": [
+    0.15944,
+    0.52516
+  ],
+  "wish_80_1_bludgeon": [
+    0.17219,
+    0.53462
+  ],
+  "wish_80_1_bowgun": [
+    0.14413,
+    0.51582,
+    0.50949
+  ],
+  "wish_80_1_boxing_glove": [
+    0.33378,
+    0.5199
+  ],
+  "wish_80_1_broomstick": [
+    0.16454,
+    0.60556
+  ],
+  "wish_80_1_cane": [
+    0.13903,
+    0.61304
+  ],
+  "wish_80_1_chakra_weapon": [
+    0.21811,
+    0.5163
+  ],
+  "wish_80_1_claw": [
+    0.23342,
+    0.5099
+  ],
+  "wish_80_1_court_blade": [
+    0.14413,
+    0.46212
+  ],
+  "wish_80_1_cross": [
+    0.21811,
+    0.53819
+  ],
+  "wish_80_1_dagger": [
+    0.1977,
+    0.545
+  ],
+  "wish_80_1_flux_blade": [
+    0.14413,
+    0.49286
+  ],
+  "wish_80_1_gauntlet": [
+    0.36379,
+    0.44952
+  ],
+  "wish_80_1_halberd": [
+    0.26148,
+    0.46491
+  ],
+  "wish_80_1_hand_cannon": [
+    0.21811,
+    0.50379,
+    0.5
+  ],
+  "wish_80_1_harp_bow": [
+    0.50383,
+    0.78241
+  ],
+  "wish_80_1_heavy_bow": [
+    0.18495,
+    0.54044
+  ],
+  "wish_80_1_knuckle": [
+    0.34075,
+    0.56926
+  ],
+  "wish_80_1_lattice_bow": [
+    0.50128,
+    0.64344
+  ],
+  "wish_80_1_lightsabre": [
+    0.11607,
+    0.52532
+  ],
+  "wish_80_1_long_lance": [
+    0.12628,
+    0.5
+  ],
+  "wish_80_1_long_sabre": [
+    0.11352,
+    0.46721
+  ],
+  "wish_80_1_maul_blade": [
+    0.14413,
+    0.5
+  ],
+  "wish_80_1_musket": [
+    0.30995,
+    0.60101,
+    0.65152
+  ],
+  "wish_80_1_pole": [
+    0.1773,
+    0.53922
+  ],
+  "wish_80_1_pulley_bow": [
+    0.50128,
+    0.87083
+  ],
+  "wish_80_1_revolver": [
+    0.11126,
+    0.77163,
+    0.53125
+  ],
+  "wish_80_1_rod": [
+    0.15434,
+    0.6713
+  ],
+  "wish_80_1_rosary": [
+    0.40414,
+    0.11879
+  ],
+  "wish_80_1_scythe": [
+    0.25638,
+    0.39908
+  ],
+  "wish_80_1_shade_lance": [
+    0.23597,
+    0.5
+  ],
+  "wish_80_1_short_sword": [
+    0.14923,
+    0.53788
+  ],
+  "wish_80_1_spear": [
+    0.26658,
+    0.3629
+  ],
+  "wish_80_1_spirit_bow": [
+    0.50893,
+    0.77731
+  ],
+  "wish_80_1_staff": [
+    0.22577,
+    0.5463
+  ],
+  "wish_80_1_sun_lance": [
+    0.23597,
+    0.51639
+  ],
+  "wish_80_1_tonfa": [
+    0.24617,
+    0.69068
+  ],
+  "wish_80_1_totem": [
+    0.10077,
+    0.52247
+  ],
+  "wish_80_1_twin_blade": [
+    0.14413,
+    0.50625
+  ],
+  "wish_80_1_zanbato": [
+    0.14413,
+    0.5099
+  ],
+  "wish_80_2_anchor": [
+    0.21811,
+    0.5041
+  ],
+  "wish_80_2_auto_gun": [
+    0.12963,
+    0.7698,
+    0.36634
+  ],
+  "wish_80_2_battle_axe": [
+    0.15944,
+    0.48639
+  ],
+  "wish_80_2_bludgeon": [
+    0.16454,
+    0.516
+  ],
+  "wish_80_2_bowgun": [
+    0.14233,
+    0.51437,
+    0.53736
+  ],
+  "wish_80_2_boxing_glove": [
+    0.33466,
+    0.53057
+  ],
+  "wish_80_2_broomstick": [
+    0.16454,
+    0.5303
+  ],
+  "wish_80_2_cane": [
+    0.13903,
+    0.48333
+  ],
+  "wish_80_2_chakra_weapon": [
+    0.21811,
+    0.5266
+  ],
+  "wish_80_2_claw": [
+    0.23597,
+    0.54688
+  ],
+  "wish_80_2_court_blade": [
+    0.14413,
+    0.55147
+  ],
+  "wish_80_2_cross": [
+    0.21811,
+    0.52612
+  ],
+  "wish_80_2_dagger": [
+    0.1977,
+    0.52804
+  ],
+  "wish_80_2_flux_blade": [
+    0.14413,
+    0.5
+  ],
+  "wish_80_2_gauntlet": [
+    0.35033,
+    0.49487
+  ],
+  "wish_80_2_halberd": [
+    0.26403,
+    0.52143
+  ],
+  "wish_80_2_hand_cannon": [
+    0.22066,
+    0.50813,
+    0.52439
+  ],
+  "wish_80_2_harp_bow": [
+    0.50128,
+    0.80088
+  ],
+  "wish_80_2_heavy_bow": [
+    0.18495,
+    0.53814
+  ],
+  "wish_80_2_knuckle": [
+    0.35424,
+    0.53495
+  ],
+  "wish_80_2_lattice_bow": [
+    0.50128,
+    0.46875
+  ],
+  "wish_80_2_long_lance": [
+    0.12628,
+    0.51587
+  ],
+  "wish_80_2_long_sabre": [
+    0.11352,
+    0.46721
+  ],
+  "wish_80_2_maul_blade": [
+    0.14413,
+    0.51176
+  ],
+  "wish_80_2_musket": [
+    0.3125,
+    0.67822,
+    0.64851
+  ],
+  "wish_80_2_pole": [
+    0.1773,
+    0.54808
+  ],
+  "wish_80_2_pulley_bow": [
+    0.49362,
+    0.82273
+  ],
+  "wish_80_2_revolver": [
+    0.109,
+    0.77163,
+    0.40144
+  ],
+  "wish_80_2_rod": [
+    0.15434,
+    0.57813
+  ],
+  "wish_80_2_rosary": [
+    0.40354,
+    0.11538
+  ],
+  "wish_80_2_scythe": [
+    0.25638,
+    0.40265
+  ],
+  "wish_80_2_shade_lance": [
+    0.23597,
+    0.54032
+  ],
+  "wish_80_2_short_sword": [
+    0.14668,
+    0.50625
+  ],
+  "wish_80_2_spear": [
+    0.26658,
+    0.42958
+  ],
+  "wish_80_2_spirit_bow": [
+    0.50128,
+    0.69512
+  ],
+  "wish_80_2_staff": [
+    0.22577,
+    0.53774
+  ],
+  "wish_80_2_sun_lance": [
+    0.23597,
+    0.50806
+  ],
+  "wish_80_2_tonfa": [
+    0.24617,
+    0.68919
+  ],
+  "wish_80_2_totem": [
+    0.10332,
+    0.51744
+  ],
+  "wish_80_2_twin_blade": [
+    0.14413,
+    0.53289
+  ],
+  "wish_80_2_zanbato": [
+    0.14413,
+    0.50971
+  ],
+  "wish_85_1_anchor": [
+    0.21811,
+    0.51136
+  ],
+  "wish_85_1_auto_gun": [
+    0.13682,
+    0.76869,
+    0.35981
+  ],
+  "wish_85_1_battle_axe": [
+    0.15944,
+    0.52614
+  ],
+  "wish_85_1_bludgeon": [
+    0.16709,
+    0.54508
+  ],
+  "wish_85_1_bowgun": [
+    0.14158,
+    0.51863,
+    0.53727
+  ],
+  "wish_85_1_boxing_glove": [
+    0.33564,
+    0.53316
+  ],
+  "wish_85_1_broomstick": [
+    0.16454,
+    0.525
+  ],
+  "wish_85_1_cane": [
+    0.13393,
+    0.59565
+  ],
+  "wish_85_1_chakra_weapon": [
+    0.21811,
+    0.51923
+  ],
+  "wish_85_1_claw": [
+    0.24362,
+    0.52358
+  ],
+  "wish_85_1_court_blade": [
+    0.14413,
+    0.42949
+  ],
+  "wish_85_1_cross": [
+    0.21811,
+    0.52098
+  ],
+  "wish_85_1_dagger": [
+    0.1977,
+    0.475
+  ],
+  "wish_85_1_flux_blade": [
+    0.14413,
+    0.51408
+  ],
+  "wish_85_1_gauntlet": [
+    0.34615,
+    0.5
+  ],
+  "wish_85_1_halberd": [
+    0.26148,
+    0.50694
+  ],
+  "wish_85_1_hand_cannon": [
+    0.21556,
+    0.49621,
+    0.49621
+  ],
+  "wish_85_1_harp_bow": [
+    0.50893,
+    0.85514
+  ],
+  "wish_85_1_heavy_bow": [
+    0.18495,
+    0.5146
+  ],
+  "wish_85_1_katana": [
+    0.14413,
+    0.53636
+  ],
+  "wish_85_1_knuckle": [
+    0.35788,
+    0.54918
+  ],
+  "wish_85_1_lattice_bow": [
+    0.50128,
+    0.44118
+  ],
+  "wish_85_1_lightsabre": [
+    0.11607,
+    0.5
+  ],
+  "wish_85_1_long_lance": [
+    0.12628,
+    0.51587
+  ],
+  "wish_85_1_long_sabre": [
+    0.11352,
+    0.47414
+  ],
+  "wish_85_1_maul_blade": [
+    0.14413,
+    0.51149
+  ],
+  "wish_85_1_musket": [
+    0.3125,
+    0.62871,
+    0.63861
+  ],
+  "wish_85_1_pole": [
+    0.1773,
+    0.55208
+  ],
+  "wish_85_1_pulley_bow": [
+    0.50128,
+    0.86975
+  ],
+  "wish_85_1_revolver": [
+    0.12331,
+    0.77004,
+    0.46835
+  ],
+  "wish_85_1_rod": [
+    0.11607,
+    0.62273
+  ],
+  "wish_85_1_rosary": [
+    0.40734,
+    0.15246
+  ],
+  "wish_85_1_scythe": [
+    0.25638,
+    0.39908
+  ],
+  "wish_85_1_shade_lance": [
+    0.23597,
+    0.52885
+  ],
+  "wish_85_1_short_sword": [
+    0.14413,
+    0.52899
+  ],
+  "wish_85_1_spear": [
+    0.26658,
+    0.41304
+  ],
+  "wish_85_1_spirit_bow": [
+    0.50128,
+    0.76549
+  ],
+  "wish_85_1_staff": [
+    0.22577,
+    0.56731
+  ],
+  "wish_85_1_sun_lance": [
+    0.23597,
+    0.51695
+  ],
+  "wish_85_1_tonfa": [
+    0.24617,
+    0.68636
+  ],
+  "wish_85_1_totem": [
+    0.10332,
+    0.51829
+  ],
+  "wish_85_1_twin_blade": [
+    0.14413,
+    0.46875
+  ],
+  "wish_85_1_zanbato": [
+    0.14413,
+    0.51415
+  ],
+  "wish_85_2_anchor": [
+    0.21811,
+    0.50391
+  ],
+  "wish_85_2_auto_gun": [
+    0.17869,
+    0.76872,
+    0.38767
+  ],
+  "wish_85_2_battle_axe": [
+    0.15944,
+    0.49355
+  ],
+  "wish_85_2_bludgeon": [
+    0.16709,
+    0.56048
+  ],
+  "wish_85_2_bowgun": [
+    0.14158,
+    0.54908,
+    0.55215
+  ],
+  "wish_85_2_boxing_glove": [
+    0.33641,
+    0.51263
+  ],
+  "wish_85_2_broomstick": [
+    0.16454,
+    0.54412
+  ],
+  "wish_85_2_cane": [
+    0.14158,
+    0.58962
+  ],
+  "wish_85_2_chakra_weapon": [
+    0.21811,
+    0.52907
+  ],
+  "wish_85_2_claw": [
+    0.23597,
+    0.4949
+  ],
+  "wish_85_2_court_blade": [
+    0.14413,
+    0.49194
+  ],
+  "wish_85_2_cross": [
+    0.21811,
+    0.50709
+  ],
+  "wish_85_2_dagger": [
+    0.1977,
+    0.5
+  ],
+  "wish_85_2_flux_blade": [
+    0.14413,
+    0.50735
+  ],
+  "wish_85_2_gauntlet": [
+    0.34691,
+    0.4558
+  ],
+  "wish_85_2_halberd": [
+    0.26148,
+    0.45536
+  ],
+  "wish_85_2_hand_cannon": [
+    0.23597,
+    0.55515,
+    0.55882
+  ],
+  "wish_85_2_harp_bow": [
+    0.50383,
+    0.8211
+  ],
+  "wish_85_2_heavy_bow": [
+    0.1824,
+    0.52612
+  ],
+  "wish_85_2_katana": [
+    0.14413,
+    0.57843
+  ],
+  "wish_85_2_knuckle": [
+    0.35445,
+    0.5462
+  ],
+  "wish_85_2_lattice_bow": [
+    0.50128,
+    0.47807
+  ],
+  "wish_85_2_lightsabre": [
+    0.12117,
+    0.53472
+  ],
+  "wish_85_2_long_lance": [
+    0.12628,
+    0.52419
+  ],
+  "wish_85_2_long_sabre": [
+    0.11352,
+    0.47414
+  ],
+  "wish_85_2_maul_blade": [
+    0.14413,
+    0.51786
+  ],
+  "wish_85_2_musket": [
+    0.3125,
+    0.66162,
+    0.66667
+  ],
+  "wish_85_2_pole": [
+    0.1773,
+    0.60185
+  ],
+  "wish_85_2_pulley_bow": [
+    0.50128,
+    0.87712
+  ],
+  "wish_85_2_revolver": [
+    0.10445,
+    0.76802,
+    0.42793
+  ],
+  "wish_85_2_rod": [
+    0.14668,
+    0.60101
+  ],
+  "wish_85_2_rosary": [
+    0.40354,
+    0.13037
+  ],
+  "wish_85_2_scythe": [
+    0.25638,
+    0.39352
+  ],
+  "wish_85_2_shade_lance": [
+    0.23597,
+    0.53922
+  ],
+  "wish_85_2_short_sword": [
+    0.14413,
+    0.52206
+  ],
+  "wish_85_2_spear": [
+    0.26658,
+    0.39231
+  ],
+  "wish_85_2_spirit_bow": [
+    0.50128,
+    0.84579
+  ],
+  "wish_85_2_staff": [
+    0.22577,
+    0.58333
+  ],
+  "wish_85_2_sun_lance": [
+    0.23597,
+    0.525
+  ],
+  "wish_85_2_tonfa": [
+    0.24617,
+    0.69512
+  ],
+  "wish_85_2_totem": [
+    0.10332,
+    0.52353
+  ],
+  "wish_85_2_twin_blade": [
+    0.14413,
+    0.54819
+  ],
+  "wish_85_2_zanbato": [
+    0.14413,
+    0.50455
+  ],
+  "wish_85_3_anchor": [
+    0.22066,
+    0.5123
+  ],
+  "wish_85_3_auto_gun": [
+    0.11395,
+    0.76716,
+    0.375
+  ],
+  "wish_85_3_battle_axe": [
+    0.15944,
+    0.49662
+  ],
+  "wish_85_3_bludgeon": [
+    0.16709,
+    0.53361
+  ],
+  "wish_85_3_bowgun": [
+    0.14198,
+    0.52825,
+    0.5226
+  ],
+  "wish_85_3_boxing_glove": [
+    0.33465,
+    0.50758
+  ],
+  "wish_85_3_broomstick": [
+    0.16454,
+    0.52404
+  ],
+  "wish_85_3_cane": [
+    0.13903,
+    0.45213
+  ],
+  "wish_85_3_chakra_weapon": [
+    0.21811,
+    0.55495
+  ],
+  "wish_85_3_claw": [
+    0.23597,
+    0.505
+  ],
+  "wish_85_3_court_blade": [
+    0.14413,
+    0.53279
+  ],
+  "wish_85_3_cross": [
+    0.21811,
+    0.53358
+  ],
+  "wish_85_3_dagger": [
+    0.20026,
+    0.55909
+  ],
+  "wish_85_3_flux_blade": [
+    0.14413,
+    0.52143
+  ],
+  "wish_85_3_gauntlet": [
+    0.34732,
+    0.50535
+  ],
+  "wish_85_3_halberd": [
+    0.26148,
+    0.46226
+  ],
+  "wish_85_3_hand_cannon": [
+    0.21811,
+    0.53409,
+    0.51136
+  ],
+  "wish_85_3_harp_bow": [
+    0.50383,
+    0.83028
+  ],
+  "wish_85_3_heavy_bow": [
+    0.18495,
+    0.5375
+  ],
+  "wish_85_3_katana": [
+    0.14413,
+    0.60185
+  ],
+  "wish_85_3_knuckle": [
+    0.35544,
+    0.54324
+  ],
+  "wish_85_3_lattice_bow": [
+    0.50128,
+    0.46396
+  ],
+  "wish_85_3_lightsabre": [
+    0.11607,
+    0.54861
+  ],
+  "wish_85_3_long_lance": [
+    0.12628,
+    0.525
+  ],
+  "wish_85_3_long_sabre": [
+    0.11352,
+    0.44915
+  ],
+  "wish_85_3_maul_blade": [
+    0.14413,
+    0.5241
+  ],
+  "wish_85_3_musket": [
+    0.3125,
+    0.675,
+    0.65
+  ],
+  "wish_85_3_pole": [
+    0.1773,
+    0.57
+  ],
+  "wish_85_3_pulley_bow": [
+    0.50128,
+    0.85909
+  ],
+  "wish_85_3_revolver": [
+    0.14784,
+    0.77066,
+    0.49174
+  ],
+  "wish_85_3_rod": [
+    0.15434,
+    0.58081
+  ],
+  "wish_85_3_rosary": [
+    0.40347,
+    0.12248
+  ],
+  "wish_85_3_scythe": [
+    0.25638,
+    0.43162
+  ],
+  "wish_85_3_shade_lance": [
+    0.23597,
+    0.51961
+  ],
+  "wish_85_3_short_sword": [
+    0.14413,
+    0.5411
+  ],
+  "wish_85_3_spear": [
+    0.26658,
+    0.35714
+  ],
+  "wish_85_3_spirit_bow": [
+    0.50383,
+    0.71008
+  ],
+  "wish_85_3_staff": [
+    0.22577,
+    0.55882
+  ],
+  "wish_85_3_sun_lance": [
+    0.23597,
+    0.51587
+  ],
+  "wish_85_3_tonfa": [
+    0.24617,
+    0.68692
+  ],
+  "wish_85_3_totem": [
+    0.10332,
+    0.5407
+  ],
+  "wish_85_3_twin_blade": [
+    0.14413,
+    0.52532
+  ],
+  "wish_85_3_zanbato": [
+    0.14413,
+    0.51415
+  ],
+  "wish_85_4_anchor": [
+    0.21811,
+    0.51136
+  ],
+  "wish_85_4_auto_gun": [
+    0.16941,
+    0.77045,
+    0.42045
+  ],
+  "wish_85_4_battle_axe": [
+    0.15944,
+    0.5
+  ],
+  "wish_85_4_bludgeon": [
+    0.16709,
+    0.5365
+  ],
+  "wish_85_4_bowgun": [
+    0.14444,
+    0.52793,
+    0.53073
+  ],
+  "wish_85_4_boxing_glove": [
+    0.33377,
+    0.52183
+  ],
+  "wish_85_4_broomstick": [
+    0.16454,
+    0.52451
+  ],
+  "wish_85_4_cane": [
+    0.13903,
+    0.52752
+  ],
+  "wish_85_4_chakra_weapon": [
+    0.23597,
+    0.51471
+  ],
+  "wish_85_4_claw": [
+    0.23597,
+    0.5
+  ],
+  "wish_85_4_court_blade": [
+    0.14413,
+    0.53378
+  ],
+  "wish_85_4_cross": [
+    0.21811,
+    0.52574
+  ],
+  "wish_85_4_dagger": [
+    0.1977,
+    0.5123
+  ],
+  "wish_85_4_flux_blade": [
+    0.14413,
+    0.50714
+  ],
+  "wish_85_4_gauntlet": [
+    0.3459,
+    0.50765
+  ],
+  "wish_85_4_halberd": [
+    0.26148,
+    0.49107
+  ],
+  "wish_85_4_hand_cannon": [
+    0.21811,
+    0.50391,
+    0.5
+  ],
+  "wish_85_4_harp_bow": [
+    0.51658,
+    0.68584
+  ],
+  "wish_85_4_heavy_bow": [
+    0.18495,
+    0.5375
+  ],
+  "wish_85_4_katana": [
+    0.14413,
+    0.51695
+  ],
+  "wish_85_4_knuckle": [
+    0.35642,
+    0.5467
+  ],
+  "wish_85_4_lattice_bow": [
+    0.50128,
+    0.46396
+  ],
+  "wish_85_4_long_lance": [
+    0.12628,
+    0.54032
+  ],
+  "wish_85_4_long_sabre": [
+    0.11352,
+    0.475
+  ],
+  "wish_85_4_maul_blade": [
+    0.14413,
+    0.5
+  ],
+  "wish_85_4_musket": [
+    0.31505,
+    0.675,
+    0.65
+  ],
+  "wish_85_4_pole": [
+    0.1773,
+    0.53774
+  ],
+  "wish_85_4_pulley_bow": [
+    0.48087,
+    0.55909
+  ],
+  "wish_85_4_revolver": [
+    0.1606,
+    0.77237,
+    0.51362
+  ],
+  "wish_85_4_rod": [
+    0.15434,
+    0.53101
+  ],
+  "wish_85_4_rosary": [
+    0.40354,
+    0.12126
+  ],
+  "wish_85_4_scythe": [
+    0.25638,
+    0.4181
+  ],
+  "wish_85_4_shade_lance": [
+    0.24107,
+    0.53636
+  ],
+  "wish_85_4_short_sword": [
+    0.14413,
+    0.52151
+  ],
+  "wish_85_4_spear": [
+    0.26658,
+    0.375
+  ],
+  "wish_85_4_spirit_bow": [
+    0.50128,
+    0.64173
+  ],
+  "wish_85_4_staff": [
+    0.22577,
+    0.53636
+  ],
+  "wish_85_4_sun_lance": [
+    0.23597,
+    0.50781
+  ],
+  "wish_85_4_tonfa": [
+    0.24617,
+    0.6886
+  ],
+  "wish_85_4_totem": [
+    0.10332,
+    0.52907
+  ],
+  "wish_85_4_twin_blade": [
+    0.14413,
+    0.52667
+  ],
+  "wish_85_4_zanbato": [
+    0.14413,
+    0.50952
+  ]
+}

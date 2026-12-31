@@ -1,0 +1,40 @@
+.prize-level {display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#e6c994;margin:9px 0}
+.prize-level span+span {color:#bdaf98;text-align:right}
+.pause-card .prize-grid {grid-template-columns:repeat(2,minmax(0,1fr));margin:8px 0}
+.prize-gold {position:relative;display:flex;min-width:0}
+.prize-gold>.info-quiet {position:absolute;top:10px;right:12px}
+.prize-grid .flip-card {padding:10px 13px;gap:6px;min-width:0;justify-content:start}
+.prize-grid .flip-card.gold {width:100%}
+.prize-top {display:flex;align-items:center;justify-content:space-between;min-height:24px;color:#fad690;font:13px/1.4 var(--font-ui)}
+.prize-top b {font-weight:600}
+.prize-grid .prize-heading {display:flex;align-items:center;gap:9px;text-align:left}
+.prize-grid .prize-heading .equipment-frame.large {flex:0 0 68px;width:68px;height:52px}
+.prize-heading>span {display:grid;gap:4px}
+.prize-heading strong {font:700 16px/1.4 var(--font-display)}
+.prize-grid .prize-heading small {font:12px/1.4 var(--font-ui);color:#c9bca9}
+.prize-slot {font:12px/1.5 var(--font-ui);color:#d2c3ad;text-align:left;border-top:1px solid #ba905543;padding-top:5px}
+.prize-verdict {text-align:left;font:600 13px/1.55 var(--font-ui)}
+.prize-verdict[data-feel=up] {color:#91eed1}
+.prize-verdict[data-feel=trade] {color:#ffbd7a}
+.prize-verdict[data-feel=keep] {color:#dabfa4}
+.prize-deltas {display:flex;gap:3px 12px;flex-wrap:wrap;font:12px/1.45 var(--font-ui);color:#cec4b4}
+.prize-power {font:12px/1.5 var(--font-ui);color:#fbda98;text-align:left;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prize-grid .card-salvage {text-align:left;margin-top:auto}
+.prize-extra {color:#e9be84;font:12px/1.55 var(--font-ui)}
+.prize-wear {display:flex;flex-wrap:wrap;gap:6px}
+.prize-wear button {flex:1;padding-inline:6px;white-space:nowrap}
+.prize-check {font-size:13px;line-height:1.6}
+.prize-check>div:not(.impact-lines) {background:#1b1a21;border:1px solid #64503d;padding:7px 10px;margin-bottom:10px}
+.prize-check p {margin:4px 0}
+.prize-check .gear-loss {color:#ffaf98}
+.prize-check b {color:#ffe3af}
+.pause-card.dungeon-clear .decision-window {width:min(590px,94vw)}
+.pause-card.dungeon-clear .decision-window .decision-copy {text-align:left;max-height:calc(100vh - 194px);overflow:auto}
+@media(max-height:720px){
+ .prize-grid .flip-card {padding:7px 11px;gap:3px}
+ .prize-grid .prize-heading .equipment-frame.large {width:54px;flex-basis:54px;height:40px}
+ .prize-level {margin:4px 0}
+ .prize-grid .prize-heading strong {font-size:15px}
+ .prize-gold>.info-quiet {top:7px}
+ .prize-grid .reward-seal {width:98px}
+}

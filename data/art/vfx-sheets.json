@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "entries": {
+    "asura_wave_charge": {
+      "sheet": "art/world/vfx-sheets/asura_wave_charge.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.55
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 0,
+      "bindHitboxScale": false
+    },
+    "asura_wave_crescent": {
+      "sheet": "art/world/vfx-sheets/asura_wave_crescent.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.72,
+        0.56
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "tierRows": {
+        "instant": [
+          0,
+          3
+        ],
+        "charged": [
+          4,
+          7
+        ]
+      }
+    },
+    "asura_ice_columns": {
+      "sheet": "art/world/vfx-sheets/asura_ice_columns.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 3,
+      "bindHitboxScale": true
+    },
+    "asura_fire_columns": {
+      "sheet": "art/world/vfx-sheets/asura_fire_columns.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 3,
+      "bindHitboxScale": true
+    },
+    "wm_triple_slash_arc": {
+      "sheet": "art/world/vfx-sheets/wm_triple_slash_arc.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.3,
+        0.52
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true
+    },
+    "wm_lightsabre_arc": {
+      "sheet": "art/world/vfx-sheets/wm_lightsabre_arc.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.3,
+        0.52
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true
+    },
+    "wave_orb_loop": {
+      "sheet": "art/world/vfx-sheets/wave_orb_loop.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 3,
+      "bindHitboxScale": true
+    },
+    "laser_beam_sheet": {
+      "sheet": "art/world/vfx-sheets/laser_beam_sheet.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 128,
+      "frameCount": 8,
+      "anchor": [
+        0.06,
+        0.5
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "tierRows": {
+        "instant": [
+          0,
+          3
+        ],
+        "charged": [
+          4,
+          7
+        ]
+      }
+    },
+    "flamethrower_cone": {
+      "sheet": "art/world/vfx-sheets/flamethrower_cone.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.08,
+        0.52
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 3,
+      "bindHitboxScale": true
+    },
+    "suction_vortex_loop": {
+      "sheet": "art/world/vfx-sheets/suction_vortex_loop.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.55
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 3,
+      "bindHitboxScale": true
+    },
+    "grab_slam_and_cannon": {
+      "sheet": "art/world/vfx-sheets/grab_slam_and_cannon.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.78
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "tierRows": {
+        "instant": [
+          0,
+          3
+        ],
+        "charged": [
+          4,
+          7
+        ]
+      }
+    },
+    "air_z_impact_wave": {
+      "sheet": "art/world/vfx-sheets/air_z_impact_wave.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.78
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true
+    },
+    "asura_eye_skills": {
+      "sheet": "art/world/vfx-sheets/asura_eye_skills.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.42,
+        0.54
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "tierRows": {
+        "instant": [
+          0,
+          3
+        ],
+        "charged": [
+          4,
+          7
+        ]
+      }
+    },
+    "transform_aura_sheets": {
+      "sheet": "art/world/vfx-sheets/transform_aura_sheets.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.38,
+        0.54
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "tierRows": {
+        "instant": [
+          0,
+          3
+        ],
+        "charged": [
+          4,
+          7
+        ]
+      }
+    },
+    "sm_elemental_blades": {
+      "sheet": "art/world/vfx-sheets/sm_elemental_blades.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.3,
+        0.52
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 0,
+      "bindHitboxScale": true
+    },
+    "ek_chain_rush_burst": {
+      "sheet": "art/world/vfx-sheets/ek_chain_rush_burst.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.38,
+        0.54
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true
+    },
+    "monk_duck_sway_trail": {
+      "sheet": "art/world/vfx-sheets/monk_duck_sway_trail.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 4,
+      "anchor": [
+        0.55,
+        0.62
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": false
+    },
+    "leap_and_toy_aura": {
+      "sheet": "art/world/vfx-sheets/leap_and_toy_aura.webp",
+      "cols": 4,
+      "rows": 1,
+      "cellWidth": 128,
+      "cellHeight": 128,
+      "frameCount": 4,
+      "anchor": [
+        0.5,
+        0.85
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 4,
+      "bindHitboxScale": false,
+      "tierRows": {
+        "instant": [
+          0,
+          1
+        ],
+        "charged": [
+          2,
+          3
+        ]
+      }
+    },
+    "smite_and_chasers": {
+      "sheet": "art/world/vfx-sheets/smite_and_chasers.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "crusader_q": [
+          0,
+          3
+        ],
+        "battle_mage_e": [
+          4,
+          7
+        ]
+      }
+    },
+    "class_rekka_trails": {
+      "sheet": "art/world/vfx-sheets/class_rekka_trails.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.37,
+        0.52
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "vag_d": [
+          0,
+          1
+        ],
+        "rog_h": [
+          2,
+          3
+        ],
+        "dk_h": [
+          4,
+          5
+        ],
+        "van_h": [
+          6,
+          7
+        ]
+      }
+    },
+    "focus_and_invocations": {
+      "sheet": "art/world/vfx-sheets/focus_and_invocations.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 0,
+      "bindHitboxScale": true,
+      "sequences": {
+        "nen_master_a": [
+          0,
+          1
+        ],
+        "witch_h": [
+          2,
+          3
+        ],
+        "kun_a": [
+          4,
+          5
+        ],
+        "avenger_w": [
+          6,
+          7
+        ]
+      }
+    },
+    "wm_draw_sword_ex": {
+      "sheet": "art/world/vfx-sheets/wm_draw_sword_ex.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.32,
+        0.54
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "tierRows": {
+        "instant": [
+          0,
+          3
+        ],
+        "charged": [
+          4,
+          7
+        ]
+      }
+    },
+    "wm_heart_piercer": {
+      "sheet": "art/world/vfx-sheets/wm_heart_piercer.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.42,
+        0.52
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "heart": [
+          0,
+          3
+        ],
+        "flash": [
+          4,
+          7
+        ]
+      }
+    },
+    "wm_sword_rain_array": {
+      "sheet": "art/world/vfx-sheets/wm_sword_rain_array.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.78
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "meteor": [
+          0,
+          3
+        ],
+        "myriad": [
+          4,
+          7
+        ]
+      }
+    },
+    "sb_tombstone_kalla": {
+      "sheet": "art/world/vfx-sheets/sb_tombstone_kalla.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.8
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "tombstone": [
+          0,
+          3
+        ],
+        "kalla": [
+          4,
+          7
+        ]
+      }
+    },
+    "brawler_dirty_tricks": {
+      "sheet": "art/world/vfx-sheets/brawler_dirty_tricks.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.44,
+        0.76
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "net_brick": [
+          0,
+          3
+        ],
+        "poison_mine": [
+          4,
+          7
+        ]
+      }
+    },
+    "spitfire_ordnance": {
+      "sheet": "art/world/vfx-sheets/spitfire_ordnance.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 192,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.72
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "grenade_claymore": [
+          0,
+          3
+        ],
+        "c4_sniper": [
+          4,
+          7
+        ]
+      }
+    },
+    "exorcist_talismans": {
+      "sheet": "art/world/vfx-sheets/exorcist_talismans.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.8
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "lightning_press": [
+          0,
+          3
+        ],
+        "charm_smash": [
+          4,
+          7
+        ]
+      }
+    },
+    "nen_master_dragon": {
+      "sheet": "art/world/vfx-sheets/nen_master_dragon.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.42,
+        0.56
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "dragon": [
+          0,
+          3
+        ],
+        "roar_spiral": [
+          4,
+          7
+        ]
+      }
+    },
+    "witch_devices": {
+      "sheet": "art/world/vfx-sheets/witch_devices.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.78
+      ],
+      "blendMode": "normal",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "acid_lava": [
+          0,
+          3
+        ],
+        "swatter_drill": [
+          4,
+          7
+        ]
+      }
+    },
+    "crusader_holy_arts": {
+      "sheet": "art/world/vfx-sheets/crusader_holy_arts.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.45,
+        0.72
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "spear_wall": [
+          0,
+          3
+        ],
+        "heal_sun": [
+          4,
+          7
+        ]
+      }
+    },
+    "bz_blood_arts": {
+      "sheet": "art/world/vfx-sheets/bz_blood_arts.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.5,
+        0.78
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "eruption_boom": [
+          0,
+          3
+        ],
+        "sword_rive": [
+          4,
+          7
+        ]
+      }
+    },
+    "kun_t1_scrolls": {
+      "sheet": "art/world/vfx-sheets/kun_t1_scrolls.webp",
+      "cols": 4,
+      "rows": 2,
+      "cellWidth": 256,
+      "cellHeight": 192,
+      "frameCount": 8,
+      "anchor": [
+        0.48,
+        0.74
+      ],
+      "blendMode": "add",
+      "framePeriodTicks": 2,
+      "bindHitboxScale": true,
+      "sequences": {
+        "kunoichi": [
+          0,
+          3
+        ],
+        "vagabond": [
+          4,
+          7
+        ]
+      }
+    }
+  }
+}

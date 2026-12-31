@@ -1,0 +1,23 @@
+[package]
+name = "tidemark-expedition"
+version = "1.0.28"
+description = "Tidemark Expedition, an offline side-scrolling action RPG"
+authors = ["SuperdeMan"]
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "tidemark_expedition_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+# Only the separate, non-distributed interruption-test executable enables this.
+qa-write-barriers = []
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

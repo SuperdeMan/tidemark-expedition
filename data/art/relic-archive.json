@@ -1,0 +1,232 @@
+{
+  "relic_heliograph": {
+    "name": "典藏 · 日珥 · 焚昼",
+    "type": "光剑",
+    "edition": "50级 史诗"
+  },
+  "relic_carillon": {
+    "name": "典藏 · 千钟白昼",
+    "type": "光剑",
+    "edition": "55级 史诗"
+  },
+  "relic_forked_sky": {
+    "name": "典藏 · 分天脊",
+    "type": "光剑",
+    "edition": "50级 史诗"
+  },
+  "relic_blue_wake": {
+    "name": "典藏 · 泪冠 · 霞潮",
+    "type": "光剑",
+    "edition": "80级 史诗"
+  },
+  "relic_refraction": {
+    "name": "典藏 · 折镜 · 破障",
+    "type": "光剑",
+    "edition": "50级 史诗"
+  },
+  "relic_bequest": {
+    "name": "典藏 · 遗春",
+    "type": "光剑",
+    "edition": "65级 神器"
+  },
+  "relic_thunder_rim": {
+    "name": "典藏 · 雷轮 · 断弦",
+    "type": "光剑",
+    "edition": "85级 史诗"
+  },
+  "relic_cinder": {
+    "name": "典藏 · 夜燃 · 残魂",
+    "type": "太刀",
+    "edition": "80级 史诗"
+  },
+  "relic_vermilion": {
+    "name": "典藏 · 朱砂十字",
+    "type": "太刀",
+    "edition": "45级 史诗"
+  },
+  "relic_plum": {
+    "name": "典藏 · 白梅观心",
+    "type": "太刀",
+    "edition": "85级 史诗"
+  },
+  "relic_red_reef": {
+    "name": "典藏 · 赤脊断礁",
+    "type": "太刀",
+    "edition": "15级 史诗 / 55级 史诗"
+  },
+  "relic_dusk": {
+    "name": "典藏 · 明灭逐影",
+    "type": "太刀",
+    "edition": "80级 史诗"
+  },
+  "relic_lunette": {
+    "name": "典藏 · 月盈 · 星屑",
+    "type": "太刀",
+    "edition": "50级 史诗"
+  },
+  "relic_kiln": {
+    "name": "典藏 · 西陲五焰",
+    "type": "短剑",
+    "edition": "55级 史诗"
+  },
+  "relic_meridian": {
+    "name": "典藏 · 七宿定盘",
+    "type": "巨剑",
+    "edition": "50级 史诗 / 55级 史诗"
+  },
+  "relic_verdigris": {
+    "name": "典藏 · 龙纹岔路",
+    "type": "巨剑",
+    "edition": "50级 史诗"
+  },
+  "relic_sunken_slab": {
+    "name": "典藏 · 沉星 · 巨阙",
+    "type": "巨剑",
+    "edition": "85级 史诗"
+  },
+  "relic_sunken_shard": {
+    "name": "典藏 · 沉星 · 寸芒",
+    "type": "短剑",
+    "edition": "85级 史诗"
+  },
+  "relic_dynamo": {
+    "name": "典藏 · 双轮鸣电",
+    "type": "钝器",
+    "edition": "55级 史诗"
+  },
+  "relic_lapis": {
+    "name": "典藏 · 逐月琉璃",
+    "type": "念珠",
+    "edition": "50级 史诗 / 55级 史诗"
+  },
+  "relic_inktip": {
+    "name": "典藏 · 墨羽飞尖",
+    "type": "苦无",
+    "edition": "60级 史诗"
+  },
+  "relic_iceflag": {
+    "name": "典藏 · 霜旗一闪",
+    "type": "长枪",
+    "edition": "60级 史诗"
+  },
+  "relic_grin": {
+    "name": "典藏 · 弯月猫铃",
+    "type": "魔杖",
+    "edition": "55级 史诗"
+  },
+  "relic_greenhand": {
+    "name": "典藏 · 莲芯护手",
+    "type": "手套",
+    "edition": "55级 史诗"
+  },
+  "relic_soul_hook": {
+    "name": "典藏 · 苍骨月镰",
+    "type": "镰刀",
+    "edition": "55级 史诗"
+  },
+  "relic_reef": {
+    "name": "典藏 · 石晶潮柱",
+    "type": "图腾",
+    "edition": "45级 史诗"
+  },
+  "relic_sunsting": {
+    "name": "典藏 · 疾晖",
+    "type": "匕首",
+    "edition": "55级 史诗"
+  },
+  "relic_basalt": {
+    "name": "典藏 · 地火回响",
+    "type": "手炮",
+    "edition": "45级 史诗"
+  },
+  "relic_sundown": {
+    "name": "典藏 · 余晖骑行",
+    "type": "左轮枪",
+    "edition": "55级 史诗"
+  },
+  "relic_red_staff": {
+    "name": "典藏 · 随心朱棍",
+    "type": "棍棒",
+    "edition": "50级 史诗"
+  },
+  "relic_quill": {
+    "name": "典藏 · 缄言金羽",
+    "type": "法杖",
+    "edition": "55级 史诗"
+  },
+  "relic_talon": {
+    "name": "典藏 · 忘川三爪",
+    "type": "爪",
+    "edition": "55级 史诗 / 60级 史诗"
+  },
+  "relic_regent": {
+    "name": "典藏 · 王冠野望",
+    "type": "手杖",
+    "edition": "55级 史诗"
+  },
+  "relic_roar": {
+    "name": "典藏 · 赤狮拳衣",
+    "type": "拳套",
+    "edition": "50级 史诗 / 55级 史诗"
+  },
+  "relic_glint": {
+    "name": "典藏 · 镜闪",
+    "type": "自动手枪",
+    "edition": "55级 史诗"
+  },
+  "relic_bone_key": {
+    "name": "典藏 · 白骨舞钥",
+    "type": "左轮枪",
+    "edition": "50级 神器"
+  },
+  "relic_jade_scope": {
+    "name": "典藏 · 潜鳞远镜",
+    "type": "步枪",
+    "edition": "45级 史诗"
+  },
+  "relic_brass_ox": {
+    "name": "典藏 · 金牛齿轮",
+    "type": "战斧",
+    "edition": "50级 史诗"
+  },
+  "relic_quartz_cross": {
+    "name": "典藏 · 晶誓十字",
+    "type": "十字架",
+    "edition": "55级 史诗"
+  },
+  "relic_iron_fist": {
+    "name": "典藏 · 铜狮荣章",
+    "type": "臂铠",
+    "edition": "60级 史诗"
+  },
+  "relic_red_crest": {
+    "name": "典藏 · 赤骨长锋",
+    "type": "战戟",
+    "edition": "60级 史诗"
+  },
+  "relic_drake": {
+    "name": "典藏 · 赤龙守契",
+    "type": "矛",
+    "edition": "50级 史诗"
+  },
+  "relic_arc": {
+    "name": "典藏 · 鸣弦闪弧",
+    "type": "手弩",
+    "edition": "45级 史诗"
+  },
+  "relic_swift": {
+    "name": "典藏 · 银翼双流",
+    "type": "双剑",
+    "edition": "50级 史诗"
+  },
+  "relic_chalk": {
+    "name": "典藏 · 虹色涂鸦",
+    "type": "扫把",
+    "edition": "55级 史诗"
+  },
+  "relic_jade_hook": {
+    "name": "典藏 · 青龙幻拐",
+    "type": "东方棍",
+    "edition": "20级 史诗 / 45级 史诗"
+  }
+}

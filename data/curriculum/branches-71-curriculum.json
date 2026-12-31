@@ -1,0 +1,1297 @@
+{
+  "totalBranches": 71,
+  "branches": [
+    {
+      "id": "branch_01_1-1",
+      "index": 1,
+      "family": "缚刃系",
+      "profession": "听澜剑士",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "asura",
+      "skillCountInRef": 54,
+      "signatureSkills": [
+        "普通攻击",
+        "破土潮刃",
+        "暮光斩"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_02_1-2",
+      "index": 2,
+      "family": "缚刃系",
+      "profession": "御魂剑士",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "soul_bender",
+      "skillCountInRef": 57,
+      "signatureSkills": [
+        "普通攻击",
+        "幽火斩"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_03_1-3",
+      "index": 3,
+      "family": "缚刃系",
+      "profession": "赤刃狂徒",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "berserker",
+      "skillCountInRef": 55,
+      "signatureSkills": [
+        "上挑",
+        "双刃狂潮",
+        "摄魂擒拿",
+        "交叉血斩"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_04_1-4",
+      "index": 4,
+      "family": "缚刃系",
+      "profession": "百兵剑士",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "weapon_master",
+      "skillCountInRef": 61,
+      "signatureSkills": [
+        "里剑式",
+        "残像剑舞",
+        "暴风剑阵"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_05_1-5",
+      "index": 5,
+      "family": "缚刃系",
+      "profession": "墨行",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "weapon_master",
+      "skillCountInRef": 50,
+      "signatureSkills": [
+        "节拍共振",
+        "墨行连击",
+        "隐墨步",
+        "墨夜断空"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_06_2-1",
+      "index": 6,
+      "family": "灵锋系",
+      "profession": "花间剑客",
+      "tier": "T1",
+      "directPlayable": true,
+      "playableClassId": "vagabond",
+      "skillCountInRef": 51,
+      "signatureSkills": [
+        "普通攻击",
+        "回环斩",
+        "游龙推掌"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_07_2-2",
+      "index": 7,
+      "family": "灵锋系",
+      "profession": "镜卫",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "sword_master",
+      "skillCountInRef": 49,
+      "signatureSkills": [
+        "镜卫连击",
+        "镜锁"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_08_2-3",
+      "index": 8,
+      "family": "灵锋系",
+      "profession": "链刃使",
+      "tier": "T1",
+      "directPlayable": true,
+      "playableClassId": "demon_slayer",
+      "skillCountInRef": 45,
+      "signatureSkills": [
+        "夜幕切",
+        "普通攻击",
+        "链刃·舞",
+        "链刃·破"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_09_2-4",
+      "index": 9,
+      "family": "灵锋系",
+      "profession": "赤渡",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "sword_master",
+      "skillCountInRef": 47,
+      "signatureSkills": [
+        "赤渡·上弦",
+        "暮花",
+        "渡海红桥·启"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_10_2-5",
+      "index": 10,
+      "family": "灵锋系",
+      "profession": "织锋剑士",
+      "tier": "T1",
+      "directPlayable": true,
+      "playableClassId": "sword_master",
+      "skillCountInRef": 54,
+      "signatureSkills": [
+        "剑心合一",
+        "普通攻击",
+        "灵刃召来",
+        "时隙剑界 (一觉)"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_11_3-1",
+      "index": 11,
+      "family": "拳法系",
+      "profession": "青牙",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "striker",
+      "skillCountInRef": 56,
+      "signatureSkills": [
+        "青牙连击",
+        "青牙·跃返",
+        "赤链回旋"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_12_3-2",
+      "index": 12,
+      "family": "拳法系",
+      "profession": "明掌",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "striker",
+      "skillCountInRef": 54,
+      "signatureSkills": [
+        "明掌连击",
+        "明掌反踏"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_13_3-3",
+      "index": 13,
+      "family": "拳法系",
+      "profession": "索潮",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "striker",
+      "skillCountInRef": 53,
+      "signatureSkills": [
+        "索潮起势",
+        "索潮连击",
+        "冲膝擒摔",
+        "雷鸣肘·抱摔"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_14_3-4",
+      "index": 14,
+      "family": "拳法系",
+      "profession": "游隼",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "striker",
+      "skillCountInRef": 53,
+      "signatureSkills": [
+        "冲膝",
+        "游隼·上弦",
+        "燃足"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_15_4-1",
+      "index": 15,
+      "family": "武斗系",
+      "profession": "毒拳客",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "brawler",
+      "skillCountInRef": 55,
+      "signatureSkills": [
+        "淬毒挑衅",
+        "普通攻击",
+        "抛沙",
+        "蚀心烟幕 (一觉)"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_16_4-2",
+      "index": 16,
+      "family": "武斗系",
+      "profession": "御气师",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "nen_master",
+      "skillCountInRef": 53,
+      "signatureSkills": [
+        "普通攻击",
+        "灵息波",
+        "狮吼"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_17_4-3",
+      "index": 17,
+      "family": "武斗系",
+      "profession": "摔技家",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "grappler",
+      "skillCountInRef": 53,
+      "signatureSkills": [
+        "普通攻击",
+        "背摔"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_18_4-4",
+      "index": 18,
+      "family": "武斗系",
+      "profession": "破阵拳师",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "striker",
+      "skillCountInRef": 48,
+      "signatureSkills": [
+        "上勾拳",
+        "迅势连拳",
+        "电光步",
+        "直冲拳"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_19_5-1",
+      "index": 19,
+      "family": "铳械系",
+      "profession": "游枪客",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "ranger",
+      "skillCountInRef": 51,
+      "signatureSkills": [
+        "定点重射",
+        "飞旋乱枪",
+        "弧光乱舞 (一觉)"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_20_5-2",
+      "index": 20,
+      "family": "铳械系",
+      "profession": "重炮手",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "launcher",
+      "skillCountInRef": 52,
+      "signatureSkills": [
+        "炮台标定",
+        "普通攻击",
+        "破甲炮",
+        "天轨光柱 (一觉)"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_21_5-3",
+      "index": 21,
+      "family": "铳械系",
+      "profession": "机巧师",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "mechanic",
+      "skillCountInRef": 56,
+      "signatureSkills": [
+        "普通攻击",
+        "空降支援",
+        "巨机重拳 (一觉)"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_22_5-4",
+      "index": 22,
+      "family": "铳械系",
+      "profession": "爆弹手",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "spitfire",
+      "skillCountInRef": 55,
+      "signatureSkills": [
+        "普通攻击",
+        "破片雷"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_23_5-5",
+      "index": 23,
+      "family": "铳械系",
+      "profession": "铆星",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 52,
+      "signatureSkills": [
+        "铆星起势",
+        "铆星连击",
+        "叠浪·连鸣",
+        "铆星·连鸣"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_24_6-1",
+      "index": 24,
+      "family": "飞枪系",
+      "profession": "蔷薇回旋",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 52,
+      "signatureSkills": [
+        "风切劫击",
+        "蔷薇回旋·连鸣",
+        "红棘花宴"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_25_6-2",
+      "index": 25,
+      "family": "飞枪系",
+      "profession": "鸣炮",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 52,
+      "signatureSkills": [
+        "守势共振",
+        "鸣炮连击",
+        "鸣炮·贯光",
+        "重粒子炮"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_26_6-3",
+      "index": 26,
+      "family": "飞枪系",
+      "profession": "潮械",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 55,
+      "signatureSkills": [
+        "潮械连击",
+        "潮械·连鸣",
+        "回流·连鸣"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_27_6-4",
+      "index": 27,
+      "family": "飞枪系",
+      "profession": "令旗",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 55,
+      "signatureSkills": [
+        "令旗连击",
+        "令旗·连鸣"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_28_6-5",
+      "index": 28,
+      "family": "飞枪系",
+      "profession": "翼队长",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 46,
+      "signatureSkills": [
+        "翼队长起势",
+        "翼队长连击",
+        "满潮·连鸣",
+        "翼队长·连鸣"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_29_7-1",
+      "index": 29,
+      "family": "男光职者",
+      "profession": "晨辉骑士",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "crusader",
+      "skillCountInRef": 54,
+      "signatureSkills": [
+        "洁白锋芒",
+        "晨光十字",
+        "破晓之光 (一觉)"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_30_7-2",
+      "index": 30,
+      "family": "男光职者",
+      "profession": "符斧师",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "exorcist",
+      "skillCountInRef": 48,
+      "signatureSkills": [
+        "符灵·玄甲",
+        "普通攻击",
+        "裂风破符",
+        "天门四镇 (一觉)"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_31_7-3",
+      "index": 31,
+      "family": "男光职者",
+      "profession": "圣拳师",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "monk",
+      "skillCountInRef": 52,
+      "signatureSkills": [
+        "蓄势连拳",
+        "俯冲刺拳",
+        "速刺连拳"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_32_7-4",
+      "index": 32,
+      "family": "男光职者",
+      "profession": "逐罪者",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "avenger",
+      "skillCountInRef": 48,
+      "signatureSkills": [
+        "普通攻击",
+        "渊爪"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_33_8-1",
+      "index": 33,
+      "family": "女光职者",
+      "profession": "贝光",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "crusader",
+      "skillCountInRef": 53,
+      "signatureSkills": [
+        "贝光起势",
+        "贝光连击",
+        "贝光·坠星",
+        "贝光·守环"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_34_8-2",
+      "index": 34,
+      "family": "女光职者",
+      "profession": "绯誓",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "crusader",
+      "skillCountInRef": 48,
+      "signatureSkills": [
+        "焰锁",
+        "净化之焰·圣油焚烧",
+        "绯誓净焰"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_35_8-3",
+      "index": 35,
+      "family": "女光职者",
+      "profession": "雨符",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "crusader",
+      "skillCountInRef": 44,
+      "signatureSkills": [
+        "棱光共振",
+        "雨符连击",
+        "雨符反踏",
+        "雨幕落符"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_36_8-4",
+      "index": 36,
+      "family": "女光职者",
+      "profession": "玄面",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "crusader",
+      "skillCountInRef": 46,
+      "signatureSkills": [
+        "玄面连击",
+        "玄面·掠影",
+        "回流·牵索"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_37_8-5",
+      "index": 37,
+      "family": "女光职者",
+      "profession": "晶拳",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "crusader",
+      "skillCountInRef": 46,
+      "signatureSkills": [
+        "晶拳连击",
+        "晶能抱摔·碎岩拳"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_38_9-1",
+      "index": 38,
+      "family": "灵导系",
+      "profession": "分光",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "elementalist",
+      "skillCountInRef": 49,
+      "signatureSkills": [
+        "分光起势",
+        "分光连击",
+        "满潮·连鸣",
+        "分光·连鸣"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_39_9-2",
+      "index": 39,
+      "family": "灵导系",
+      "profession": "朔冰",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "elementalist",
+      "skillCountInRef": 47,
+      "signatureSkills": [
+        "朔冰·牵索",
+        "晶锤重击",
+        "冻泉之冕·启"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_40_9-3",
+      "index": 40,
+      "family": "灵导系",
+      "profession": "赤酿",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "elementalist",
+      "skillCountInRef": 46,
+      "signatureSkills": [
+        "余烬共振",
+        "赤酿连击",
+        "赤酿·疾行",
+        "绯色潮汛·启"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_41_9-4",
+      "index": 41,
+      "family": "灵导系",
+      "profession": "量隙",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "elementalist",
+      "skillCountInRef": 52,
+      "signatureSkills": [
+        "量隙连击",
+        "隙间光束",
+        "裂隙粒子风暴"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_42_9-5",
+      "index": 42,
+      "family": "灵导系",
+      "profession": "逐帆",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "elementalist",
+      "skillCountInRef": 46,
+      "signatureSkills": [
+        "逐帆连击",
+        "逐帆·疾行"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_43_10-1",
+      "index": 43,
+      "family": "奥术系",
+      "profession": "四象术师",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "elementalist",
+      "skillCountInRef": 52,
+      "signatureSkills": [
+        "天击",
+        "星尘弹",
+        "空球雷环",
+        "灯焰弹"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_44_10-2",
+      "index": 44,
+      "family": "奥术系",
+      "profession": "唤灵师",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "summoner",
+      "skillCountInRef": 67,
+      "signatureSkills": [
+        "驭灵鞭",
+        "铜盔斥候",
+        "征伐者埃沙 (一觉)"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_45_10-3",
+      "index": 45,
+      "family": "奥术系",
+      "profession": "纹战师",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "battle_mage",
+      "skillCountInRef": 51,
+      "signatureSkills": [
+        "纹战意志",
+        "普通攻击",
+        "星牙",
+        "星河碎落 (一觉)"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_46_10-4",
+      "index": 46,
+      "family": "奥术系",
+      "profession": "炉术学者",
+      "tier": "T0",
+      "directPlayable": true,
+      "playableClassId": "witch",
+      "skillCountInRef": 59,
+      "signatureSkills": [
+        "普通攻击",
+        "星尘弹",
+        "熔炉驾乘"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_47_10-5",
+      "index": 47,
+      "family": "奥术系",
+      "profession": "紫缕",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "elementalist",
+      "skillCountInRef": 59,
+      "signatureSkills": [
+        "紫缕连击",
+        "紫缕·掠影"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_48_11-1",
+      "index": 48,
+      "family": "夜行者",
+      "profession": "夜刺客",
+      "tier": "T1",
+      "directPlayable": true,
+      "playableClassId": "rogue",
+      "skillCountInRef": 55,
+      "signatureSkills": [
+        "翔击",
+        "普通攻击",
+        "绝脉击",
+        "踏空击"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_49_11-2",
+      "index": 49,
+      "family": "夜行者",
+      "profession": "暮杖",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "rogue",
+      "skillCountInRef": 56,
+      "signatureSkills": [
+        "暮杖·牵索",
+        "暮约·蛛侯",
+        "降临:暴君冥冠"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_50_11-3",
+      "index": 50,
+      "family": "夜行者",
+      "profession": "焰忍",
+      "tier": "T1",
+      "directPlayable": true,
+      "playableClassId": "kunoichi",
+      "skillCountInRef": 55,
+      "signatureSkills": [
+        "焰术·红莲",
+        "普通攻击",
+        "焰术·火球",
+        "冥炎阵 (一觉)"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_51_11-4",
+      "index": 51,
+      "family": "夜行者",
+      "profession": "潜影",
+      "tier": "T1",
+      "directPlayable": false,
+      "playableClassId": "rogue",
+      "skillCountInRef": 50,
+      "signatureSkills": [
+        "潜影连击",
+        "锁喉追步",
+        "潜杀"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_52_12-1",
+      "index": 52,
+      "family": "守护者",
+      "profession": "森盾骑士",
+      "tier": "T2",
+      "directPlayable": true,
+      "playableClassId": "elven_knight",
+      "skillCountInRef": 53,
+      "signatureSkills": [
+        "普通攻击",
+        "破兵轮"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_53_12-2",
+      "index": 53,
+      "family": "守护者",
+      "profession": "回音契",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "elven_knight",
+      "skillCountInRef": 62,
+      "signatureSkills": [
+        "回音契起势",
+        "回音契连击",
+        "回音契回旋",
+        "回音契·连鸣"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_54_12-3",
+      "index": 54,
+      "family": "守护者",
+      "profession": "月垒",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "elven_knight",
+      "skillCountInRef": 46,
+      "signatureSkills": [
+        "跃地光环",
+        "月盾惩戒",
+        "月城前阵·启"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_55_12-4",
+      "index": 55,
+      "family": "守护者",
+      "profession": "珊翼",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "elven_knight",
+      "skillCountInRef": 49,
+      "signatureSkills": [
+        "节拍共振",
+        "珊翼连击",
+        "龙翼穿刺",
+        "雷鸣龙吼"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_56_13-1",
+      "index": 56,
+      "family": "铳刃使",
+      "profession": "密函",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "weapon_master",
+      "skillCountInRef": 45,
+      "signatureSkills": [
+        "密函连击",
+        "满月斩",
+        "回流·上弦"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_57_13-2",
+      "index": 57,
+      "family": "铳刃使",
+      "profession": "防波堤",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "weapon_master",
+      "skillCountInRef": 44,
+      "signatureSkills": [
+        "防波堤连击",
+        "防波堤·疾行"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_58_13-3",
+      "index": 58,
+      "family": "铳刃使",
+      "profession": "夜航",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "weapon_master",
+      "skillCountInRef": 45,
+      "signatureSkills": [
+        "夜航起势",
+        "夜航连击",
+        "夜航·上弦",
+        "夜航·掠影"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_59_13-4",
+      "index": 59,
+      "family": "铳刃使",
+      "profession": "相位机",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "weapon_master",
+      "skillCountInRef": 45,
+      "signatureSkills": [
+        "相位机·卷岚",
+        "相位机反踏",
+        "跃迁磁环·启"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_60_14-1",
+      "index": 60,
+      "family": "长兵使",
+      "profession": "北辰",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "vanguard",
+      "skillCountInRef": 45,
+      "signatureSkills": [
+        "节拍共振",
+        "北辰连击",
+        "北辰·连鸣",
+        "散云刺"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_61_14-2",
+      "index": 61,
+      "family": "长兵使",
+      "profession": "陷阵戟士",
+      "tier": "T2",
+      "directPlayable": true,
+      "playableClassId": "vanguard",
+      "skillCountInRef": 43,
+      "signatureSkills": [
+        "普通攻击",
+        "扫膛戟",
+        "崩阵斩"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_62_14-3",
+      "index": 62,
+      "family": "长兵使",
+      "profession": "日巡",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "vanguard",
+      "skillCountInRef": 46,
+      "signatureSkills": [
+        "日巡连击",
+        "日巡·疾行"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_63_14-4",
+      "index": 63,
+      "family": "长兵使",
+      "profession": "夜汐",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "vanguard",
+      "skillCountInRef": 47,
+      "signatureSkills": [
+        "夜汐起势",
+        "夜汐连击",
+        "连锁侵蚀",
+        "夜汐·掠影"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_64_15-1",
+      "index": 64,
+      "family": "弓箭手",
+      "profession": "潮琴",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 49,
+      "signatureSkills": [
+        "海弦鸣唱",
+        "乐章再现",
+        "开场·流辉"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_65_15-2",
+      "index": 65,
+      "family": "弓箭手",
+      "profession": "暮途",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 45,
+      "signatureSkills": [
+        "节拍共振",
+        "暮途连击",
+        "装置驱动·神雾追击",
+        "雾弓·穿越暮线"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_66_15-3",
+      "index": 66,
+      "family": "弓箭手",
+      "profession": "荒角",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 46,
+      "signatureSkills": [
+        "荒角连击",
+        "荒角·牵索",
+        "回流·牵索"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    },
+    {
+      "id": "branch_67_15-4",
+      "index": 67,
+      "family": "弓箭手",
+      "profession": "狐灯",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 45,
+      "signatureSkills": [
+        "狐灯连击",
+        "狐灯·掠影"
+      ],
+      "drillCategory": "Y轴错位起手",
+      "targetId": "dojo_mirror_apc",
+      "objective": "先错开 Y 轴 30px 规避直线技能，再斜切对齐脚底阴影完成起手连招"
+    },
+    {
+      "id": "branch_68_15-5",
+      "index": 68,
+      "family": "弓箭手",
+      "profession": "幻构",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "ranger",
+      "skillCountInRef": 43,
+      "signatureSkills": [
+        "幻构起势",
+        "幻构连击",
+        "幻构·卷岚",
+        "幻构·连鸣"
+      ],
+      "drillCategory": "浮空压起身",
+      "targetId": "dojo_goblin_light",
+      "objective": "以 Z 技浮空起手衔接基础取消，打满 12 连击并在落地瞬间预判压起身"
+    },
+    {
+      "id": "branch_69_16-1",
+      "index": 69,
+      "family": "外传 · 造域者",
+      "profession": "绘界",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "dark_knight",
+      "skillCountInRef": 47,
+      "signatureSkills": [
+        "绘界·坠星",
+        "绘界反踏",
+        "折叠经纬·启"
+      ],
+      "drillCategory": "抓轰炮破韧",
+      "targetId": "dojo_void_ferman",
+      "objective": "对锚定首领【空镜守门人】倾泻抓取与高削韧技，打空韧性槽并爆发"
+    },
+    {
+      "id": "branch_70_16-2",
+      "index": 70,
+      "family": "外传 · 隙时剑客",
+      "profession": "隙时剑客",
+      "tier": "T2",
+      "directPlayable": true,
+      "playableClassId": "dark_knight",
+      "skillCountInRef": 58,
+      "signatureSkills": [
+        "夜色解放",
+        "普通攻击",
+        "暗流迸发",
+        "离魂之刃 (一觉)"
+      ],
+      "drillCategory": "柔化取消爆发",
+      "targetId": "dojo_void_ferman",
+      "objective": "施放核心 Buff 后在 15s 打桩内触发基础命中取消与觉醒收尾爆发"
+    },
+    {
+      "id": "branch_71_17-1",
+      "index": 71,
+      "family": "帝国骑士",
+      "profession": "镇港",
+      "tier": "T2",
+      "directPlayable": false,
+      "playableClassId": "elven_knight",
+      "skillCountInRef": 42,
+      "signatureSkills": [
+        "镇港连击",
+        "镇港·牵索",
+        "回流·破甲"
+      ],
+      "drillCategory": "破招反制",
+      "targetId": "dojo_mirror_apc",
+      "objective": "观察霸体起手白光，在出招期完成 2 次精准破招命中并衔接核心无色技"
+    }
+  ]
+}

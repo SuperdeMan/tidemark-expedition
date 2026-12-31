@@ -1,0 +1,70 @@
+.epic-flash {
+  pointer-events:none;position:absolute;inset:0;z-index:32;opacity:0;
+  background:radial-gradient(ellipse at 50% 35%,#fff7bb57,transparent 52%,#ffb51d4d),
+    linear-gradient(#ffd65b88,transparent 28%,transparent 80%,#e98b2c50);
+  box-shadow:inset 0 0 85px #ffb31f;
+  animation:epic-flare .68s ease-out;
+}
+@keyframes epic-flare {
+  0% {opacity:0;}
+  11% {opacity:1;}
+  42% {opacity:.32;}
+  100% {opacity:0;}
+}
+.epic-reveal {
+  pointer-events:none;position:absolute;top:21%;left:50%;transform:translateX(-50%);
+  z-index:23;display:grid;justify-items:center;gap:3px;color:#ffde70;
+  filter:drop-shadow(0 5px 10px #230f0cb3);
+}
+.epic-crown {
+  display:flex;gap:12px;align-items:center;font:700 18px var(--font-display);
+  letter-spacing:4px;color:#fff3bf;text-shadow:0 1px 2px #231000,0 0 6px #964200,0 0 20px #ffbd25;
+}
+.epic-crown::before,.epic-crown::after {
+  content:"";height:10px;width:80px;background:linear-gradient(90deg,transparent,#ffd451,#fffadc);
+  clip-path:polygon(0 45%,84% 38%,90% 0,96% 38%,100% 50%,96% 62%,90% 100%,84% 62%,0 55%);
+}
+.epic-crown::after {transform:scaleX(-1);}
+.epic-reveal-item {
+  position:relative;display:flex;align-items:center;justify-content:center;gap:10px;
+  min-width:350px;padding:3px 32px;border-block:1px solid;
+  border-image:linear-gradient(90deg,transparent,#f6bc4e,#fff4b0,#f6bc4e,transparent) 1;
+  background:linear-gradient(90deg,transparent,#281509ed 12%,#1e1420f7 50%,#281509ed 88%,transparent);
+  font:700 17px var(--font-display);text-shadow:0 0 9px #ff982273;overflow:hidden;
+}
+.epic-reveal-item .equipment-frame,.epic-prize .equipment-frame {
+  width:48px;height:34px;margin:0;filter:drop-shadow(0 0 5px #ffc53eaa);
+}
+.epic-source {color:#ffe2ac;font:500 11px var(--font-ui);letter-spacing:1px;white-space:nowrap;}
+@media (prefers-reduced-motion:no-preference) {
+  .epic-reveal[data-quiet=false] .epic-reveal-item {animation:epic-rise .34s ease-out;}
+  .epic-reveal[data-quiet=false] .epic-reveal-item::before {
+    content:"";position:absolute;inset:0;transform:translateX(100%);
+    background:linear-gradient(116deg,transparent 35%,#ffdf7b44 46%,#fffbd38c 50%,transparent 56%);
+    animation:epic-sweep .74s ease-out;
+  }
+}
+@media (prefers-reduced-motion:reduce) {.epic-flash {display:none;}}
+@keyframes epic-rise {from {opacity:0;transform:translateY(12px) scale(.93);}}
+@keyframes epic-sweep {from {transform:translateX(-100%);}}
+.pause-card.dungeon-clear {width:min(94%,680px);padding:16px 22px;}
+.epic-summary {
+  margin:0 0 12px;padding:7px 10px 9px;text-align:left;border:1px solid #bc8b41;
+  background:radial-gradient(ellipse at top left,#5f4024,#261d21 68%);border-radius:4px;
+}
+.epic-summary-head {display:flex;align-items:center;justify-content:space-between;color:#f4d79d;font-size:12px;}
+.epic-summary-head strong {font:700 16px var(--font-display);color:#ffe283;letter-spacing:1px;}
+.epic-gallery {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:7px;
+  max-height:clamp(104px,22vh,210px);overflow:auto;scrollbar-width:thin;scrollbar-color:#936632 #161218;
+}
+.epic-prize {display:flex;gap:6px;align-items:center;text-align:left;padding:4px;background:#100f16ac;border-left:2px solid #eab048;}
+.epic-prize:only-child {grid-column:1/-1;}
+.epic-prize strong {display:block;font-size:13px;color:#ffe389;}
+.epic-prize small {font-size:11px;color:#cbbfae;}
+.epic-prize .epic-source {margin-right:8px;color:#f6c075;}
+@media (max-height:700px) {
+  .dungeon-clear .flip-card {padding:7px;gap:3px;}
+  .dungeon-clear .equipment-frame.large {height:40px;}
+  .pause-card.dungeon-clear {padding:10px 16px;}
+}

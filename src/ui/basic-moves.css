@@ -1,0 +1,37 @@
+.basic-bar {display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;pointer-events:auto;}
+.basic-bar button,.basic-guide kbd {color:#f6dfb4;background:#211c23;border:1px solid #594735;border-radius:3px;
+  padding:3px 6px;white-space:nowrap;font:12px/1.2 var(--font-ui);cursor:pointer;}
+.basic-bar button:hover:not(:disabled),.basic-bar button:focus-visible {border-color:#f3c573;background:#4c3222;}
+.basic-bar button:disabled {cursor:default;color:#baaa95;}
+.basic-bar kbd,.basic-guide kbd {color:#96e5d2;font-weight:700;margin-right:5px;}
+.lorien-view .lorien-basics {position:absolute;left:0;right:0;bottom:114px;z-index:11;pointer-events:none;}
+.lorien-basics button {pointer-events:auto;}
+.hud-bottom-dock .quickbar-center:has(.basic-bar) {gap:3px;}
+.hud-bottom-dock .basic-bar button {font-size:11px;padding:2px 5px;}
+.basic-guide {display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:6px;margin:8px 0;}
+.basic-guide>div {background:#17151c;border-left:2px solid #8c6742;padding:7px 9px;text-align:left;font-size:12px;}
+.basic-guide kbd {display:inline-block;cursor:default;}
+.basic-guide b {color:#ffe2a7;}
+.basic-guide span,.fragment-note small,.material-cost small {display:block;margin-top:3px;font-size:11px;color:#c6bdae;line-height:1.5;}
+.basic-page {grid-column:1/-1;}
+.basic-page .basic-guide {grid-template-columns:repeat(3,minmax(0,1fr));}
+.basic-page p {margin:4px 0 0;font-size:12px;color:#e1d0b8;}
+.fragment-note {background:#151f22;border-left:2px solid #72c8b3;font-size:12px;line-height:1.55;color:#a4edd4;padding:6px 9px;margin:7px 0;}
+.fragment-note button {float:right;margin-left:6px;}
+.material-cost {font-size:12px;color:#fedba4;margin-top:4px;}
+.material-cost small {color:#fcaa91;}
+.chronicle-shop .section-label {flex-wrap:wrap;gap:4px 14px;}
+:is(.chronicle-shop,[data-town-section="talismans"]) .weapon-sub {
+  font:12px/1.5 var(--font-ui);color:#d2c6b3;text-wrap:pretty;overflow-wrap:anywhere;
+}
+:is(.chronicle-shop,[data-town-section="talismans"]) .bag-row strong + .weapon-sub {margin-top:3px}
+[data-town-section="talismans"] .bag-row .tide-btn {flex-shrink:0;white-space:nowrap}
+.chronicle-shop .bag-row .tide-btn {flex-shrink:0;white-space:nowrap;font-size:12px;padding-inline:7px;}
+.class-moves summary {cursor:pointer;color:#9edbcc;line-height:1.6;font-size:13px;margin-top:5px;}
+.class-moves[open] .basic-guide {max-height:230px;overflow:auto;}
+
+@media(max-width:1100px){
+  .hud-bottom-dock .basic-bar {gap:2px;}
+  .hud-bottom-dock .basic-bar button {padding-inline:3px;font-size:10px;}
+  .basic-bar kbd {margin-right:3px;}
+}

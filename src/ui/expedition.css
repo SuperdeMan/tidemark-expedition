@@ -1,0 +1,137 @@
+/* Tarnished brass, charcoal lacquer and inset enamel. Keep common controls consistent in all five halls. */
+.town-shell .town-header {
+  min-height:70px;padding:6px 15px;
+  background:linear-gradient(100deg,#372b25a8,transparent 34%),linear-gradient(#27262d,#17171e 58%,#101118);
+  border-block:1px solid #574535;border-bottom-color:#bc9258;
+  box-shadow:0 2px #07080c,0 4px 16px #0008,inset 0 -3px #302621;
+}
+.town-shell .world-town-portrait {background:radial-gradient(ellipse at 50% 75%,#c28c485c,transparent 72%);filter:drop-shadow(0 2px 1px #050506)}
+.town-shell .exp-bar-wrap {height:14px;background:#090d17;box-shadow:inset 0 1px 5px #020305}
+.town-shell .exp-bar-wrap::after {content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),#ffe3a529 calc(10% - 1px) 10%);pointer-events:none}
+.town-shell .exp-bar-fill {background:linear-gradient(#c9f6ff,#56aeda 22%,#225287 80%,#1b4c68)}
+.town-shell .exp-bar-wrap span {line-height:12px;text-shadow:0 1px 2px #000,1px 0 #000;font-variant-numeric:tabular-nums}
+.town-shell .town-nav {
+  gap:6px;padding-top:13px;background:linear-gradient(162deg,#302b29,#171921 35%,#101118 76%),#12141a;
+  border-right:1px solid #786043;box-shadow:inset -4px 0 #0a0c13;
+}
+.town-shell .hub-nav-entry {position:relative;min-height:54px;max-height:64px;align-content:center;
+  grid-template-columns:32px 1fr;gap:0 9px;border-radius:2px;padding:6px 8px;border-bottom-color:#67594452;
+  background:linear-gradient(110deg,#ffffff06,transparent 60%);text-shadow:0 1px #000}
+.town-shell .hub-nav-entry span {font-size:14px;white-space:nowrap}
+.town-shell .hub-nav-entry img {grid-row:1/3;width:34px;height:36px;filter:drop-shadow(1px 3px 3px #000)}
+.town-shell .hub-nav-entry small {font:11px/1.6 var(--font-ui);color:#bca783}
+.town-shell .hub-nav-entry.selected {border-color:#b28a51;background:linear-gradient(110deg,#7d5027 0,#46301e 52%,#251f1e);
+  box-shadow:inset 3px 0 #ffcd75,inset 0 0 0 2px #332214,inset 0 0 0 3px #b2884a66,0 2px 5px #0007}
+.town-shell .hub-nav-entry.selected::after {content:"";position:absolute;right:-4px;width:7px;height:7px;top:45%;transform:rotate(45deg);background:#f5cf81;border:1px solid #6b4320}
+.town-shell .hub-nav-entry:hover {border-color:#d5ad70;color:#fff2ce}
+.town-shell .town-content {background:radial-gradient(ellipse 68% 32% at 45% 0,#55453845,transparent),linear-gradient(165deg,#23222a,#101219 58%);padding:10px 16px 24px;scroll-padding-top:62px}
+.town-shell .town-subnav {gap:3px!important;align-items:stretch;border-bottom:1px solid #68563f;margin-bottom:10px!important;padding:0}
+.town-shell .town-subnav .tide-btn {position:relative;padding:7px 14px;font-size:13px;background:transparent;box-shadow:none;border:1px solid transparent;border-bottom:none;color:#c5b9a5;border-radius:2px 2px 0 0}
+.town-shell .town-subnav .tide-btn[aria-selected=true] {background:linear-gradient(#332d29,#5b4127);border-color:#90704b;color:#ffe2a0;box-shadow:inset 0 -2px #edc073}
+.town-shell .town-subnav .tide-btn:hover {color:white;background-color:#4d4236}
+.town-shell .tide-btn:not(.active,.primary,[role=tab],.danger,:disabled):hover {background:linear-gradient(#494044,#30252c);color:#ffe3a3;border-color:#b2996a}
+.town-shell :is(button,select,summary):focus-visible {outline:2px solid #a9f4ef;outline-offset:1px}
+.town-shell .section-card:not(.town-street) {border-color:#68553f;background:linear-gradient(148deg,#272731,#181921 52%,#13151b);box-shadow:inset 0 1px #fff1,0 3px 10px #05060d54}
+.town-shell .section-label {font-weight:700;letter-spacing:.02em}
+.town-shell .town-journey {gap:12px;margin-bottom:10px}
+.town-shell .town-street {border-color:#806444;box-shadow:0 4px 12px #0004}
+.town-shell .street-selector {background:linear-gradient(#39312e,#1c1b20);border-bottom:1px solid #60482e}
+.town-shell .street-districts .tide-btn.active {background:#573c236b;border-bottom-color:#eab767;color:#ffe3a9}
+.town-shell .journey-panel {padding:13px 17px}
+.town-shell .journey-panel h2 {margin:6px 0 4px}
+.town-shell .journey-panel p {margin-bottom:7px;line-height:1.5}
+.town-shell .chapter-note {margin-bottom:8px;padding:4px 7px}
+.town-shell .journey-go:disabled {cursor:default;opacity:.7;filter:grayscale(.5)}
+.town-shell .diff-toolbar {
+  position:sticky;top:-10px;z-index:3;display:flex;align-items:center;flex-wrap:nowrap;gap:9px;
+  padding:6px 8px;margin:0;background:linear-gradient(#302b2b,#181921);border-block:1px solid #876a43;
+  box-shadow:0 2px 6px #0306118f;
+}
+.town-shell .diff-toolbar select {font:12px var(--font-ui);height:31px;border-color:#665037;background-color:#131218;color:#f2deba}
+.town-shell .diff-toolbar select[aria-label="筛选战役地区"] {width:clamp(145px,14vw,210px)}
+.town-shell .rank-steps {display:flex;gap:3px;min-width:0;flex:1}
+.rank-step {--tone:#b9e9e3;position:relative;flex:1;display:flex;justify-content:center;align-items:center;gap:6px;cursor:pointer;
+  font:600 13px var(--font-ui);white-space:nowrap;min-height:31px;border:1px solid #63574f;box-shadow:inset 0 0 0 1px #17161a;
+  color:#d7cdbd;background:linear-gradient(#373139,#201e26)}
+.rank-step:nth-child(2){--tone:#9ecaff}.rank-step:nth-child(3){--tone:#d5b0ff}
+.rank-step:nth-child(4){--tone:#fac46c}.rank-step:nth-child(5){--tone:#ff7f70}
+.rank-step i {font:8px var(--font-ui);letter-spacing:-1px;color:var(--tone)}
+.rank-step:hover,.rank-step.active {color:var(--tone);border-color:var(--tone);background:linear-gradient(color-mix(in srgb,var(--tone) 25%,#18171f),#1b1a22);text-shadow:0 1px 3px #000}
+.rank-step.active {box-shadow:inset 0 -2px var(--tone),inset 0 0 7px #0008}
+.town-shell .abyss-selector {flex-wrap:nowrap;white-space:nowrap}
+.abyss-selector select {max-width:132px}
+.abyss-stone {--stone:#71c6ff;display:flex;align-items:center;gap:4px;font:12px var(--font-ui);height:31px;cursor:pointer;
+  color:var(--stone);border:1px solid #51454b;background:#151722;padding:2px 6px}
+.abyss-stone.crimson {--stone:#ff806c}
+.abyss-stone i {width:10px;height:18px;background:linear-gradient(120deg,white 20%,var(--stone) 22% 50%,#5d426c);
+  clip-path:polygon(55% 0,100% 30%,76% 85%,25% 100%,0 35%)}
+.abyss-stone:is(:hover,[aria-pressed=true]) {border-color:var(--stone);box-shadow:inset 0 0 14px color-mix(in srgb,var(--stone) 30%,transparent)}
+.abyss-cost {margin:0 0 8px;color:#ebd8ca;padding:6px 10px;background:#351d2d;border-left:2px solid #e7747f}
+.abyss-cost b {color:#ff9185}
+.departure-info {display:flex;align-items:center;gap:15px;padding:7px 0;font-size:12px;color:#c4bdaf}
+.departure-info strong {color:#ffda99}
+.departure-info span {margin-right:auto;font-variant-numeric:tabular-nums}
+.town-shell .dungeon-card {position:relative;scroll-margin-top:55px;border-color:#6b513a;padding:9px 10px;
+  background:linear-gradient(163deg,#332d2b,#1d1c22 55%,#14151b);box-shadow:0 3px 9px #0005,inset 0 0 0 2px #13121b}
+.town-shell .dungeon-card[data-selected=true] {border-color:#fcd17b;background:linear-gradient(#56402c,#27212a 67%,#211c22);
+  box-shadow:0 0 14px #a169294a,inset 0 0 0 2px #2b1a11,inset 0 0 0 3px #eac1706b}
+.town-shell .dungeon-card[data-selected=true] .d-status {color:#ffe6a9}
+.town-shell .dungeon-card:is(:hover,:focus-within) {border-color:#dbb577}
+.town-shell .dungeon-card>.tide-btn.primary {background:linear-gradient(#984332,#6f221f 53%,#551c1c);
+  border-color:#cc8e59;color:#ffedc8;box-shadow:inset 0 0 0 2px #411b15,0 2px 3px #0004}
+.town-shell .dungeon-card>.tide-btn.primary:not(:disabled):hover {filter:brightness(1.3)}
+.town-shell .world-stage-thumbnail {width:calc(100% + 20px);margin:-9px -10px 8px;height:clamp(62px,5.35vw,98px)}
+.stage-sigil {position:absolute;left:7%;top:0;height:clamp(62px,5.35vw,98px);aspect-ratio:180/148;overflow:hidden;filter:drop-shadow(2px 2px 3px #120a0b)}
+.stage-sigil img {display:block;width:400%;height:100%;max-width:none;image-rendering:pixelated}
+.stage-sigil img[data-atlas=true]{height:400%;width:400%}
+.dungeon-card.locked .stage-sigil {filter:brightness(.6) saturate(.6)}
+.dungeon-card .route-map {position:absolute;right:5px;top:5px;max-width:44%;max-height:clamp(50px,4vw,80px);
+  padding:3px 4px;background:#0e101ac7;box-sizing:border-box;border:1px solid #ffda993a;border-radius:3px;pointer-events:none}
+.stage-objective {display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;margin:0 0 4px;color:#dfb98a}
+.stage-objective small {color:#9cdeed;white-space:nowrap;font-size:11px}
+.stage-objective span {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.town-shell .wish-route {padding:5px 10px;border-left:2px solid #ebba67;background:#312922;margin:2px 0 10px}
+.town-shell .d-name {font:700 17px/1.4 var(--font-display);color:#f9e3ba;overflow-wrap:anywhere}
+.town-shell .d-meta {color:#d7c8b0;line-height:1.55}
+.town-shell .d-meta span {white-space:nowrap}
+.town-shell .dungeon-source[open] select {max-width:100%;margin:4px 6px 0 0;font-size:12px}
+.town-shell .dungeon-source[open] p {margin:6px 0;line-height:1.6;color:#cbbda4}
+.town-shell .dungeon-card .boss-drill {text-decoration:none;font-size:12px}
+.town-shell .dungeon-card .boss-drill:hover {text-decoration:underline;color:#b7f3ed}
+@media(max-width:1220px) {
+  .town-shell .diff-toolbar{gap:4px;padding-inline:4px}
+  .rank-step {flex-direction:column;gap:1px;font-size:12px;padding:2px}
+  .rank-step i {font-size:6px;line-height:7px}
+  .town-shell .diff-toolbar select {font-size:11px;padding-inline:4px}
+  .abyss-stone {padding-inline:4px;font-size:11px}
+  .town-shell .town-content{padding:8px 10px 24px}
+  .town-shell .hub-nav-entry {grid-template-columns:26px 1fr;gap:0 6px;padding:5px}
+  .town-shell .hub-nav-entry span {font-size:13px}
+  .town-shell .hub-nav-entry img {width:27px}
+  .town-shell .town-subnav .tide-btn {font-size:12px;padding-inline:9px}
+}
+@media(max-height:780px){
+  .town-shell .town-header{min-height:60px;padding-block:3px}
+  .town-shell .world-town-portrait{height:50px}
+  .town-shell .town-journey{margin-bottom:6px}
+  .town-shell .journey-panel{padding:10px 13px}
+  .town-shell .journey-panel p,.town-shell .chapter-note{font-size:11px;line-height:1.45}
+  .town-shell .journey-go{padding:6px 10px}
+  .town-shell :is(.world-stage-thumbnail,.stage-sigil){height:48px}
+  .town-shell .dungeon-card .route-map{max-height:40px}
+  .town-shell .town-subnav{margin-bottom:6px!important}
+  .town-shell .d-name{font-size:15px}
+  .town-shell .dungeon-card{padding-bottom:6px}
+  .town-shell .town-journey .journey-panel {padding:8px 13px}
+  .town-shell .journey-panel h2 {font-size:17px;margin:4px 0}
+  .town-shell .town-journey .chapter-note {margin-bottom:4px;padding-block:2px}
+  .town-shell .town-journey .journey-panel p {margin-bottom:4px}
+  .town-shell .town-journey .street-selector {padding-block:3px}
+  .town-shell .town-journey .district-brief {min-height:34px;padding-block:2px}
+  .town-shell .dungeon-card .dungeon-source {flex:0 0 auto}
+  .town-shell .departure-info {padding:4px 0}
+}
+@media(max-width:960px){
+  .town-shell .diff-toolbar{flex-wrap:wrap}
+  .rank-steps{min-width:260px}
+}

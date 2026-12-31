@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "regions": [
+    {
+      "dungeonId": "lorien_1",
+      "coord": "1_0",
+      "kind": "totem_delay",
+      "title": "哥布林图腾",
+      "x": 680,
+      "y": 360,
+      "hp": 120,
+      "delayPct": 20
+    },
+    {
+      "dungeonId": "gf_poison_thunderland",
+      "coord": "1_0",
+      "kind": "poison_fog_flint",
+      "title": "毒雾草丛与打火石",
+      "x": 540,
+      "y": 390,
+      "radiusPx": 170,
+      "flintX": 320,
+      "flintY": 390
+    },
+    {
+      "dungeonId": "sky_dark_corridor",
+      "coord": "1_0",
+      "kind": "candelabra_veil",
+      "title": "封印烛台与暗幕",
+      "x": 620,
+      "y": 340,
+      "hp": 150
+    },
+    {
+      "dungeonId": "beh_first_spine",
+      "coord": "1_0",
+      "kind": "deck_tilt_quake",
+      "title": "巨兽翻身甲板震地",
+      "x": 700,
+      "y": 390,
+      "periodTicks": 210,
+      "telegraphTicks": 48
+    },
+    {
+      "dungeonId": "und_shadow_labyrinth",
+      "coord": "1_0",
+      "kind": "shadow_seal_pillar",
+      "title": "断影卫封印柱",
+      "x": 720,
+      "y": 370,
+      "hp": 220,
+      "defShredPct": 18
+    },
+    {
+      "dungeonId": "snow_white_wasteland",
+      "coord": "1_0",
+      "kind": "frost_chill_campfire",
+      "title": "极寒积蓄与篝火圈",
+      "x": 640,
+      "y": 390,
+      "campfireRadiusPx": 140,
+      "chillPerTick": 0.45,
+      "warmPerTick": 1.6,
+      "recoveryImmunityTicks": 180
+    },
+    {
+      "dungeonId": "myre_blood_butterfly",
+      "coord": "1_0",
+      "kind": "blood_cocoon",
+      "title": "血茧孵化倒计时",
+      "x": 780,
+      "y": 380,
+      "hp": 260,
+      "hatchTicks": 300
+    },
+    {
+      "dungeonId": "gh_south_gate",
+      "coord": "1_0",
+      "kind": "at5t_mech",
+      "title": "AT-5T 步行者机甲",
+      "x": 380,
+      "y": 390,
+      "mechHp": 2500,
+      "maxHeat": 100
+    },
+    {
+      "dungeonId": "oc_arden_highlands",
+      "coord": "1_0",
+      "kind": "sniper_crates",
+      "title": "鹰哨高地狙击锁线与掩体木箱",
+      "x": 1120,
+      "y": 390,
+      "crateX": 620,
+      "crateY": 390,
+      "crateHp": 320,
+      "lockTicks": 54
+    },
+    {
+      "dungeonId": "tg_black_crusade",
+      "coord": "1_0",
+      "kind": "puppet_strings",
+      "title": "傀儡琴弦锚点",
+      "x": 660,
+      "y": 360,
+      "hp": 220
+    },
+    {
+      "dungeonId": "ps_grandine",
+      "coord": "1_0",
+      "kind": "shield_generator",
+      "title": "发电站供盾机组",
+      "x": 760,
+      "y": 390,
+      "hp": 300
+    }
+  ]
+}

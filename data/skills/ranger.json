@@ -1,0 +1,1495 @@
+{
+  "classId": "ranger",
+  "classNameCn": "游枪客",
+  "awakeningTitles": [
+    "快枪王",
+    "逆风双翼",
+    "凌霄·游枪客"
+  ],
+  "armorMastery": "leather",
+  "canUseLightsabre": false,
+  "baseStats": {
+    "maxHp": 45000,
+    "maxMp": 27500,
+    "str": 2220,
+    "int": 900,
+    "physAtkBase": 265,
+    "magAtkBase": 165,
+    "indepAtkBase": 1000,
+    "physCritPct": 62,
+    "magCritPct": 16,
+    "elemStats": {
+      "fire": 66,
+      "ice": 66,
+      "light": 88,
+      "dark": 44
+    },
+    "weaponMasteryBonusPct": 24
+  },
+  "skills": [
+    {
+      "id": "rg_basic_shot",
+      "canonicalRefId": "local:rg_basic_shot",
+      "referenceUse": "passive_basis",
+      "name": "左轮连发",
+      "slotKey": "X",
+      "unlockLevel": 1,
+      "spCost": 0,
+      "cubeCost": 0,
+      "mpCostBase": 0,
+      "cooldownSec": 0,
+      "command": [],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": true,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": [
+        2,
+        10
+      ],
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 20,
+        "superArmorTicks": null,
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              4,
+              7
+            ],
+            "hitbox": {
+              "x": [
+                18,
+                360
+              ],
+              "y": [
+                -24,
+                24
+              ],
+              "z": [
+                14,
+                92
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 230,
+            "fixedValue": 0,
+            "basePoiseDamage": 5,
+            "hitstopMult": 0.75,
+            "hitstunTicks": 16,
+            "launch": {
+              "vx": 45,
+              "vy": 0,
+              "vz": 0
+            },
+            "statusInflict": null,
+            "vfxType": "sst_wave"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_barbecue_launch",
+      "canonicalRefId": "local:rg_barbecue_launch",
+      "name": "击空弹",
+      "slotKey": "Z",
+      "unlockLevel": 1,
+      "spCost": 15,
+      "cubeCost": 0,
+      "mpCostBase": 20,
+      "cooldownSec": 2.4,
+      "command": [
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": [
+        6,
+        14
+      ],
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 24,
+        "superArmorTicks": null,
+        "invulnTicks": null,
+        "dashVelocityX": -25,
+        "hits": [
+          {
+            "activeTicks": [
+              5,
+              10
+            ],
+            "hitbox": {
+              "x": [
+                16,
+                340
+              ],
+              "y": [
+                -30,
+                30
+              ],
+              "z": [
+                0,
+                96
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 520,
+            "fixedValue": 0,
+            "basePoiseDamage": 10,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 24,
+            "launch": {
+              "vx": 60,
+              "vy": 0,
+              "vz": 380
+            },
+            "statusInflict": null,
+            "vfxType": "upper_slash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_headshot",
+      "canonicalRefId": "local:rg_headshot",
+      "name": "定点重射",
+      "slotKey": "A",
+      "unlockLevel": 15,
+      "spCost": 25,
+      "cubeCost": 0,
+      "mpCostBase": 34,
+      "cooldownSec": 4.2,
+      "command": [
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": [
+        6,
+        14
+      ],
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 24,
+        "superArmorTicks": [
+          2,
+          12
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": -40,
+        "hits": [
+          {
+            "activeTicks": [
+              6,
+              11
+            ],
+            "hitbox": {
+              "x": [
+                20,
+                440
+              ],
+              "y": [
+                -34,
+                34
+              ],
+              "z": [
+                8,
+                96
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1480,
+            "fixedValue": 0,
+            "basePoiseDamage": 18,
+            "hitstopMult": 1.15,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 180,
+              "vy": 0,
+              "vz": 60
+            },
+            "statusInflict": null,
+            "vfxType": "draw_sword_flash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_punisher",
+      "canonicalRefId": "local:rg_punisher",
+      "name": "踩踏追射",
+      "slotKey": "S",
+      "unlockLevel": 10,
+      "spCost": 25,
+      "cubeCost": 0,
+      "mpCostBase": 36,
+      "cooldownSec": 6,
+      "command": [
+        "Back",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": true,
+      "warpGrabRangePx": 115,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 36,
+        "superArmorTicks": [
+          1,
+          20
+        ],
+        "invulnTicks": [
+          4,
+          28
+        ],
+        "dashVelocityX": 70,
+        "hits": [
+          {
+            "activeTicks": [
+              8,
+              12
+            ],
+            "hitbox": {
+              "x": [
+                0,
+                115
+              ],
+              "y": [
+                -36,
+                36
+              ],
+              "z": [
+                0,
+                96
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 520,
+            "fixedValue": 0,
+            "basePoiseDamage": 16,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 22,
+            "launch": {
+              "vx": 20,
+              "vy": 0,
+              "vz": 30
+            },
+            "statusInflict": null,
+            "vfxType": "grab_wave"
+          },
+          {
+            "activeTicks": [
+              18,
+              24
+            ],
+            "hitbox": {
+              "x": [
+                0,
+                130
+              ],
+              "y": [
+                -40,
+                40
+              ],
+              "z": [
+                0,
+                96
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 780,
+            "fixedValue": 0,
+            "basePoiseDamage": 18,
+            "hitstopMult": 1.1,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 150,
+              "vy": 0,
+              "vz": 180
+            },
+            "statusInflict": null,
+            "vfxType": "grab_wave"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_windmill",
+      "canonicalRefId": "local:rg_windmill",
+      "name": "回旋瞬踢",
+      "slotKey": "D",
+      "unlockLevel": 15,
+      "spCost": 25,
+      "cubeCost": 0,
+      "mpCostBase": 40,
+      "cooldownSec": 5.5,
+      "command": [
+        "Forward",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": [
+        10,
+        20
+      ],
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 30,
+        "superArmorTicks": [
+          2,
+          22
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 140,
+        "hits": [
+          {
+            "activeTicks": [
+              6,
+              12
+            ],
+            "hitbox": {
+              "x": [
+                -95,
+                115
+              ],
+              "y": [
+                -64,
+                64
+              ],
+              "z": [
+                0,
+                96
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 760,
+            "fixedValue": 0,
+            "basePoiseDamage": 12,
+            "hitstopMult": 0.95,
+            "hitstunTicks": 24,
+            "launch": {
+              "vx": 80,
+              "vy": 0,
+              "vz": 120
+            },
+            "statusInflict": {
+              "type": "stun",
+              "chance": 0.35,
+              "basePower": 120
+            },
+            "vfxType": "slash_arc"
+          },
+          {
+            "activeTicks": [
+              15,
+              20
+            ],
+            "hitbox": {
+              "x": [
+                -85,
+                130
+              ],
+              "y": [
+                -64,
+                64
+              ],
+              "z": [
+                0,
+                96
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 880,
+            "fixedValue": 0,
+            "basePoiseDamage": 14,
+            "hitstopMult": 1.05,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 180,
+              "vy": 0,
+              "vz": 140
+            },
+            "statusInflict": null,
+            "vfxType": "slash_arc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_triple_tap",
+      "canonicalRefId": "local:rg_triple_tap",
+      "name": "三连回击",
+      "slotKey": "F",
+      "unlockLevel": 30,
+      "spCost": 35,
+      "cubeCost": 0,
+      "mpCostBase": 65,
+      "cooldownSec": 7.5,
+      "command": [
+        "Down",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": [
+        12,
+        22
+      ],
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 32,
+        "superArmorTicks": [
+          2,
+          20
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": -30,
+        "hits": [
+          {
+            "activeTicks": [
+              5,
+              8
+            ],
+            "hitbox": {
+              "x": [
+                18,
+                420
+              ],
+              "y": [
+                -42,
+                42
+              ],
+              "z": [
+                0,
+                98
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 640,
+            "fixedValue": 0,
+            "basePoiseDamage": 10,
+            "hitstopMult": 0.8,
+            "hitstunTicks": 20,
+            "launch": {
+              "vx": 60,
+              "vy": 0,
+              "vz": 40
+            },
+            "statusInflict": null,
+            "vfxType": "sst_wave"
+          },
+          {
+            "activeTicks": [
+              12,
+              16
+            ],
+            "hitbox": {
+              "x": [
+                18,
+                440
+              ],
+              "y": [
+                -44,
+                44
+              ],
+              "z": [
+                0,
+                98
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 720,
+            "fixedValue": 0,
+            "basePoiseDamage": 10,
+            "hitstopMult": 0.85,
+            "hitstunTicks": 22,
+            "launch": {
+              "vx": 90,
+              "vy": 0,
+              "vz": 60
+            },
+            "statusInflict": null,
+            "vfxType": "sst_wave"
+          },
+          {
+            "activeTicks": [
+              20,
+              25
+            ],
+            "hitbox": {
+              "x": [
+                18,
+                460
+              ],
+              "y": [
+                -50,
+                50
+              ],
+              "z": [
+                0,
+                104
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1080,
+            "fixedValue": 0,
+            "basePoiseDamage": 16,
+            "hitstopMult": 1.15,
+            "hitstunTicks": 28,
+            "launch": {
+              "vx": 180,
+              "vy": 0,
+              "vz": 110
+            },
+            "statusInflict": null,
+            "vfxType": "draw_sword_flash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_death_by_revolver",
+      "canonicalRefId": "local:rg_death_by_revolver",
+      "name": "夺命枪膛",
+      "slotKey": "G",
+      "unlockLevel": 30,
+      "spCost": 35,
+      "cubeCost": 0,
+      "mpCostBase": 75,
+      "cooldownSec": 18,
+      "command": [
+        "Up",
+        "Up",
+        "Space"
+      ],
+      "scalingMode": "cast_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": {
+        "id": "buff_death_by_revolver",
+        "name": "夺命枪膛 · 快枪王鹰眼",
+        "durationSec": 90,
+        "strBonus": 240,
+        "attackSpeedPct": 15,
+        "moveSpeedPct": 12,
+        "skillAttackPct": 28,
+        "physCritPct": 30
+      },
+      "timeline": {
+        "totalTicks": 22,
+        "superArmorTicks": [
+          1,
+          20
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": []
+      }
+    },
+    {
+      "id": "rg_wild_shot",
+      "canonicalRefId": "local:rg_wild_shot",
+      "name": "飞旋乱枪",
+      "slotKey": "H",
+      "unlockLevel": 35,
+      "spCost": 45,
+      "cubeCost": 1,
+      "mpCostBase": 150,
+      "cooldownSec": 14,
+      "command": [
+        "Down",
+        "Forward",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "talismanOverride": {
+        "id": "cp_rg_wild_glide",
+        "name": "飞旋乱枪 · 枪舞回旋",
+        "rangeMult": 1.25,
+        "extraEchoRatio": 0.25,
+        "echoDelayTicks": 10
+      },
+      "timeline": {
+        "totalTicks": 46,
+        "superArmorTicks": [
+          1,
+          42
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              6,
+              10
+            ],
+            "hitbox": {
+              "x": [
+                -240,
+                240
+              ],
+              "y": [
+                -115,
+                115
+              ],
+              "z": [
+                0,
+                115
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 940,
+            "fixedValue": 0,
+            "basePoiseDamage": 12,
+            "hitstopMult": 0.75,
+            "hitstunTicks": 22,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 45
+            },
+            "statusInflict": null,
+            "vfxType": "sword_dance_slash"
+          },
+          {
+            "activeTicks": [
+              16,
+              20
+            ],
+            "hitbox": {
+              "x": [
+                -250,
+                250
+              ],
+              "y": [
+                -120,
+                120
+              ],
+              "z": [
+                0,
+                115
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1020,
+            "fixedValue": 0,
+            "basePoiseDamage": 12,
+            "hitstopMult": 0.75,
+            "hitstunTicks": 22,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 55
+            },
+            "statusInflict": null,
+            "vfxType": "sword_dance_slash"
+          },
+          {
+            "activeTicks": [
+              28,
+              36
+            ],
+            "hitbox": {
+              "x": [
+                -260,
+                260
+              ],
+              "y": [
+                -125,
+                125
+              ],
+              "z": [
+                0,
+                125
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1460,
+            "fixedValue": 0,
+            "basePoiseDamage": 18,
+            "hitstopMult": 1.1,
+            "hitstunTicks": 28,
+            "launch": {
+              "vx": 150,
+              "vy": 0,
+              "vz": 140
+            },
+            "statusInflict": null,
+            "vfxType": "sword_dance_finisher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_moving_shot",
+      "canonicalRefId": "local:rg_moving_shot",
+      "name": "游走连射",
+      "slotKey": "Q",
+      "unlockLevel": 35,
+      "spCost": 45,
+      "cubeCost": 1,
+      "mpCostBase": 145,
+      "cooldownSec": 15,
+      "command": [
+        "Back",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 44,
+        "superArmorTicks": [
+          2,
+          36
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 110,
+        "hits": [
+          {
+            "activeTicks": [
+              8,
+              12
+            ],
+            "hitbox": {
+              "x": [
+                18,
+                460
+              ],
+              "y": [
+                -46,
+                46
+              ],
+              "z": [
+                0,
+                100
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1180,
+            "fixedValue": 0,
+            "basePoiseDamage": 14,
+            "hitstopMult": 0.8,
+            "hitstunTicks": 22,
+            "launch": {
+              "vx": 90,
+              "vy": 0,
+              "vz": 40
+            },
+            "statusInflict": null,
+            "vfxType": "sst_wave"
+          },
+          {
+            "activeTicks": [
+              22,
+              28
+            ],
+            "hitbox": {
+              "x": [
+                18,
+                480
+              ],
+              "y": [
+                -50,
+                50
+              ],
+              "z": [
+                0,
+                105
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1950,
+            "fixedValue": 0,
+            "basePoiseDamage": 20,
+            "hitstopMult": 1.05,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 180,
+              "vy": 0,
+              "vz": 110
+            },
+            "statusInflict": null,
+            "vfxType": "draw_sword_flash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_multi_headshot",
+      "canonicalRefId": "local:rg_multi_headshot",
+      "name": "连环点射",
+      "slotKey": "W",
+      "unlockLevel": 40,
+      "spCost": 50,
+      "cubeCost": 1,
+      "mpCostBase": 180,
+      "cooldownSec": 18,
+      "command": [
+        "Up",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": [
+        2,
+        10
+      ],
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 42,
+        "superArmorTicks": [
+          2,
+          34
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              8,
+              13
+            ],
+            "hitbox": {
+              "x": [
+                -280,
+                380
+              ],
+              "y": [
+                -135,
+                135
+              ],
+              "z": [
+                0,
+                120
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1620,
+            "fixedValue": 0,
+            "basePoiseDamage": 18,
+            "hitstopMult": 0.95,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": 80,
+              "vy": 0,
+              "vz": 80
+            },
+            "statusInflict": null,
+            "vfxType": "draw_sword_flash"
+          },
+          {
+            "activeTicks": [
+              22,
+              28
+            ],
+            "hitbox": {
+              "x": [
+                -280,
+                400
+              ],
+              "y": [
+                -140,
+                140
+              ],
+              "z": [
+                0,
+                120
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 2380,
+            "fixedValue": 0,
+            "basePoiseDamage": 24,
+            "hitstopMult": 1.2,
+            "hitstunTicks": 30,
+            "launch": {
+              "vx": 200,
+              "vy": 0,
+              "vz": 140
+            },
+            "statusInflict": null,
+            "vfxType": "sword_dance_finisher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_double_gunhawk",
+      "canonicalRefId": "local:rg_double_gunhawk",
+      "name": "回旋双隼",
+      "slotKey": "E",
+      "unlockLevel": 45,
+      "spCost": 60,
+      "cubeCost": 2,
+      "mpCostBase": 230,
+      "cooldownSec": 26,
+      "command": [
+        "Down",
+        "Down",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "attack_speed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 58,
+        "superArmorTicks": [
+          2,
+          48
+        ],
+        "invulnTicks": null,
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              10,
+              15
+            ],
+            "hitbox": {
+              "x": [
+                0,
+                380
+              ],
+              "y": [
+                -110,
+                110
+              ],
+              "z": [
+                0,
+                120
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1680,
+            "fixedValue": 0,
+            "basePoiseDamage": 16,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 26,
+            "launch": {
+              "vx": -30,
+              "vy": 0,
+              "vz": 70
+            },
+            "statusInflict": null,
+            "vfxType": "sword_dance_slash"
+          },
+          {
+            "activeTicks": [
+              24,
+              30
+            ],
+            "hitbox": {
+              "x": [
+                -40,
+                420
+              ],
+              "y": [
+                -120,
+                120
+              ],
+              "z": [
+                0,
+                120
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 2120,
+            "fixedValue": 0,
+            "basePoiseDamage": 20,
+            "hitstopMult": 1,
+            "hitstunTicks": 28,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 110
+            },
+            "statusInflict": null,
+            "vfxType": "sword_dance_slash"
+          },
+          {
+            "activeTicks": [
+              40,
+              48
+            ],
+            "hitbox": {
+              "x": [
+                -60,
+                440
+              ],
+              "y": [
+                -135,
+                135
+              ],
+              "z": [
+                0,
+                140
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 2860,
+            "fixedValue": 0,
+            "basePoiseDamage": 26,
+            "hitstopMult": 1.35,
+            "hitstunTicks": 34,
+            "launch": {
+              "vx": 220,
+              "vy": 0,
+              "vz": 210
+            },
+            "statusInflict": null,
+            "vfxType": "sword_dance_finisher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_awakening_scud_genocide",
+      "canonicalRefId": "local:rg_awakening_scud_genocide",
+      "name": "弧光乱舞 (一觉)",
+      "slotKey": "R",
+      "unlockLevel": 50,
+      "spCost": 0,
+      "cubeCost": 5,
+      "mpCostBase": 460,
+      "cooldownSec": 65,
+      "command": [
+        "Up",
+        "Up",
+        "Down",
+        "Down",
+        "Z"
+      ],
+      "scalingMode": "fixed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 76,
+        "superArmorTicks": [
+          1,
+          74
+        ],
+        "invulnTicks": [
+          1,
+          66
+        ],
+        "dashVelocityX": 90,
+        "hits": [
+          {
+            "activeTicks": [
+              14,
+              20
+            ],
+            "hitbox": {
+              "x": [
+                -340,
+                440
+              ],
+              "y": [
+                -170,
+                170
+              ],
+              "z": [
+                0,
+                150
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 2450,
+            "fixedValue": 0,
+            "basePoiseDamage": 24,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 30,
+            "launch": {
+              "vx": 30,
+              "vy": 0,
+              "vz": 160
+            },
+            "statusInflict": null,
+            "vfxType": "awakening_tempest"
+          },
+          {
+            "activeTicks": [
+              30,
+              36
+            ],
+            "hitbox": {
+              "x": [
+                -340,
+                460
+              ],
+              "y": [
+                -175,
+                175
+              ],
+              "z": [
+                0,
+                170
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 2850,
+            "fixedValue": 0,
+            "basePoiseDamage": 26,
+            "hitstopMult": 1,
+            "hitstunTicks": 32,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 180
+            },
+            "statusInflict": null,
+            "vfxType": "awakening_tempest"
+          },
+          {
+            "activeTicks": [
+              48,
+              58
+            ],
+            "hitbox": {
+              "x": [
+                -360,
+                480
+              ],
+              "y": [
+                -185,
+                185
+              ],
+              "z": [
+                0,
+                190
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 4380,
+            "fixedValue": 0,
+            "basePoiseDamage": 42,
+            "hitstopMult": 1.5,
+            "hitstunTicks": 42,
+            "launch": {
+              "vx": 280,
+              "vy": 0,
+              "vz": 260
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.75,
+              "basePower": 220
+            },
+            "vfxType": "awakening_tempest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rg_awakening2_seventh_flow",
+      "canonicalRefId": "local:rg_awakening2_seventh_flow",
+      "name": "风中七响 (二觉)",
+      "slotKey": "T",
+      "unlockLevel": 75,
+      "spCost": 0,
+      "cubeCost": 10,
+      "mpCostBase": 720,
+      "cooldownSec": 95,
+      "command": [
+        "Down",
+        "Down",
+        "Up",
+        "Up",
+        "Z"
+      ],
+      "scalingMode": "fixed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 80,
+        "superArmorTicks": [
+          1,
+          78
+        ],
+        "invulnTicks": [
+          1,
+          70
+        ],
+        "dashVelocityX": 80,
+        "hits": [
+          {
+            "activeTicks": [
+              16,
+              24
+            ],
+            "hitbox": {
+              "x": [
+                -360,
+                520
+              ],
+              "y": [
+                -190,
+                190
+              ],
+              "z": [
+                0,
+                210
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 4824,
+            "fixedValue": 0,
+            "basePoiseDamage": 32,
+            "hitstopMult": 1.2,
+            "hitstunTicks": 36,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 180
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.85,
+              "basePower": 260
+            },
+            "vfxType": "awakening_tempest"
+          },
+          {
+            "activeTicks": [
+              46,
+              58
+            ],
+            "hitbox": {
+              "x": [
+                -400,
+                580
+              ],
+              "y": [
+                -200,
+                200
+              ],
+              "z": [
+                0,
+                220
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 8576,
+            "fixedValue": 0,
+            "basePoiseDamage": 52,
+            "hitstopMult": 1.7,
+            "hitstunTicks": 48,
+            "launch": {
+              "vx": 320,
+              "vy": 0,
+              "vz": 320
+            },
+            "statusInflict": {
+              "type": "bleeding",
+              "chance": 0.95,
+              "basePower": 320
+            },
+            "vfxType": "awakening_tempest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rng_true_awakening",
+      "canonicalRefId": "local:rng_true_awakening",
+      "name": "隼目终局 (真觉)",
+      "slotKey": "Y",
+      "unlockLevel": 85,
+      "spCost": 0,
+      "cubeCost": 15,
+      "mpCostBase": 1400,
+      "cooldownSec": 180,
+      "command": [
+        "Up",
+        "Down",
+        "Forward",
+        "Forward",
+        "Z"
+      ],
+      "scalingMode": "fixed",
+      "isBasicTraining": false,
+      "cancelFromBasicWindowTicks": null,
+      "allowsBasicCancelOutTicks": null,
+      "isGrab": false,
+      "buffEffect": null,
+      "timeline": {
+        "totalTicks": 92,
+        "superArmorTicks": [
+          1,
+          88
+        ],
+        "invulnTicks": [
+          1,
+          84
+        ],
+        "dashVelocityX": 0,
+        "hits": [
+          {
+            "activeTicks": [
+              18,
+              25
+            ],
+            "hitbox": {
+              "x": [
+                -360,
+                520
+              ],
+              "y": [
+                -240,
+                240
+              ],
+              "z": [
+                0,
+                280
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1407,
+            "fixedValue": 0,
+            "basePoiseDamage": 32,
+            "hitstopMult": 0.9,
+            "hitstunTicks": 34,
+            "launch": {
+              "vx": 40,
+              "vy": 0,
+              "vz": 180
+            },
+            "statusInflict": null,
+            "vfxType": "true_awaken_gun"
+          },
+          {
+            "activeTicks": [
+              40,
+              48
+            ],
+            "hitbox": {
+              "x": [
+                -380,
+                540
+              ],
+              "y": [
+                -240,
+                240
+              ],
+              "z": [
+                0,
+                280
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 1809,
+            "fixedValue": 0,
+            "basePoiseDamage": 38,
+            "hitstopMult": 1,
+            "hitstunTicks": 36,
+            "launch": {
+              "vx": 60,
+              "vy": 0,
+              "vz": 220
+            },
+            "statusInflict": null,
+            "vfxType": "true_awaken_gun"
+          },
+          {
+            "activeTicks": [
+              66,
+              76
+            ],
+            "hitbox": {
+              "x": [
+                -420,
+                580
+              ],
+              "y": [
+                -260,
+                260
+              ],
+              "z": [
+                0,
+                300
+              ]
+            },
+            "damageMode": "physical_percent",
+            "percentValue": 4020,
+            "fixedValue": 0,
+            "basePoiseDamage": 55,
+            "hitstopMult": 1.6,
+            "hitstunTicks": 42,
+            "launch": {
+              "vx": 220,
+              "vy": 0,
+              "vz": 420
+            },
+            "statusInflict": null,
+            "vfxType": "true_awaken_gun"
+          }
+        ]
+      }
+    }
+  ]
+}
